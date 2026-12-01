@@ -1088,7 +1088,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 "--framer-line-height": "1.5em",
                                                 "--framer-text-color": "var(--token-90add841-09ed-435c-a1c9-7050b5ddce91, rgb(155, 161, 165))"
                                             },
-                                            children: "Trusted by over 1000+ brands"
+                                            children: "International Film Festivals Award Winning"
                                         })
                                     }),
                                     className: "framer-s160ce",

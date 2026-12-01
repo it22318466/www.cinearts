@@ -5999,31 +5999,106 @@
         [data-framer-name="Logo"] {
             mix-blend-mode: normal !important;
         }
+        [data-framer-name="Hero Section"] [data-framer-name="H1+SUB"] {
+            position: relative !important;
+        }
+        [data-framer-name="Hero Section"] [data-framer-name="H1+SUB"].cinearts-reveston-text-host > :not(img.cinearts-reveston-hero-text) {
+            opacity: 0 !important;
+            visibility: hidden !important;
+            pointer-events: none !important;
+        }
+        [data-framer-name="Hero Section"] [data-framer-name="H1+SUB"] > img.cinearts-reveston-hero-text {
+            position: absolute !important;
+            top: 85% !important;
+            left: 50% !important;
+            right: auto !important;
+            bottom: auto !important;
+            z-index: 6 !important;
+            display: block !important;
+            width: 47% !important;
+            height: auto !important;
+            max-height: 37% !important;
+            object-fit: contain !important;
+            object-position: center center !important;
+            transform: translate(-50%, -50%) !important;
+            pointer-events: none !important;
+        }
+        [data-framer-name="Hero Section"] {
+            overflow: visible !important;
+            padding-bottom: 150px !important;
+        }
+        [data-framer-name="Bottom"] {
+            position: relative !important;
+            z-index: 6 !important;
+            overflow: visible !important;
+            min-height: 150px !important;
+            height: 150px !important;
+            transform: translateY(-24px) !important;
+        }
+        /* Hide clipped ticker visuals; we render a clean full-icon strip instead */
+        [data-framer-name="Bottom"] .framer-1ewrns3-container,
+        [data-framer-name="Bottom"] [data-framer-name="Grid Client"] {
+            opacity: 0 !important;
+            pointer-events: none !important;
+        }
+        .cinearts-award-strip {
+            position: absolute !important;
+            left: 50% !important;
+            top: 10px !important;
+            transform: translateX(-50%) !important;
+            width: min(920px, 94vw) !important;
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            justify-content: center !important;
+            align-items: center !important;
+            gap: 10px !important;
+            z-index: 7 !important;
+            pointer-events: none !important;
+        }
+        .cinearts-award-strip img {
+            width: 74px !important;
+            height: 74px !important;
+            object-fit: contain !important;
+            display: block !important;
+            flex: 0 0 auto !important;
+        }
     </style>
     <script>
         (() => {
             const LOGO_SRC = "/cinearts_assets/Header/Logo_Cinearts.png";
+            const HERO_VIDEO_SRC = "/cinearts_assets/hero/Reveston_Trailer.mp4";
+            const REVESTON_TEXT_SRC = "/cinearts_assets/hero/Logo_Reveston.png";
+            const HERO_MARKERS = [
+                "TBgjDJOgRo2SqKZzqtftamAick.mp4",
+                "dcSLrS8AUwv7Qo90OEHDS9yq2Ck.mp4"
+            ];
+
+            let busy = false;
+            let scheduled = null;
+
+            const schedule = () => {
+                if (scheduled != null) return;
+                scheduled = setTimeout(() => {
+                    scheduled = null;
+                    applyAll();
+                }, 120);
+            };
+
             const applyLogo = () => {
-                // Home/header pages use SVG Logo nodes with different class names than the landing page.
                 let nodes = document.querySelectorAll('[data-framer-component-type="SVG"][data-framer-name="Logo"]');
-                if (!nodes.length) {
-                    nodes = document.querySelectorAll('[data-framer-name="Logo"]');
-                }
+                if (!nodes.length) nodes = document.querySelectorAll('[data-framer-name="Logo"]');
                 nodes.forEach((target) => {
                     if (!(target instanceof HTMLElement)) return;
-                    // Skip plain wrappers that already contain an SVG Logo leaf
                     if (target.getAttribute("data-framer-component-type") !== "SVG"
                         && target.querySelector('[data-framer-component-type="SVG"][data-framer-name="Logo"]')) {
                         return;
                     }
-
                     target.style.setProperty("background-image", "none", "important");
                     target.style.setProperty("mix-blend-mode", "normal", "important");
                     target.style.setProperty("position", "relative", "important");
                     if (target.parentElement instanceof HTMLElement) {
                         target.parentElement.style.setProperty("mix-blend-mode", "normal", "important");
                     }
-
                     let img = target.querySelector(":scope > img.cinearts-logo-img");
                     if (!img) {
                         img = document.createElement("img");
@@ -6032,74 +6107,29 @@
                         img.decoding = "async";
                         target.appendChild(img);
                     }
-                    if (img.getAttribute("src") !== LOGO_SRC) {
-                        img.setAttribute("src", LOGO_SRC);
-                    }
+                    if (img.getAttribute("src") !== LOGO_SRC) img.setAttribute("src", LOGO_SRC);
                 });
             };
 
-            applyLogo();
-            window.addEventListener("load", applyLogo);
-            document.addEventListener("framer:pageview", applyLogo);
-            let retries = 0;
-            const timer = setInterval(() => {
-                applyLogo();
-                retries += 1;
-                if (retries > 40) clearInterval(timer);
-            }, 250);
-            new MutationObserver(applyLogo).observe(document.documentElement, {
-                childList: true,
-                subtree: true,
-                attributes: true,
-                attributeFilter: ["style", "class"]
-            });
-
-            const wrapHistory = (method) => {
-                const original = history[method];
-                history[method] = function (...args) {
-                    const result = original.apply(this, args);
-                    setTimeout(applyLogo, 0);
-                    setTimeout(applyLogo, 300);
-                    setTimeout(applyLogo, 800);
-                    return result;
-                };
-            };
-            wrapHistory("pushState");
-            wrapHistory("replaceState");
-            window.addEventListener("popstate", () => {
-                setTimeout(applyLogo, 0);
-                setTimeout(applyLogo, 300);
-            });
-        })();
-    </script>
-    <script>
-        (() => {
-            const HERO_VIDEO_SRC = "/cinearts_assets/hero/Reveston_Trailer.mp4";
-            const ORIGINAL_HERO_MARKERS = [
-                "TBgjDJOgRo2SqKZzqtftamAick.mp4",
-                "dcSLrS8AUwv7Qo90OEHDS9yq2Ck.mp4"
-            ];
-
-            const isAlreadyReveston = (src) => /Reveston_Trailer\.mp4/i.test(src || "");
-
-            const findHeroVideo = () => {
+            const findHomeHeroVideo = () => {
+                // Only replace the /home hero video — never the landing intro clip.
+                if (!location.pathname.includes("home")) return null;
                 const videos = [...document.querySelectorAll("video")];
                 if (!videos.length) return null;
 
                 const byOriginal = videos.find((v) => {
                     const src = v.currentSrc || v.src || "";
-                    return ORIGINAL_HERO_MARKERS.some((m) => src.includes(m));
+                    return HERO_MARKERS.some((m) => src.includes(m));
                 });
                 if (byOriginal) return byOriginal;
 
                 const byName = videos.find((v) => {
-                    const named = v.closest('[data-framer-name="MP4"], [data-framer-name="Video"], [data-framer-name="BG"]');
+                    const named = v.closest('[data-framer-name="MP4"]');
                     const r = v.getBoundingClientRect();
-                    return !!named && r.width > 200 && r.top < 200;
+                    return !!named && r.width > 200 && r.top < 220;
                 });
                 if (byName) return byName;
 
-                // Fallback: topmost large autoplaying video in/near viewport
                 return videos
                     .map((v) => ({ v, r: v.getBoundingClientRect() }))
                     .filter(({ v, r }) => v.autoplay && r.width > 300 && r.height > 150 && r.top < 250)
@@ -6107,59 +6137,135 @@
             };
 
             const applyHeroVideo = () => {
-                const video = findHeroVideo();
+                const video = findHomeHeroVideo();
                 if (!video) return;
-                const current = video.currentSrc || video.src || "";
-                if (isAlreadyReveston(current)) return;
+                const current = video.currentSrc || video.getAttribute("src") || video.src || "";
+                if (/Reveston_Trailer\.mp4/i.test(current)) return;
+                if (video.dataset.cineartsHero === "1") return;
 
-                const sources = video.querySelectorAll("source");
-                if (sources.length) {
-                    sources.forEach((s) => s.setAttribute("src", HERO_VIDEO_SRC));
-                }
+                video.dataset.cineartsHero = "1";
+                video.querySelectorAll("source").forEach((s) => s.setAttribute("src", HERO_VIDEO_SRC));
                 video.setAttribute("src", HERO_VIDEO_SRC);
                 video.src = HERO_VIDEO_SRC;
                 video.muted = true;
                 video.loop = true;
                 video.playsInline = true;
-                video.load();
+                try { video.load(); } catch (_) {}
                 const playAttempt = video.play();
-                if (playAttempt && typeof playAttempt.catch === "function") {
-                    playAttempt.catch(() => {});
+                if (playAttempt && typeof playAttempt.catch === "function") playAttempt.catch(() => {});
+            };
+
+            const applyRevestonHeroText = () => {
+                if (!location.pathname.includes("home")) return;
+                const host = document.querySelector('[data-framer-name="Hero Section"] [data-framer-name="H1+SUB"]');
+                if (!(host instanceof HTMLElement)) return;
+
+                host.classList.add("cinearts-reveston-text-host");
+                host.style.setProperty("position", "relative", "important");
+
+                let img = host.querySelector(":scope > img.cinearts-reveston-hero-text");
+                if (!img) {
+                    img = document.createElement("img");
+                    img.className = "cinearts-reveston-hero-text";
+                    img.alt = "Reveston";
+                    img.decoding = "async";
+                    host.appendChild(img);
+                }
+                if (img.getAttribute("src") !== REVESTON_TEXT_SRC) {
+                    img.setAttribute("src", REVESTON_TEXT_SRC);
                 }
             };
 
-            applyHeroVideo();
-            window.addEventListener("load", applyHeroVideo);
-            document.addEventListener("framer:pageview", applyHeroVideo);
+            const applyTrustedByText = () => {
+                if (!location.pathname.includes("home")) return;
+                const oldText = "Trusted by over 1000+ brands";
+                const newText = "International Film Festivals Award Winning";
+                const nodes = document.querySelectorAll("p, h1, h2, h3, h4, span, div");
+                nodes.forEach((el) => {
+                    if (!(el instanceof HTMLElement)) return;
+                    if (el.childElementCount > 0) return;
+                    const text = (el.textContent || "").trim();
+                    if (text === oldText) el.textContent = newText;
+                });
+            };
+
+            const AWARD_LOGOS = Array.from({ length: 11 }, (_, i) =>
+                `/cinearts_assets/hero/AwardLogo-${String(i + 1).padStart(2, "0")}.png`
+            );
+
+            const applyAwardLogos = () => {
+                if (!location.pathname.includes("home")) return;
+                const bottom = document.querySelector('[data-framer-name="Bottom"]');
+                if (!(bottom instanceof HTMLElement)) return;
+
+                bottom.style.setProperty("position", "relative", "important");
+                bottom.style.setProperty("overflow", "visible", "important");
+
+                let strip = bottom.querySelector(":scope > .cinearts-award-strip");
+                if (!strip) {
+                    strip = document.createElement("div");
+                    strip.className = "cinearts-award-strip";
+                    AWARD_LOGOS.forEach((src, i) => {
+                        const img = document.createElement("img");
+                        img.src = src;
+                        img.alt = `Award Logo ${i + 1}`;
+                        img.decoding = "async";
+                        strip.appendChild(img);
+                    });
+                    bottom.appendChild(strip);
+                } else {
+                    const imgs = strip.querySelectorAll("img");
+                    imgs.forEach((img, i) => {
+                        if (AWARD_LOGOS[i] && img.getAttribute("src") !== AWARD_LOGOS[i]) {
+                            img.setAttribute("src", AWARD_LOGOS[i]);
+                        }
+                    });
+                }
+            };
+
+            const applyAll = () => {
+                if (busy) return;
+                busy = true;
+                try {
+                    applyLogo();
+                    applyHeroVideo();
+                    applyRevestonHeroText();
+                    applyTrustedByText();
+                    applyAwardLogos();
+                } finally {
+                    busy = false;
+                }
+            };
+
+            applyAll();
+            window.addEventListener("load", schedule);
+            document.addEventListener("framer:pageview", schedule);
+
             let retries = 0;
             const timer = setInterval(() => {
-                applyHeroVideo();
+                schedule();
                 retries += 1;
-                if (retries > 40) clearInterval(timer);
-            }, 250);
-            new MutationObserver(applyHeroVideo).observe(document.documentElement, {
+                if (retries > 30) clearInterval(timer);
+            }, 400);
+
+            // Debounced observer — never recurse into itself
+            new MutationObserver(schedule).observe(document.documentElement, {
                 childList: true,
-                subtree: true,
-                attributes: true,
-                attributeFilter: ["src"]
+                subtree: true
             });
 
             const wrapHistory = (method) => {
                 const original = history[method];
                 history[method] = function (...args) {
                     const result = original.apply(this, args);
-                    setTimeout(applyHeroVideo, 0);
-                    setTimeout(applyHeroVideo, 300);
-                    setTimeout(applyHeroVideo, 800);
+                    schedule();
+                    setTimeout(schedule, 400);
                     return result;
                 };
             };
             wrapHistory("pushState");
             wrapHistory("replaceState");
-            window.addEventListener("popstate", () => {
-                setTimeout(applyHeroVideo, 0);
-                setTimeout(applyHeroVideo, 300);
-            });
+            window.addEventListener("popstate", schedule);
         })();
     </script>
     <script>
