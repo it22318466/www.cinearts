@@ -5892,7 +5892,7 @@
                 <div class="framer-pqH5Y framer-wi491e framer-v-wi491e" data-framer-name="Start" data-highlight="true" style="height:100%;width:100%">
                     <div class="framer-ekz05t" data-framer-name="BG" style="background-color:var(--token-6983c6fb-b015-43ea-b1f0-cc4b720dc51e, rgb(0, 0, 0))">
                         <div class="framer-6j5p0w-container">
-                            <!--$--><video src="https://framerusercontent.com/assets/7cqfWraG9lldGqXKlmqPY8EWVM.mp4" autoplay preload="metadata" muted playsinline style="cursor:auto;width:100%;height:100%;border-radius:0px;display:block;object-fit:cover;background-color:rgba(0, 0, 0, 0);object-position:50% 50%"></video>
+                            <!--$--><video src="/cinearts_assets/hero/Reveston_Trailer.mp4" autoplay preload="metadata" muted playsinline style="cursor:auto;width:100%;height:100%;border-radius:0px;display:block;object-fit:cover;background-color:rgba(0, 0, 0, 0);object-position:50% 50%"></video>
                             <!--/$-->
                         </div>
                     </div>
@@ -5980,7 +5980,10 @@
     </div>
     <style id="cinearts-logo-override">
         [data-framer-name="Logo"] {
-            background-image: none !important;
+            background-image: url("/cinearts_assets/Header/Logo_Cinearts.png") !important;
+            background-repeat: no-repeat !important;
+            background-position: left center !important;
+            background-size: contain !important;
             mix-blend-mode: normal !important;
             position: relative !important;
         }
@@ -5998,6 +6001,14 @@
         .framer-1l7eto9,
         [data-framer-name="Logo"] {
             mix-blend-mode: normal !important;
+        }
+        .framer-1l7eto9 {
+            width: 170px !important;
+            height: 46px !important;
+        }
+        [data-framer-name="Logo"] {
+            width: 169px !important;
+            height: 46px !important;
         }
         [data-framer-name="Hero Section"] [data-framer-name="H1+SUB"] {
             position: relative !important;
@@ -6065,7 +6076,116 @@
     </style>
     <script>
         (() => {
-            const LOGO_SRC = "/cinearts_assets/Header/Logo_Cinearts.png";
+            const LOGO_SRC = "/cinearts_ass            const applyCelebratedText = () => {
+                if (!location.pathname.includes("home")) return;
+
+                const oldText = "Driven by Strategy, fueled by imagination. We craft cinematic solutions that help Brands stand out and thrive in the digital age";
+                document.querySelectorAll("p, h1, h2, h3, h4, span, div").forEach((el) => {
+                    if (!(el instanceof HTMLElement)) return;
+                    if ((el.textContent || "").trim() === oldText) {
+                        el.innerHTML = "Celebrated on Global <em>Stages</em>. Selected for the 99th Oscars, <em>Riverstone</em> delivers unforgettable Cinema.";
+                    }
+                });
+            };
+
+            const AWARD_LOGOS = Array.from({ length: 11 }, (_, i) =>
+ty("background-image", "none", "important");
+                    target.style.setProperty("mix-blend-mode", "normal", "important");
+                    target.style.setProperty("position", "relative", "important");
+                    if (target.parentElement instanceof HTMLElement) {
+                        target.parentElement.style.setProperty("mix-blend-mode", "normal", "important");
+                    }
+                    let img = target.querySelector(":scope > img.cinearts-logo-img");
+                    if (!img) {
+                        img = document.createElement("img");
+                        img.className = "cinearts-logo-img";
+                        img.alt = "Cinearts";
+                        img.decoding = "async";
+                        target.appendChild(img);
+                    }
+                    if (img.getAttribute("src") !== LOGO_SRC) img.setAttribute("src", LOGO_SRC);
+                });
+            };
+
+            const findHomeHeroVideo = () => {
+                // Only replace the /home hero video — never the landing intro clip.
+                if (!location.pathname.includes("home")) return null;
+                const videos = [...document.querySelectorAll("video")];
+                if (!videos.length) return null;
+
+                const byOriginal = videos.find((v) => {
+                    const src = v.currentSrc || v.src || "";
+                    return HERO_MARKERS.some((m) => src.includes(m));
+                });
+                if (byOriginal) return byOriginal;
+
+                const byName = videos.find((v) => {
+                    const named = v.closest('[data-framer-name="MP4"]');
+                    const r = v.getBoundingClientRect();
+                    return !!named && r.width > 200 && r.top < 220;
+                });
+                if (byName) return byName;
+
+                return videos
+                    .map((v) => ({ v, r: v.getBoundingClientRect() }))
+                    .filter(({ v, r }) => v.autoplay && r.width > 300 && r.height > 150 && r.top < 250)
+                    .sort((a, b) => a.r.top - b.r.top)[0]?.v || null;
+            };
+
+            const applyHeroVideo = () => {
+                const video = findHomeHeroVideo();
+                if (!video) return;
+                const current = video.currentSrc || video.getAttribute("src") || video.src || "";
+                if (/Reveston_Trailer\.mp4/i.test(current)) return;
+                if (video.dataset.cineartsHero === "1") return;
+
+                video.dataset.cineartsHero = "1";
+                video.querySelectorAll("source").forEach((s) => s.setAttribute("src", HERO_VIDEO_SRC));
+                video.setAttribute("src", HERO_VIDEO_SRC);
+                video.src = HERO_VIDEO_SRC;
+                video.muted = true;
+                video.loop = true;
+                video.playsInline = true;
+                try { video.load(); } catch (_) {}
+                const playAttempt = video.play();
+                if (playAttempt && typeof playAttempt.catch === "function") playAttempt.catch(() => {});
+            };
+
+            const applyRevestonHeroText = () => {
+                if (!location.pathname.includes("home")) return;
+                const host = document.querySelector('[data-framer-name="Hero Section"] [data-framer-name="H1+SUB"]');
+                if (!(host instanceof HTMLElement)) return;
+
+                host.classList.add("cinearts-reveston-text-host");
+                host.style.setProperty("position", "relative", "important");
+
+                let img = host.querySelector(":scope > img.cinearts-reveston-hero-text");
+                if (!img) {
+                    img = document.createElement("img");
+                    img.className = "cinearts-reveston-hero-text";
+                    img.alt = "Reveston";
+                    img.decoding = "async";
+                    host.appendChild(img);
+                }
+                if (img.getAttribute("src") !== REVESTON_TEXT_SRC) {
+                    img.setAttribute("src", REVESTON_TEXT_SRC);
+                }
+            };
+
+            const applyTrustedByText = () => {
+                if (!location.pathname.includes("home")) return;
+                const oldText = "Trusted by over 1000+ brands";
+                const newText = "International Film Festivals Award Winning";
+                const nodes = document.querySelectorAll("p, h1, h2, h3, h4, span, div");
+                nodes.forEach((el) => {
+                    if (!(el instanceof HTMLElement)) return;
+                    if (el.childElementCount > 0) return;
+                    const text = (el.textContent || "").trim();
+                    if (text === oldText) el.textContent = newText;
+                });
+            };
+
+            const applyCelebratedText = () => {`n                if (!location.pathname.includes("home")) return;`n                      const applyCelebratedText = () => {`n                if (!location.pathname.includes("home")) return;`n                c                       const applyCelebratedText = () => {`n                if (!location.pathname.includes("home")) return;`n                               const applyCelebratedText = () => {`n                if (!locati            const LOGO_SRC = "/cinearts_assets/Header/Logo_Cinearts.png";
             const HERO_VIDEO_SRC = "/cinearts_assets/hero/Reveston_Trailer.mp4";
             const REVESTON_TEXT_SRC = "/cinearts_assets/hero/Logo_Reveston.png";
             const HERO_MARKERS = [
@@ -6383,7 +6503,70 @@
     </div>
     <!-- Start of bodyEnd -->
 
-    <!-- End of bodyEnd -->
-</body>
+    <script>
+        (() => {
+            const VIDEO_SRC = "/cinearts_assets/hero/Reveston_Trailer.mp4";
+            const isHomePage = () => location.pathname.replace(/\/+$/, "") === "/home";
 
-</html>
+            const applyHomeHeroVideo = () => {
+                if (!isHomePage()) return;
+                const video = document.querySelector('[data-framer-name="MP4"] video');
+                if (!(video instanceof HTMLVideoElement)) return;
+
+                if (video.getAttribute("src") !== VIDEO_SRC) {
+                    video.querySelectorAll("source").forEach((source) => source.setAttribute("src", VIDEO_SRC));
+                    video.setAttribute("src", VIDEO_SRC);
+                    video.load();
+                }
+
+                video.autoplay = true;
+                video.muted = true;
+                video.playsInline = true;
+                if (video.paused) video.play().catch(() => {});
+            };
+
+            applyHomeHeroVideo();
+            new MutationObserver(applyHomeHeroVideo).observe(document.documentElement, {
+                childList: true,
+                subtree: true,
+                attributes: true,
+                attributeFilter: ["src"]
+            });
+            document.addEventListener("framer:pageview", applyHomeHeroVideo);
+            window.addEventListener("popstate", applyHomeHeroVideo);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const IMAGE_SRC = "/cinearts_assets/hero/Logo_Reveston.png";
+            const isHomePage = () => location.pathname.replace(/\/+$/, "") === "/home";
+
+            const applyRevestonHeroImage = () => {
+                if (!isHomePage()) return;
+                const host = document.querySelector('[data-framer-name="Hero Section"] [data-framer-name="H1+SUB"]');
+                if (!(host instanceof HTMLElement)) return;
+
+                host.classList.add("cinearts-reveston-text-host");
+                let image = host.querySelector(":scope > img.cinearts-reveston-hero-text");
+                if (!image) {
+                    image = document.createElement("img");
+                    image.className = "cinearts-reveston-hero-text";
+                    image.alt = "Reveston";
+                    image.decoding = "async";
+                    host.appendChild(image);
+                }
+                if (image.getAttribute("src") !== IMAGE_SRC) image.setAttribute("src", IMAGE_SRC);
+            };
+
+            applyRevestonHeroImage();
+            new MutationObserver(applyRevestonHeroImage).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyRevestonHeroImage);
+            window.addEventListener("popstate", applyRevestonHeroImage);
+        })();
+    </script>
+
+    <!-- End of bodyEnd -->
