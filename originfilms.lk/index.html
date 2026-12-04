@@ -6569,4 +6569,184 @@ ty("background-image", "none", "important");
         })();
     </script>
 
+    <style>
+        [data-framer-name="Hero Section"].cinearts-riverston-caption-section {
+            min-height: calc(100vh + 76px) !important;
+        }
+        .framer-1mz6bek.cinearts-riverston-caption,
+        .cinearts-riverston-caption [data-framer-name="Sub"] {
+            height: auto !important;
+            min-height: 27px !important;
+            overflow: visible !important;
+        }
+        .cinearts-riverston-word {
+            color: inherit !important;
+            filter: none !important;
+            font-family: "Great Vibes", sans-serif !important;
+            font-size: 36px !important;
+            font-style: normal !important;
+            font-weight: 400 !important;
+            letter-spacing: -0.04em !important;
+            line-height: 0.9em !important;
+            opacity: 1 !important;
+            transition: none !important;
+        }
+        .framer-1ewrns3-container.cinearts-home-award-host {
+            visibility: hidden !important;
+        }
+        .framer-98dqc1.cinearts-home-award-layout {
+            position: relative !important;
+            overflow: visible !important;
+            z-index: 20 !important;
+        }
+        .framer-98dqc1.cinearts-home-award-layout > .cinearts-home-award-marquee {
+            position: absolute !important;
+            top: 45px !important;
+            left: 0 !important;
+            width: 100% !important;
+            height: 106px !important;
+            display: block !important;
+            overflow: hidden !important;
+            visibility: visible !important;
+            z-index: 30 !important;
+            pointer-events: none !important;
+            background: transparent !important;
+        }
+        .cinearts-home-award-track {
+            position: absolute !important;
+            top: 0 !important;
+            left: 0 !important;
+            display: flex !important;
+            align-items: center !important;
+            gap: 0 !important;
+            width: max-content !important;
+            height: 100% !important;
+            animation: cinearts-home-award-scroll 18s linear infinite !important;
+            will-change: transform;
+        }
+        .cinearts-home-award-group {
+            display: flex !important;
+            flex: 0 0 auto !important;
+            align-items: center !important;
+            gap: clamp(8px, 1.2vw, 18px) !important;
+            padding-right: clamp(8px, 1.2vw, 18px) !important;
+        }
+        .cinearts-home-award-track img {
+            display: block !important;
+            flex: 0 0 auto !important;
+            width: clamp(66px, 9.3vw, 108px) !important;
+            height: 98px !important;
+            object-fit: contain !important;
+        }
+        @keyframes cinearts-home-award-scroll {
+            from { transform: translateX(0); }
+            to { transform: translateX(-50%); }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .cinearts-home-award-track {
+                animation-duration: 60s !important;
+            }
+        }
+    </style>
+    <script>
+        (() => {
+            const AWARD_LOGOS = Array.from({ length: 11 }, (_, i) =>
+                `/cinearts_assets/hero/AwardLogo-${String(i + 1).padStart(2, "0")}.png`
+            );
+
+            const applyHomeAwardLogos = () => {
+                if (location.pathname.replace(/\/+$/, "") !== "/home") return;
+                const bottom = document.querySelector('[data-framer-name="Bottom"]');
+                if (!(bottom instanceof HTMLElement)) return;
+                const heroSection = bottom.closest('[data-framer-name="Hero Section"]');
+                if (heroSection instanceof HTMLElement) {
+                    heroSection.classList.add("cinearts-riverston-caption-section");
+                }
+                const awardHeading = [...bottom.querySelectorAll("p")].find((el) =>
+                    (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim()
+                    === "International Film Festivals Award Winning"
+                );
+                if (!(awardHeading instanceof HTMLParagraphElement)) return;
+
+                const host = bottom.querySelector(".framer-1ewrns3-container");
+                if (!(host instanceof HTMLElement)) return;
+                host.classList.add("cinearts-home-award-host");
+                const layout = host.parentElement;
+                if (!(layout instanceof HTMLElement)) return;
+                layout.classList.add("cinearts-home-award-layout");
+
+                let marquee = layout.querySelector(":scope > .cinearts-home-award-marquee");
+                if (!marquee) {
+                    marquee = document.createElement("div");
+                    marquee.className = "cinearts-home-award-marquee";
+                    layout.appendChild(marquee);
+                }
+
+                let track = marquee.querySelector(":scope > .cinearts-home-award-track");
+                if (!track) {
+                    track = document.createElement("div");
+                    track.className = "cinearts-home-award-track";
+                    marquee.appendChild(track);
+                }
+
+                let groups = [...track.children].filter((child) => child.classList.contains("cinearts-home-award-group"));
+                if (groups.length !== 2 || groups.some((group) => group.querySelectorAll("img").length !== AWARD_LOGOS.length)) {
+                    track.replaceChildren();
+                    groups = [];
+                    for (let copy = 0; copy < 2; copy += 1) {
+                        const group = document.createElement("div");
+                        group.className = "cinearts-home-award-group";
+                        if (copy === 1) group.setAttribute("aria-hidden", "true");
+                        AWARD_LOGOS.forEach((src, i) => {
+                            const img = document.createElement("img");
+                            img.src = src;
+                            img.alt = copy === 0 ? `Award Logo ${i + 1}` : "";
+                            img.decoding = "async";
+                            group.appendChild(img);
+                        });
+                        track.appendChild(group);
+                        groups.push(group);
+                    }
+                } else {
+                    groups.forEach((group, copy) => {
+                        group.querySelectorAll("img").forEach((img, i) => {
+                            if (AWARD_LOGOS[i] && img.getAttribute("src") !== AWARD_LOGOS[i]) {
+                                img.setAttribute("src", AWARD_LOGOS[i]);
+                            }
+                            img.alt = copy === 0 ? `Award Logo ${i + 1}` : "";
+                        });
+                        if (copy === 1) group.setAttribute("aria-hidden", "true");
+                    });
+                }
+
+                let caption = layout.querySelector(":scope > .cinearts-riverston-caption");
+                if (!caption) {
+                    const headingWrap = awardHeading.closest('[data-framer-name="Sub-wrap"]');
+                    if (!(headingWrap instanceof HTMLElement)) return;
+                    caption = headingWrap.cloneNode(true);
+                    caption.classList.add("cinearts-riverston-caption");
+                    layout.appendChild(caption);
+                }
+
+                const captionText = caption.querySelector("p");
+                if (captionText) {
+                    const captionMarkup = "<strong>Watch</strong> <strong>the</strong> <em class=\"cinearts-riverston-word\">Riverston</em> <strong>Trailer</strong>";
+                    if (captionText.innerHTML !== captionMarkup) {
+                        captionText.innerHTML = captionMarkup;
+                    }
+                    captionText.style.setProperty("font-size", "35px", "important");
+                    captionText.style.setProperty("line-height", "1.8em", "important");
+                }
+            };
+
+            applyHomeAwardLogos();
+            new MutationObserver(applyHomeAwardLogos).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyHomeAwardLogos);
+            window.addEventListener("popstate", applyHomeAwardLogos);
+        })();
+    </script>
+
     <!-- End of bodyEnd -->
