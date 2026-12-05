@@ -6583,7 +6583,7 @@ ty("background-image", "none", "important");
             width: 100vw !important;
             max-width: 100% !important;
             padding: 18px 16px !important;
-            margin: 0 auto 24px !important;
+            margin: 0 auto 8px !important;
             background: #000 !important;
             color: #fff !important;
             font-family: "Geist", sans-serif !important;
@@ -6644,6 +6644,42 @@ ty("background-image", "none", "important");
             backface-visibility: hidden !important;
             transform: rotateY(180deg) !important;
             box-shadow: 0 14px 36px rgb(0 0 0 / 46%) !important;
+        }
+        .cinearts-hiripoda-wessa-stage {
+            position: relative !important;
+            left: 50% !important;
+            width: min(85vw, 900px) !important;
+            max-width: 85vw !important;
+            aspect-ratio: 1280 / 733 !important;
+            margin: 0 0 36px !important;
+            overflow: hidden !important;
+            border-radius: 10px !important;
+            background: #000 !important;
+            transform: translateX(-50%) !important;
+        }
+        .cinearts-hiripoda-wessa-image {
+            position: absolute !important;
+            inset: 0 !important;
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: contain !important;
+        }
+        .cinearts-hiripoda-wessa-cast {
+            position: absolute !important;
+            bottom: 0 !important;
+            height: 76% !important;
+            max-width: 46% !important;
+            width: auto !important;
+            object-fit: contain !important;
+            object-position: bottom center !important;
+            z-index: 2 !important;
+        }
+        .cinearts-hiripoda-wessa-cast-one {
+            left: 23% !important;
+        }
+        .cinearts-hiripoda-wessa-cast-two {
+            right: 23% !important;
         }
         @media (max-width: 809px) {
             .cinearts-special-screening-marquee {
@@ -6927,11 +6963,13 @@ ty("background-image", "none", "important");
             const sizeScreeningCylinder = (track) => {
                 const viewportWidth = window.innerWidth;
                 const isMobile = viewportWidth <= 809;
-                const cardWidth = isMobile
+                const desiredCardWidth = isMobile
                     ? Math.min(220, Math.max(150, viewportWidth * 0.42))
                     : Math.min(300, Math.max(190, viewportWidth * 0.2));
                 const cardHeight = isMobile ? 270 : 340;
                 const radius = Math.min(viewportWidth * 0.45, 620);
+                const slotWidth = 2 * radius * Math.sin(Math.PI / 14);
+                const cardWidth = Math.min(desiredCardWidth, slotWidth * 0.94);
                 track.querySelectorAll(".cinearts-special-screening-panel").forEach((panel) => {
                     const index = Number(panel.dataset.screeningIndex);
                     const copy = Number(panel.dataset.screeningCopy);
@@ -7028,6 +7066,49 @@ ty("background-image", "none", "important");
                     sizeScreeningCylinder(cylinderTrack);
                     startScreeningCylinder(cylinderTrack);
                 }
+
+                let wessaStage = content.querySelector(":scope > .cinearts-hiripoda-wessa-stage");
+                const existingWessaImage = content.querySelector(":scope > .cinearts-hiripoda-wessa-image");
+                if (!wessaStage) {
+                    wessaStage = document.createElement("div");
+                    wessaStage.className = "cinearts-hiripoda-wessa-stage";
+                    marquee.insertAdjacentElement("afterend", wessaStage);
+                }
+
+                let wessaImage = wessaStage.querySelector(":scope > .cinearts-hiripoda-wessa-image");
+                if (!wessaImage && existingWessaImage) {
+                    wessaImage = existingWessaImage;
+                    wessaStage.appendChild(wessaImage);
+                }
+                if (!wessaImage) {
+                    wessaImage = document.createElement("img");
+                    wessaImage.className = "cinearts-hiripoda-wessa-image";
+                    wessaImage.alt = "Hiripoda Wessa";
+                    wessaImage.decoding = "async";
+                    wessaImage.loading = "lazy";
+                    wessaStage.appendChild(wessaImage);
+                }
+                const wessaImageSrc = "/cinearts_assets/Section%20-%204/Hiripoda-Wessa.jpg";
+                if (wessaImage.getAttribute("src") !== wessaImageSrc) {
+                    wessaImage.setAttribute("src", wessaImageSrc);
+                }
+
+                ["1.png", "2.png"].forEach((filename, index) => {
+                    const className = `cinearts-hiripoda-wessa-cast cinearts-hiripoda-wessa-cast-${index === 0 ? "one" : "two"}`;
+                    let castImage = wessaStage.querySelector(`:scope > img.cinearts-hiripoda-wessa-cast-${index === 0 ? "one" : "two"}`);
+                    if (!castImage) {
+                        castImage = document.createElement("img");
+                        castImage.className = className;
+                        castImage.alt = `Hiripoda Wessa cast portrait ${index + 1}`;
+                        castImage.decoding = "async";
+                        castImage.loading = "lazy";
+                        wessaStage.appendChild(castImage);
+                    }
+                    const castImageSrc = `/cinearts_assets/Section%20-%204/${filename}`;
+                    if (castImage.getAttribute("src") !== castImageSrc) {
+                        castImage.setAttribute("src", castImageSrc);
+                    }
+                });
             };
 
             applySpecialScreeningTitle();
