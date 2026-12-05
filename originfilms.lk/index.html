@@ -6611,6 +6611,45 @@ ty("background-image", "none", "important");
                 font-size: 55px !important;
             }
         }
+        .cinearts-special-screening-marquee {
+            position: relative !important;
+            left: 50% !important;
+            width: 100vw !important;
+            height: 480px !important;
+            margin: 0 0 36px !important;
+            overflow: hidden !important;
+            transform: translateX(-50%) !important;
+            background: #000 !important;
+            perspective: 2200px !important;
+            perspective-origin: 50% 50% !important;
+        }
+        .cinearts-special-screening-track {
+            position: absolute !important;
+            top: 50% !important;
+            left: 50% !important;
+            width: 0 !important;
+            height: 0 !important;
+            transform-style: preserve-3d !important;
+            will-change: transform;
+        }
+        .cinearts-special-screening-panel {
+            position: absolute !important;
+            transform-style: preserve-3d !important;
+        }
+        .cinearts-special-screening-card {
+            display: block !important;
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover !important;
+            backface-visibility: hidden !important;
+            transform: rotateY(180deg) !important;
+            box-shadow: 0 14px 36px rgb(0 0 0 / 46%) !important;
+        }
+        @media (max-width: 809px) {
+            .cinearts-special-screening-marquee {
+                height: 400px !important;
+            }
+        }
         [data-framer-name="Hero Section"].cinearts-riverston-caption-section {
             min-height: calc(100vh + 550px) !important;
         }
@@ -6885,6 +6924,52 @@ ty("background-image", "none", "important");
 
     <script>
         (() => {
+            const sizeScreeningCylinder = (track) => {
+                const viewportWidth = window.innerWidth;
+                const isMobile = viewportWidth <= 809;
+                const cardWidth = isMobile
+                    ? Math.min(220, Math.max(150, viewportWidth * 0.42))
+                    : Math.min(300, Math.max(190, viewportWidth * 0.2));
+                const cardHeight = isMobile ? 270 : 340;
+                const radius = Math.min(viewportWidth * 0.45, 620);
+                track.querySelectorAll(".cinearts-special-screening-panel").forEach((panel) => {
+                    const index = Number(panel.dataset.screeningIndex);
+                    const copy = Number(panel.dataset.screeningCopy);
+                    const halfTurnStep = 180 / 7;
+                    const rearAngle = 270 - halfTurnStep / 2 - index * halfTurnStep;
+                    const angle = rearAngle + copy * 180;
+                    panel.dataset.screeningPanelAngle = String(angle);
+                    panel.style.width = `${cardWidth}px`;
+                    panel.style.height = `${cardHeight}px`;
+                    panel.style.left = `${-cardWidth / 2}px`;
+                    panel.style.top = `${-cardHeight / 2}px`;
+                    panel.style.transform = `rotateY(${angle}deg) translateZ(${radius}px)`;
+                });
+            };
+
+            const startScreeningCylinder = (track) => {
+                if (track.dataset.cineartsCylinderAnimation === "1") return;
+                track.dataset.cineartsCylinderAnimation = "1";
+                const duration = window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 90000 : 28000;
+                const startTime = performance.now();
+                const animate = (now) => {
+                    if (!track.isConnected) return;
+                    const progress = ((now - startTime) % duration) / duration;
+                    const rotation = -progress * 180;
+                    track.style.transform = `rotateY(${rotation}deg)`;
+                    track.querySelectorAll(".cinearts-special-screening-panel").forEach((panel) => {
+                        const panelAngle = Number(panel.dataset.screeningPanelAngle);
+                        const worldAngle = ((panelAngle + rotation) % 360 + 360) % 360;
+                        const onRearHemisphere = worldAngle > 90 && worldAngle < 270;
+                        panel.style.visibility = onRearHemisphere ? "visible" : "hidden";
+                        if (onRearHemisphere) panel.removeAttribute("aria-hidden");
+                        else panel.setAttribute("aria-hidden", "true");
+                    });
+                    requestAnimationFrame(animate);
+                };
+                requestAnimationFrame(animate);
+            };
+
             const applySpecialScreeningTitle = () => {
                 if (!location.pathname.includes("home")) return;
                 const sectionTitle = document.querySelector(".framer-uf9o1");
@@ -6900,6 +6985,49 @@ ty("background-image", "none", "important");
                     screeningTitle.innerHTML = '<span class="cinearts-special-screening-word">Riverstone </span><span class="cinearts-special-screening-word cinearts-special-word">Special </span><span class="cinearts-special-screening-word">Screening</span>';
                     content.insertBefore(screeningTitle, sectionTitle);
                 }
+
+                let marquee = content.querySelector(":scope > .cinearts-special-screening-marquee");
+                if (!marquee) {
+                    const imageUrls = Array.from({ length: 7 }, (_, index) =>
+                        `/cinearts_assets/Section%20-%203/SpecialScreening_${index + 1}.jpeg`
+                    );
+                    marquee = document.createElement("div");
+                    marquee.className = "cinearts-special-screening-marquee";
+                    marquee.setAttribute("role", "region");
+                    marquee.setAttribute("aria-label", "Riverstone special screening photos");
+                    const track = document.createElement("div");
+                    track.className = "cinearts-special-screening-track";
+                    track.dataset.cineartsCylinder = "1";
+                    marquee.appendChild(track);
+
+                    for (let copy = 0; copy < 2; copy += 1) {
+                        imageUrls.forEach((src, index) => {
+                            const panel = document.createElement("div");
+                            const image = document.createElement("img");
+                            panel.className = "cinearts-special-screening-panel";
+                            panel.dataset.screeningIndex = String(index);
+                            panel.dataset.screeningCopy = String(copy);
+                            panel.style.visibility = "hidden";
+                            panel.setAttribute("aria-hidden", "true");
+                            image.className = "cinearts-special-screening-card";
+                            image.src = src;
+                            image.alt = `Special screening photo ${index + 1}`;
+                            image.decoding = "async";
+                            image.draggable = false;
+                            panel.appendChild(image);
+                            track.appendChild(panel);
+                        });
+                    }
+                    sizeScreeningCylinder(track);
+                    startScreeningCylinder(track);
+                    screeningTitle.insertAdjacentElement("afterend", marquee);
+                }
+
+                const cylinderTrack = marquee.querySelector(".cinearts-special-screening-track");
+                if (cylinderTrack instanceof HTMLElement) {
+                    sizeScreeningCylinder(cylinderTrack);
+                    startScreeningCylinder(cylinderTrack);
+                }
             };
 
             applySpecialScreeningTitle();
@@ -6909,6 +7037,10 @@ ty("background-image", "none", "important");
             });
             document.addEventListener("framer:pageview", applySpecialScreeningTitle);
             window.addEventListener("popstate", applySpecialScreeningTitle);
+            window.addEventListener("resize", () => {
+                const track = document.querySelector(".cinearts-special-screening-marquee .cinearts-special-screening-track");
+                if (track instanceof HTMLElement) sizeScreeningCylinder(track);
+            });
         })();
     </script>
 
