@@ -7125,4 +7125,52 @@ ty("background-image", "none", "important");
         })();
     </script>
 
+    <script>
+        (() => {
+            const applyStoriesImages = () => {
+                if (location.pathname.replace(/\/+$/, "") !== "/home") return;
+                const textNodes = [...document.querySelectorAll("h1, h2, h3, h4, p, span, div")];
+                const title = textNodes
+                    .filter((el) => {
+                        const text = (el.innerText || el.textContent || "").replace(/\s+/g, " ").trim().toLowerCase();
+                        return text.includes("stories") && text.includes("connect") && text.includes("every home");
+                    })
+                    .sort((a, b) => a.querySelectorAll("*").length - b.querySelectorAll("*").length)[0];
+                if (!(title instanceof HTMLElement)) return;
+
+                let section = title;
+                let images = [];
+                let nearestImageSet = [];
+                while (section && section !== document.body) {
+                    images = [...section.querySelectorAll("img")].filter((image) => {
+                        const imageTop = image.getBoundingClientRect().top;
+                        const titleBottom = title.getBoundingClientRect().bottom;
+                        return imageTop === 0 || titleBottom === 0 || imageTop >= titleBottom - 8;
+                    });
+                    if (images.length && !nearestImageSet.length) nearestImageSet = images;
+                    if (images.length >= 12) break;
+                    section = section.parentElement;
+                }
+                if (images.length < 12) images = nearestImageSet;
+                if (!images.length) return;
+
+                images.forEach((image, index) => {
+                    const storyNumber = (index % 12) + 1;
+                    const src = `/cinearts_assets/Section%20-%205/Stories-${storyNumber}.jpg`;
+                    if (image.getAttribute("src") !== src) image.setAttribute("src", src);
+                    image.removeAttribute("srcset");
+                    image.alt = `Stories image ${storyNumber}`;
+                });
+            };
+
+            applyStoriesImages();
+            new MutationObserver(applyStoriesImages).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyStoriesImages);
+            window.addEventListener("popstate", applyStoriesImages);
+        })();
+    </script>
+
     <!-- End of bodyEnd -->
