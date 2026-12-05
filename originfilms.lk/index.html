@@ -6570,6 +6570,47 @@ ty("background-image", "none", "important");
     </script>
 
     <style>
+        .framer-zsmdek h2 {
+            font-style: italic !important;
+        }
+        .cinearts-special-screening {
+            position: relative !important;
+            box-sizing: border-box !important;
+            display: flex !important;
+            flex-wrap: wrap !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 100vw !important;
+            max-width: 100% !important;
+            padding: 18px 16px !important;
+            margin: 0 auto 24px !important;
+            background: #000 !important;
+            color: #fff !important;
+            font-family: "Geist", sans-serif !important;
+            font-size: 84px !important;
+            font-weight: 500 !important;
+            letter-spacing: -0.04em !important;
+            line-height: 1.1em !important;
+            text-align: center !important;
+        }
+        .cinearts-special-screening .cinearts-special-screening-word {
+            display: inline-block !important;
+            white-space: pre !important;
+        }
+        .cinearts-special-screening .cinearts-special-word {
+            font-family: "Great Vibes", sans-serif !important;
+            font-size: 73px !important;
+            font-style: italic !important;
+            font-weight: 400 !important;
+            letter-spacing: -0.04em !important;
+            line-height: 0.8em !important;
+            margin-right: 0.4em !important;
+        }
+        @media (max-width: 809px) {
+            .cinearts-special-screening {
+                font-size: 55px !important;
+            }
+        }
         [data-framer-name="Hero Section"].cinearts-riverston-caption-section {
             min-height: calc(100vh + 550px) !important;
         }
@@ -6844,26 +6885,30 @@ ty("background-image", "none", "important");
 
     <script>
         (() => {
-            const OLD_COPY = "Driven by Strategy, fueled by imagination. We craft cinematic solutions that help Brands stand out and thrive in the digital age";
-            const NEW_COPY = "Celebrated on Global <em>Stages</em>. Selected for the 99th Oscars, <em>Riverstone</em> delivers unforgettable Cinema.";
-
-            const applyCelebratedCopy = () => {
+            const applySpecialScreeningTitle = () => {
                 if (!location.pathname.includes("home")) return;
-                document.querySelectorAll("p, h1, h2, h3, h4").forEach((element) => {
-                    if (!(element instanceof HTMLElement)) return;
-                    if ((element.textContent || "").replace(/\s+/g, " ").trim() === OLD_COPY) {
-                        element.innerHTML = NEW_COPY;
-                    }
-                });
+                const sectionTitle = document.querySelector(".framer-uf9o1");
+                const content = sectionTitle && sectionTitle.closest(".framer-1te8nsk");
+                if (!(sectionTitle instanceof HTMLElement) || !(content instanceof HTMLElement)) return;
+
+                let screeningTitle = content.querySelector(":scope > .cinearts-special-screening");
+                if (!screeningTitle) {
+                    screeningTitle = document.createElement("h2");
+                    screeningTitle.className = "cinearts-special-screening";
+                    screeningTitle.setAttribute("role", "heading");
+                    screeningTitle.setAttribute("aria-level", "2");
+                    screeningTitle.innerHTML = '<span class="cinearts-special-screening-word">Riverstone </span><span class="cinearts-special-screening-word cinearts-special-word">Special </span><span class="cinearts-special-screening-word">Screening</span>';
+                    content.insertBefore(screeningTitle, sectionTitle);
+                }
             };
 
-            applyCelebratedCopy();
-            new MutationObserver(applyCelebratedCopy).observe(document.documentElement, {
+            applySpecialScreeningTitle();
+            new MutationObserver(applySpecialScreeningTitle).observe(document.documentElement, {
                 childList: true,
                 subtree: true
             });
-            document.addEventListener("framer:pageview", applyCelebratedCopy);
-            window.addEventListener("popstate", applyCelebratedCopy);
+            document.addEventListener("framer:pageview", applySpecialScreeningTitle);
+            window.addEventListener("popstate", applySpecialScreeningTitle);
         })();
     </script>
 
