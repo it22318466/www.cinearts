@@ -2670,7 +2670,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 height: "100%",
                                                 id: "AzpaiX6nx",
                                                 layoutId: "AzpaiX6nx",
-                                                MhSoOa3kX: "Trusted by the visionaries",
+                                                MhSoOa3kX: "Behind iconic teledramas",
                                                 width: "100%",
                                                 YWGTGzcol: "var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173))"
                                             })
@@ -2732,7 +2732,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     style: {
                                                         width: "100%"
                                                     },
-                                                    text: "Together, we transform ideas into visuals that leave your brand unforgettable in the hearts and minds of people.",
+                                                    text: "From script to screen, we craft visuals that leave your teledrama unforgettable in the hearts and minds of audiences.",
                                                     transitionEndPercentage: 80,
                                                     transitionStartPercentage: 0,
                                                     width: "100%"
