@@ -7173,4 +7173,83 @@ ty("background-image", "none", "important");
         })();
     </script>
 
+    <script>
+        (() => {
+            const movieSrc = "/cinearts_assets/Section%20-%207/Movie_1.jpg";
+            const applyResearchMovie = () => {
+                const stepSection = document.querySelector('[data-framer-name="Step Section"]');
+                if (!stepSection) return;
+
+                const researchStep = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Research & Refine")
+                );
+                const itemWrap = researchStep && researchStep.closest('[data-framer-name="Step Item Wrap"]');
+                const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
+                if (!imageWrap) return;
+
+                const imageHost = imageWrap;
+                let image = imageHost.querySelector(":scope > img.cinearts-research-movie");
+                itemWrap.style.position = "relative";
+                imageWrap.style.setProperty("position", "absolute", "important");
+                imageWrap.style.setProperty("inset", "0", "important");
+                imageWrap.style.setProperty("width", "100%", "important");
+                imageWrap.style.setProperty("height", "100%", "important");
+                imageWrap.style.setProperty("max-width", "none", "important");
+                imageWrap.style.setProperty("max-height", "none", "important");
+                imageWrap.style.setProperty("z-index", "1", "important");
+                imageWrap.style.setProperty("border-radius", "8px", "important");
+                imageWrap.style.overflow = "hidden";
+                imageWrap.style.setProperty("box-sizing", "border-box", "important");
+                imageWrap.style.setProperty("padding", "0", "important");
+                imageWrap.style.setProperty("border", "0", "important");
+                imageWrap.style.setProperty("background", "transparent", "important");
+                imageWrap.style.setProperty("box-shadow", "none", "important");
+                if (!image) {
+                    image = document.createElement("img");
+                    image.className = "cinearts-research-movie";
+                    image.alt = "Movie still from Aloka Upadapi";
+                    image.decoding = "async";
+                    image.loading = "eager";
+                    imageHost.replaceChildren(image);
+                }
+                image.alt = "Aloka Upadapi movie still with Research & Refine overlay";
+                image.style.cssText = "position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:8px;object-fit:cover;object-position:center";
+                if (image.getAttribute("src") !== movieSrc) image.setAttribute("src", movieSrc);
+
+                let overlay = imageWrap.querySelector(":scope > .cinearts-research-movie-overlay");
+                if (!overlay) {
+                    const normalize = (value) => value.replace(/\s+/g, " ").trim();
+                    const sentence = "We dive into your goals, audience, and story to uncover insights that guide every frame.";
+                    const findTextElement = (predicate) => [...researchStep.querySelectorAll("*")]
+                        .filter((element) => predicate(normalize(element.innerText || element.textContent || "")))
+                        .sort((a, b) => a.querySelectorAll("*").length - b.querySelectorAll("*").length)[0];
+                    [findTextElement((text) => text === "Research & Refine"), findTextElement((text) => text.includes(sentence))]
+                        .filter(Boolean)
+                        .forEach((element) => { element.style.visibility = "hidden"; });
+
+                    overlay = document.createElement("div");
+                    overlay.className = "cinearts-research-movie-overlay";
+                    overlay.setAttribute("aria-hidden", "true");
+                    overlay.style.cssText = "position:absolute;inset:0;z-index:5;pointer-events:none;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.95);font-family:inherit";
+                    const heading = document.createElement("div");
+                    heading.textContent = "Research & Refine";
+                    heading.style.cssText = "position:absolute;top:5%;left:5%;right:5%;text-align:center;font-size:clamp(16px,1.8vw,22px);font-weight:700;line-height:1.2";
+                    const caption = document.createElement("div");
+                    caption.textContent = sentence;
+                    caption.style.cssText = "position:absolute;left:5%;right:5%;bottom:5%;font-size:clamp(11px,1.05vw,14px);font-weight:700;line-height:1.3";
+                    overlay.append(heading, caption);
+                    imageWrap.appendChild(overlay);
+                }
+            };
+
+            applyResearchMovie();
+            new MutationObserver(applyResearchMovie).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyResearchMovie);
+            window.addEventListener("popstate", applyResearchMovie);
+        })();
+    </script>
+
     <!-- End of bodyEnd -->
