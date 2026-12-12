@@ -7302,11 +7302,35 @@ ty("background-image", "none", "important");
                 if (!stepSection) return;
 
                 const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Garasarapa Movie") ||
                     (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Pre-Production")
                 );
                 if (!card) return;
 
-                card.style.setProperty("background-image", 'url("/cinearts_assets/Section%20-%207/Movie_2.jpg")', "important");
+                const itemWrap = card.closest('[data-framer-name="Step Item Wrap"]');
+                const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
+                const animatedIcon = imageWrap && imageWrap.querySelector(".framer-tyel2e-container");
+                if (animatedIcon) animatedIcon.style.setProperty("visibility", "hidden", "important");
+
+                const heading = [...card.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                    ["pre-production", "garasarapa movie"].includes((element.innerText || element.textContent || "").replace(/\s+/g, " ").trim().toLowerCase())
+                );
+                if (heading) {
+                    if (heading.textContent.trim() !== "Garasarapa Movie") heading.textContent = "Garasarapa Movie";
+                    heading.style.setProperty("color", "#fff", "important");
+                }
+
+                const description = [...card.querySelectorAll("p")].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim() === "From scripting to casting, we plan every detail to set your project on the right path."
+                );
+                if (description) description.style.setProperty("color", "#fff", "important");
+
+                const stepCount = card.querySelector('[data-framer-name="Step Count"]');
+                if (stepCount) {
+                    [...stepCount.children].forEach((icon) => icon.style.setProperty("filter", "brightness(0) invert(1)", "important"));
+                }
+
+                card.style.setProperty("background-image", 'linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)), url("/cinearts_assets/Section%20-%207/Movie_2.jpg")', "important");
                 card.style.setProperty("background-size", "100% 100%", "important");
                 card.style.setProperty("background-position", "center", "important");
                 card.style.setProperty("background-repeat", "no-repeat", "important");
@@ -7319,6 +7343,35 @@ ty("background-image", "none", "important");
             });
             document.addEventListener("framer:pageview", applyPreProductionImage);
             window.addEventListener("popstate", applyPreProductionImage);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const applyProductionImage = () => {
+                const stepSection = document.querySelector('[data-framer-name="Step Section"]');
+                if (!stepSection) return;
+
+                const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    [...item.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        (heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim() === "Production"
+                    )
+                );
+                if (!card) return;
+
+                card.style.setProperty("background-image", 'url("/cinearts_assets/Section%20-%207/Movie_4.jpg")', "important");
+                card.style.setProperty("background-size", "100% 100%", "important");
+                card.style.setProperty("background-position", "center", "important");
+                card.style.setProperty("background-repeat", "no-repeat", "important");
+            };
+
+            applyProductionImage();
+            new MutationObserver(applyProductionImage).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyProductionImage);
+            window.addEventListener("popstate", applyProductionImage);
         })();
     </script>
 
