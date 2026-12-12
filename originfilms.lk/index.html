@@ -7176,8 +7176,8 @@ ty("background-image", "none", "important");
     <script>
         (() => {
             const movieSrc = "/cinearts_assets/Section%20-%207/Movie_1.jpg";
-            let observedPreProductionCard = null;
-            let preProductionResizeObserver = null;
+            let observedResearchStep = null;
+            let researchStepResizeObserver = null;
             const applyResearchMovie = () => {
                 const stepSection = document.querySelector('[data-framer-name="Step Section"]');
                 if (!stepSection) return;
@@ -7189,45 +7189,37 @@ ty("background-image", "none", "important");
                 const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
                 if (!imageWrap) return;
 
-                const preProductionStep = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
-                    (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Pre-Production")
-                );
-                const preProductionCard = (preProductionStep && preProductionStep.closest('[data-framer-name="Step Item Wrap"]')) || preProductionStep;
+                researchStep.style.setProperty("scale", "1 1.3", "important");
+                researchStep.style.setProperty("transform-origin", "center center", "important");
                 const imageHost = imageWrap;
                 let image = imageHost.querySelector(":scope > img.cinearts-research-movie");
-                const matchPreProductionHeight = () => {
-                    if (!preProductionCard) return;
-                    const cardHeight = preProductionCard.getBoundingClientRect().height;
-                    if (cardHeight <= 0) return;
-                    itemWrap.style.setProperty("box-sizing", "border-box", "important");
-                    itemWrap.style.setProperty("height", `${cardHeight}px`, "important");
-                    itemWrap.style.setProperty("min-height", `${cardHeight}px`, "important");
-                    itemWrap.style.setProperty("max-height", `${cardHeight}px`, "important");
-                    const frameRect = itemWrap.getBoundingClientRect();
-                    const frameWidth = frameRect.width;
-                    const frameHeight = frameRect.height || cardHeight;
-                    imageWrap.style.setProperty("top", "0", "important");
-                    imageWrap.style.setProperty("left", "0", "important");
+                const matchResearchStepSize = () => {
+                    const targetRect = researchStep.getBoundingClientRect();
+                    const parentRect = itemWrap.getBoundingClientRect();
+                    if (!targetRect || targetRect.width <= 0 || targetRect.height <= 0) return;
+                    imageWrap.style.setProperty("top", `${targetRect.top - parentRect.top}px`, "important");
+                    imageWrap.style.setProperty("left", `${targetRect.left - parentRect.left}px`, "important");
                     imageWrap.style.setProperty("right", "auto", "important");
-                    imageWrap.style.setProperty("bottom", "0", "important");
-                    imageWrap.style.setProperty("width", `${frameWidth}px`, "important");
-                    imageWrap.style.setProperty("height", `${frameHeight}px`, "important");
+                    imageWrap.style.setProperty("bottom", "auto", "important");
+                    imageWrap.style.setProperty("width", `${targetRect.width}px`, "important");
+                    imageWrap.style.setProperty("height", `${targetRect.height}px`, "important");
                     if (image) {
                         image.style.setProperty("position", "absolute", "important");
+                        image.style.setProperty("inset", "0", "important");
                         image.style.setProperty("top", "0", "important");
                         image.style.setProperty("left", "0", "important");
                         image.style.setProperty("right", "auto", "important");
                         image.style.setProperty("bottom", "auto", "important");
-                        image.style.setProperty("width", `${frameWidth}px`, "important");
-                        image.style.setProperty("height", `${frameHeight}px`, "important");
-                        image.style.setProperty("min-height", "0", "important");
+                        image.style.setProperty("width", `${targetRect.width}px`, "important");
+                        image.style.setProperty("height", `${targetRect.height}px`, "important");
+                        image.style.setProperty("min-height", `${targetRect.height}px`, "important");
                         image.style.setProperty("max-height", "none", "important");
-                        image.style.setProperty("min-width", "0", "important");
+                        image.style.setProperty("min-width", `${targetRect.width}px`, "important");
                         image.style.setProperty("max-width", "none", "important");
                         image.style.setProperty("box-sizing", "border-box", "important");
                         image.style.setProperty("margin", "0", "important");
                         image.style.setProperty("padding", "0", "important");
-                        image.style.setProperty("object-fit", "contain", "important");
+                        image.style.setProperty("object-fit", "fill", "important");
                         image.style.setProperty("object-position", "center", "important");
                     }
                 };
@@ -7239,19 +7231,19 @@ ty("background-image", "none", "important");
                 imageWrap.style.setProperty("max-width", "none", "important");
                 imageWrap.style.setProperty("max-height", "none", "important");
                 imageWrap.style.setProperty("z-index", "1", "important");
-                imageWrap.style.setProperty("border-radius", "8px", "important");
+                imageWrap.style.setProperty("border-radius", "0", "important");
                 imageWrap.style.overflow = "hidden";
                 imageWrap.style.setProperty("box-sizing", "border-box", "important");
                 imageWrap.style.setProperty("padding", "0", "important");
                 imageWrap.style.setProperty("border", "0", "important");
                 imageWrap.style.setProperty("background", "transparent", "important");
                 imageWrap.style.setProperty("box-shadow", "none", "important");
-                matchPreProductionHeight();
-                if (preProductionCard && window.ResizeObserver && observedPreProductionCard !== preProductionCard) {
-                    preProductionResizeObserver?.disconnect();
-                    observedPreProductionCard = preProductionCard;
-                    preProductionResizeObserver = new ResizeObserver(matchPreProductionHeight);
-                    preProductionResizeObserver.observe(preProductionCard);
+                matchResearchStepSize();
+                if (window.ResizeObserver && observedResearchStep !== researchStep) {
+                    researchStepResizeObserver?.disconnect();
+                    observedResearchStep = researchStep;
+                    researchStepResizeObserver = new ResizeObserver(matchResearchStepSize);
+                    researchStepResizeObserver.observe(researchStep);
                 }
                 if (!image) {
                     image = document.createElement("img");
@@ -7262,9 +7254,9 @@ ty("background-image", "none", "important");
                     imageHost.replaceChildren(image);
                 }
                 image.alt = "Aloka Upadapi movie still with Research & Refine overlay";
-                image.style.cssText = "position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:8px;object-fit:contain;object-position:center";
+                image.style.cssText = "position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;object-fit:fill;object-position:center";
                 if (image.getAttribute("src") !== movieSrc) image.setAttribute("src", movieSrc);
-                matchPreProductionHeight();
+                matchResearchStepSize();
 
                 let overlay = imageWrap.querySelector(":scope > .cinearts-research-movie-overlay");
                 if (!overlay) {
@@ -7300,6 +7292,33 @@ ty("background-image", "none", "important");
             document.addEventListener("framer:pageview", applyResearchMovie);
             window.addEventListener("popstate", applyResearchMovie);
             window.addEventListener("resize", applyResearchMovie);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const applyPreProductionImage = () => {
+                const stepSection = document.querySelector('[data-framer-name="Step Section"]');
+                if (!stepSection) return;
+
+                const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Pre-Production")
+                );
+                if (!card) return;
+
+                card.style.setProperty("background-image", 'url("/cinearts_assets/Section%20-%207/Movie_2.jpg")', "important");
+                card.style.setProperty("background-size", "100% 100%", "important");
+                card.style.setProperty("background-position", "center", "important");
+                card.style.setProperty("background-repeat", "no-repeat", "important");
+            };
+
+            applyPreProductionImage();
+            new MutationObserver(applyPreProductionImage).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyPreProductionImage);
+            window.addEventListener("popstate", applyPreProductionImage);
         })();
     </script>
 
