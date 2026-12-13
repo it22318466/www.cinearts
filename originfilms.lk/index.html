@@ -7175,113 +7175,43 @@ ty("background-image", "none", "important");
 
     <script>
         (() => {
-            const movieSrc = "/cinearts_assets/Section%20-%207/Movie_1.jpg";
-            let observedResearchStep = null;
-            let researchStepResizeObserver = null;
             const applyResearchMovie = () => {
                 const stepSection = document.querySelector('[data-framer-name="Step Section"]');
                 if (!stepSection) return;
 
-                const researchStep = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
-                    (item.innerText || item.textContent || "").replace(/\s+/g, " ").trim().includes("Research & Refine")
+                const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    [...item.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        ["Research & Refine", "Aloka Udapadi Movie"].includes((heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim())
+                    )
                 );
-                const itemWrap = researchStep && researchStep.closest('[data-framer-name="Step Item Wrap"]');
-                const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
-                if (!imageWrap) return;
+                if (!card) return;
 
-                researchStep.style.setProperty("scale", "1 1.3", "important");
-                researchStep.style.setProperty("transform-origin", "center center", "important");
-                const imageHost = imageWrap;
-                let image = imageHost.querySelector(":scope > img.cinearts-research-movie");
-                const matchResearchStepSize = () => {
-                    const targetRect = researchStep.getBoundingClientRect();
-                    const parentRect = itemWrap.getBoundingClientRect();
-                    if (!targetRect || targetRect.width <= 0 || targetRect.height <= 0) return;
-                    imageWrap.style.setProperty("top", `${targetRect.top - parentRect.top}px`, "important");
-                    imageWrap.style.setProperty("left", `${targetRect.left - parentRect.left}px`, "important");
-                    imageWrap.style.setProperty("right", "auto", "important");
-                    imageWrap.style.setProperty("bottom", "auto", "important");
-                    imageWrap.style.setProperty("width", `${targetRect.width}px`, "important");
-                    imageWrap.style.setProperty("height", `${targetRect.height}px`, "important");
-                    if (image) {
-                        image.style.setProperty("position", "absolute", "important");
-                        image.style.setProperty("inset", "0", "important");
-                        image.style.setProperty("top", "0", "important");
-                        image.style.setProperty("left", "0", "important");
-                        image.style.setProperty("right", "auto", "important");
-                        image.style.setProperty("bottom", "auto", "important");
-                        image.style.setProperty("width", `${targetRect.width}px`, "important");
-                        image.style.setProperty("height", `${targetRect.height}px`, "important");
-                        image.style.setProperty("min-height", `${targetRect.height}px`, "important");
-                        image.style.setProperty("max-height", "none", "important");
-                        image.style.setProperty("min-width", `${targetRect.width}px`, "important");
-                        image.style.setProperty("max-width", "none", "important");
-                        image.style.setProperty("box-sizing", "border-box", "important");
-                        image.style.setProperty("margin", "0", "important");
-                        image.style.setProperty("padding", "0", "important");
-                        image.style.setProperty("object-fit", "fill", "important");
-                        image.style.setProperty("object-position", "center", "important");
-                    }
-                };
-                itemWrap.style.position = "relative";
-                imageWrap.style.setProperty("position", "absolute", "important");
-                imageWrap.style.setProperty("inset", "0", "important");
-                imageWrap.style.setProperty("width", "100%", "important");
-                imageWrap.style.setProperty("height", "100%", "important");
-                imageWrap.style.setProperty("max-width", "none", "important");
-                imageWrap.style.setProperty("max-height", "none", "important");
-                imageWrap.style.setProperty("z-index", "1", "important");
-                imageWrap.style.setProperty("border-radius", "0", "important");
-                imageWrap.style.overflow = "hidden";
-                imageWrap.style.setProperty("box-sizing", "border-box", "important");
-                imageWrap.style.setProperty("padding", "0", "important");
-                imageWrap.style.setProperty("border", "0", "important");
-                imageWrap.style.setProperty("background", "transparent", "important");
-                imageWrap.style.setProperty("box-shadow", "none", "important");
-                matchResearchStepSize();
-                if (window.ResizeObserver && observedResearchStep !== researchStep) {
-                    researchStepResizeObserver?.disconnect();
-                    observedResearchStep = researchStep;
-                    researchStepResizeObserver = new ResizeObserver(matchResearchStepSize);
-                    researchStepResizeObserver.observe(researchStep);
-                }
-                if (!image) {
-                    image = document.createElement("img");
-                    image.className = "cinearts-research-movie";
-                    image.alt = "Movie still from Aloka Upadapi";
-                    image.decoding = "async";
-                    image.loading = "eager";
-                    imageHost.replaceChildren(image);
-                }
-                image.alt = "Aloka Upadapi movie still with Research & Refine overlay";
-                image.style.cssText = "position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;object-fit:fill;object-position:center";
-                if (image.getAttribute("src") !== movieSrc) image.setAttribute("src", movieSrc);
-                matchResearchStepSize();
+                const imageWrap = card.closest('[data-framer-name="Step Item Wrap"]')?.querySelector('[data-framer-name="Step Image Wrap"]');
+                const animatedIcon = imageWrap && imageWrap.querySelector(".framer-3efzm7-container");
+                if (animatedIcon) animatedIcon.style.setProperty("visibility", "hidden", "important");
 
-                let overlay = imageWrap.querySelector(":scope > .cinearts-research-movie-overlay");
-                if (!overlay) {
-                    const normalize = (value) => value.replace(/\s+/g, " ").trim();
-                    const sentence = "We dive into your goals, audience, and story to uncover insights that guide every frame.";
-                    const findTextElement = (predicate) => [...researchStep.querySelectorAll("*")]
-                        .filter((element) => predicate(normalize(element.innerText || element.textContent || "")))
-                        .sort((a, b) => a.querySelectorAll("*").length - b.querySelectorAll("*").length)[0];
-                    [findTextElement((text) => text === "Research & Refine"), findTextElement((text) => text.includes(sentence))]
-                        .filter(Boolean)
-                        .forEach((element) => { element.style.visibility = "hidden"; });
-
-                    overlay = document.createElement("div");
-                    overlay.className = "cinearts-research-movie-overlay";
-                    overlay.setAttribute("aria-hidden", "true");
-                    overlay.style.cssText = "position:absolute;inset:0;z-index:5;pointer-events:none;color:#fff;text-shadow:0 1px 5px rgba(0,0,0,.95);font-family:inherit";
-                    const heading = document.createElement("div");
-                    heading.textContent = "Research & Refine";
-                    heading.style.cssText = "position:absolute;top:5%;left:5%;right:5%;text-align:center;font-size:clamp(16px,1.8vw,22px);font-weight:700;line-height:1.2";
-                    const caption = document.createElement("div");
-                    caption.textContent = sentence;
-                    caption.style.cssText = "position:absolute;left:5%;right:5%;bottom:5%;font-size:clamp(11px,1.05vw,14px);font-weight:700;line-height:1.3";
-                    overlay.append(heading, caption);
-                    imageWrap.appendChild(overlay);
+                const heading = [...card.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                    ["Research & Refine", "Aloka Udapadi Movie"].includes((element.innerText || element.textContent || "").replace(/\s+/g, " ").trim())
+                );
+                if (heading) {
+                    if (heading.textContent.trim() !== "Aloka Udapadi Movie") heading.textContent = "Aloka Udapadi Movie";
+                    heading.style.setProperty("color", "#fff", "important");
                 }
+
+                const description = [...card.querySelectorAll("p")].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim() === "We dive into your goals, audience, and story to uncover insights that guide every frame."
+                );
+                if (description) description.style.setProperty("color", "#fff", "important");
+
+                const stepCount = card.querySelector('[data-framer-name="Step Count"]');
+                if (stepCount) {
+                    [...stepCount.children].forEach((icon) => icon.style.setProperty("filter", "brightness(0) invert(1)", "important"));
+                }
+
+                card.style.setProperty("background-image", 'linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)), url("/cinearts_assets/Section%20-%207/Movie_1.jpg")', "important");
+                card.style.setProperty("background-size", "100% 100%", "important");
+                card.style.setProperty("background-position", "center", "important");
+                card.style.setProperty("background-repeat", "no-repeat", "important");
             };
 
             applyResearchMovie();
@@ -7291,7 +7221,6 @@ ty("background-image", "none", "important");
             });
             document.addEventListener("framer:pageview", applyResearchMovie);
             window.addEventListener("popstate", applyResearchMovie);
-            window.addEventListener("resize", applyResearchMovie);
         })();
     </script>
 
@@ -7354,12 +7283,35 @@ ty("background-image", "none", "important");
 
                 const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
                     [...item.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
-                        (heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim() === "Production"
+                        ["Production", "Sinhawalokanaya Movie"].includes((heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim())
                     )
                 );
                 if (!card) return;
 
-                card.style.setProperty("background-image", 'url("/cinearts_assets/Section%20-%207/Movie_4.jpg")', "important");
+                const itemWrap = card.closest('[data-framer-name="Step Item Wrap"]');
+                const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
+                const animatedIcon = imageWrap && imageWrap.querySelector(".framer-fl08oz-container");
+                if (animatedIcon) animatedIcon.style.setProperty("visibility", "hidden", "important");
+
+                const heading = [...card.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                    ["Production", "Sinhawalokanaya Movie"].includes((element.innerText || element.textContent || "").replace(/\s+/g, " ").trim())
+                );
+                if (heading) {
+                    if (heading.textContent.trim() !== "Sinhawalokanaya Movie") heading.textContent = "Sinhawalokanaya Movie";
+                    heading.style.setProperty("color", "#fff", "important");
+                }
+
+                const description = [...card.querySelectorAll("p")].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim() === "With skilled crews and world-class equipment, we bring your vision to life on set."
+                );
+                if (description) description.style.setProperty("color", "#fff", "important");
+
+                const stepCount = card.querySelector('[data-framer-name="Step Count"]');
+                if (stepCount) {
+                    [...stepCount.children].forEach((icon) => icon.style.setProperty("filter", "brightness(0) invert(1)", "important"));
+                }
+
+                card.style.setProperty("background-image", 'linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)), url("/cinearts_assets/Section%20-%207/Movie_4.jpg")', "important");
                 card.style.setProperty("background-size", "100% 100%", "important");
                 card.style.setProperty("background-position", "center", "important");
                 card.style.setProperty("background-repeat", "no-repeat", "important");
@@ -7374,5 +7326,63 @@ ty("background-image", "none", "important");
             window.addEventListener("popstate", applyProductionImage);
         })();
     </script>
+
+    <script>
+        (() => {
+            const applyPostProductionImage = () => {
+                const stepSection = document.querySelector('[data-framer-name="Step Section"]');
+                if (!stepSection) return;
+
+                const card = [...stepSection.querySelectorAll('[data-framer-name="Step Item"]')].find((item) =>
+                    [...item.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        ["Post-Production & Delivery", "Spandana Movie"].includes((heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim())
+                    )
+                );
+                if (!card) return;
+
+                const itemWrap = card.closest('[data-framer-name="Step Item Wrap"]');
+                const imageWrap = itemWrap && itemWrap.querySelector('[data-framer-name="Step Image Wrap"]');
+                const animatedIcon = imageWrap && imageWrap.querySelector(".framer-807s4h-container");
+                if (animatedIcon) animatedIcon.style.setProperty("visibility", "hidden", "important");
+
+                const heading = [...card.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                    ["Post-Production & Delivery", "Spandana Movie"].includes((element.innerText || element.textContent || "").replace(/\s+/g, " ").trim())
+                );
+                if (heading) {
+                    if (heading.textContent.trim() !== "Spandana Movie") heading.textContent = "Spandana Movie";
+                    heading.style.setProperty("color", "#fff", "important");
+                }
+
+                const description = [...card.querySelectorAll("p")].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim() === "Editing, sound, and finishing touches crafted to deliver films that connect and inspire."
+                );
+                if (description) description.style.setProperty("color", "#fff", "important");
+
+                const stepCount = card.querySelector('[data-framer-name="Step Count"]');
+                if (stepCount) {
+                    [...stepCount.children].forEach((icon) => icon.style.setProperty("filter", "brightness(0) invert(1)", "important"));
+                }
+
+                card.style.setProperty("background-image", 'linear-gradient(rgba(0, 0, 0, 0.28), rgba(0, 0, 0, 0.28)), url("/cinearts_assets/Section%20-%207/Movie_3.jpg")', "important");
+                card.style.setProperty("background-size", "100% 100%", "important");
+                card.style.setProperty("background-position", "center", "important");
+                card.style.setProperty("background-repeat", "no-repeat", "important");
+            };
+
+            applyPostProductionImage();
+            new MutationObserver(applyPostProductionImage).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyPostProductionImage);
+            window.addEventListener("popstate", applyPostProductionImage);
+        })();
+    </script>
+
+    <style>
+        [data-framer-name="Step Section"] [data-framer-name="Watermark Hide"] {
+            visibility: hidden !important;
+        }
+    </style>
 
     <!-- End of bodyEnd -->
