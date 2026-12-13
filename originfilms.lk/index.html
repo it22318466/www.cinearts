@@ -7385,4 +7385,64 @@ ty("background-image", "none", "important");
         }
     </style>
 
+    <script>
+        (() => {
+            const applyCineartsAvatarLogos = () => {
+                const item = [...document.querySelectorAll('[data-framer-name="Item Two"]')].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").includes("Trusted by leading directors & producers in Sri Lanka.")
+                );
+                const avatarList = item && item.querySelector('[data-framer-name="Avatar List"]');
+                if (!avatarList) return;
+
+                avatarList.querySelectorAll('[data-framer-name="Avatar"]').forEach((avatar, index) => {
+                    avatar.style.setProperty("background-color", index % 2 === 0 ? "#fff" : "#000", "important");
+                    if (avatar.querySelector(":scope > img.cinearts-circle-logo")) return;
+
+                    avatar.style.setProperty("background-image", "none", "important");
+                    if (avatar.matches("img")) avatar.style.setProperty("visibility", "hidden", "important");
+                    avatar.querySelectorAll("img").forEach((image) => image.style.setProperty("visibility", "hidden", "important"));
+
+                    const logo = document.createElement("img");
+                    logo.className = "cinearts-circle-logo";
+                    logo.src = "/cinearts_assets/Section%20-%208/Cinearts-Silver_Logo.png";
+                    logo.alt = "Cinearts";
+                    logo.style.cssText = "position:absolute;left:50%;top:50%;width:70%;height:70%;transform:translate(-50%,-50%);object-fit:contain;z-index:2;pointer-events:none";
+                    avatar.appendChild(logo);
+                });
+            };
+
+            applyCineartsAvatarLogos();
+            new MutationObserver(applyCineartsAvatarLogos).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyCineartsAvatarLogos);
+            window.addEventListener("popstate", applyCineartsAvatarLogos);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const applyCineartsWordmark = () => {
+                const item = [...document.querySelectorAll('[data-framer-name="Item Two"]')].find((element) =>
+                    (element.innerText || element.textContent || "").replace(/\s+/g, " ").includes("Trusted by leading directors & producers in Sri Lanka.")
+                );
+                const wordmark = item && item.querySelector(".framer-180mjxm");
+                const svg = wordmark && (wordmark.matches("svg") ? wordmark : wordmark.querySelector("svg"));
+                if (!svg || svg.dataset.cineartsWordmark === "true") return;
+
+                svg.innerHTML = '<text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="black" font-family="Geist, sans-serif" font-size="25" font-weight="600" letter-spacing="0.5">CINEARTS</text>';
+                svg.dataset.cineartsWordmark = "true";
+            };
+
+            applyCineartsWordmark();
+            new MutationObserver(applyCineartsWordmark).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyCineartsWordmark);
+            window.addEventListener("popstate", applyCineartsWordmark);
+        })();
+    </script>
+
     <!-- End of bodyEnd -->

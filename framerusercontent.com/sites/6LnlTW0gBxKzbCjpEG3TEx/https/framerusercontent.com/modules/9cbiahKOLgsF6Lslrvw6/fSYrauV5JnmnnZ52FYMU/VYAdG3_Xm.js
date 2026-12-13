@@ -5334,7 +5334,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-b8896b7a-5685-4e33-abc9-187783f9a22f, rgb(5, 8, 12))"
                                                             },
-                                                            children: "Customized Packages"
+                                                            children: "Production & Direction"
                                                         })
                                                     }),
                                                     className: "framer-1iqpmld",
@@ -5354,7 +5354,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-035a296d-e601-45ff-83e7-e15bb017890e, rgb(91, 91, 91))"
                                                             },
-                                                            children: "High-quality production designed to fit your budget, without compromise."
+                                                            children: "High-quality filmmaking designed to fit your vision, without compromise."
                                                         })
                                                     }),
                                                     className: "framer-1jiosxs",
@@ -5398,7 +5398,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         positionX: "center",
                                                         positionY: "center",
                                                         sizes: "70px",
-                                                        src: "https://framerusercontent.com/images/A4PgRvR3au33LFbvVbLIjdFxYjw.png?width=132&height=222"
+                                                        src: "/cinearts_assets/Section%20-%208/Cinearts-Silver_Logo.png"
                                                     },
                                                     className: "framer-18tokg7",
                                                     "data-framer-name": "Vector",
@@ -5418,7 +5418,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 height: "100%",
                                                                 id: "KBvevdYDj",
                                                                 layoutId: "KBvevdYDj",
-                                                                MhSoOa3kX: "Origin Films",
+                                                                MhSoOa3kX: "CINEARTS",
                                                                 width: "100%",
                                                                 YWGTGzcol: "var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173))"
                                                             })
@@ -5472,7 +5472,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-b8896b7a-5685-4e33-abc9-187783f9a22f, rgb(5, 8, 12))"
                                                             },
-                                                            children: "Trusted by leading international companies to film in Sri Lanka."
+                                                            children: "Trusted by leading directors & producers in Sri Lanka."
                                                         })
                                                     }),
                                                     className: "framer-gb2yvf",
