@@ -6159,8 +6159,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     pixelHeight: 1e3,
                                                     pixelWidth: 667,
                                                     sizes: `max((max(max(min(${componentViewport?.width||"100vw"}, 1300px), 1px) - 60px, 50px) - 20px) / 3, 50px)`,
-                                                    src: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000",
-                                                    srcSet: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000 667w"
+                                                    src: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg",
+                                                    srcSet: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg 667w"
                                                 }
                                             },
                                             sw05h8mEQ: {
@@ -6170,8 +6170,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     pixelHeight: 1e3,
                                                     pixelWidth: 667,
                                                     sizes: `max(min(${componentViewport?.width||"100vw"}, 1300px) - 40px, 50px)`,
-                                                    src: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000",
-                                                    srcSet: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000 667w"
+                                                    src: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg",
+                                                    srcSet: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg 667w"
                                                 }
                                             }
                                         },
@@ -6192,8 +6192,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 pixelHeight: 1e3,
                                                 pixelWidth: 667,
                                                 sizes: `max((max(max((max(min(${componentViewport?.width||"100vw"}, 1300px), 1px) - 80px) / 3, 50px) * 2 + 10px, 50px) - 20px) / 3, 50px)`,
-                                                src: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000",
-                                                srcSet: "https://framerusercontent.com/images/Cpw8aWLJ5Rb6NhJbS3RJPWyatE.webp?width=667&height=1000 667w"
+                                                src: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg",
+                                                srcSet: "/cinearts_assets/Section%20-%208/BTS-Riverston.jpeg 667w"
                                             },
                                             className: "framer-b4cft4",
                                             "data-framer-name": "Item Four",
@@ -6282,7 +6282,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                             },
-                                                            children: "24/7"
+                                                            children: ""
                                                         })
                                                     }),
                                                     className: "framer-yzphkq",
@@ -6302,7 +6302,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-035a296d-e601-45ff-83e7-e15bb017890e, rgb(91, 91, 91))"
                                                             },
-                                                            children: "Available for overseas clients — from first call to final delivery. +94784900900"
+                                                            children: ""
                                                         })
                                                     }),
                                                     className: "framer-1jm1mtk",
@@ -6363,7 +6363,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                         "--framer-letter-spacing": "-0.02em",
                                                                         "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                                     },
-                                                                    children: "Hey there!"
+                                                                    children: ""
                                                                 })
                                                             }),
                                                             className: "framer-agbrkj",
@@ -6401,7 +6401,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                         "--framer-letter-spacing": "-0.02em",
                                                                         "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                                     },
-                                                                    children: "How can i help you?"
+                                                                    children: ""
                                                                 })
                                                             }),
                                                             className: "framer-1qk8ddx",
@@ -6441,13 +6441,13 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         }), /*#__PURE__*/ _jsx(Image, {
                                             background: {
                                                 alt: "Vector",
-                                                fit: "fit",
+                                                fit: "fill",
                                                 pixelHeight: 284,
                                                 pixelWidth: 190,
                                                 positionX: "center",
                                                 positionY: "center",
                                                 sizes: "190px",
-                                                src: "https://framerusercontent.com/images/MUgrrLByNsvKb575zwtrYhrmFZA.png?width=190&height=284"
+                                                src: "/cinearts_assets/Section%20-%208/Spandana_Hang.png"
                                             },
                                             className: "framer-mbtyz5",
                                             "data-framer-name": "BG Image"

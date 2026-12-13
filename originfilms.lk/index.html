@@ -6073,6 +6073,18 @@
             display: block !important;
             flex: 0 0 auto !important;
         }
+        .best-eye-script {
+            color: #fff !important;
+            font-family: "Great Vibes", sans-serif !important;
+            font-size: 24px !important;
+            font-style: normal !important;
+            font-weight: 200 !important;
+            letter-spacing: -0.04em !important;
+            line-height: 0.8em !important;
+        }
+        @media (max-width: 809.98px) {
+            .best-eye-script { font-size: 54px !important; }
+        }
     </style>
     <script>
         (() => {
@@ -7277,6 +7289,66 @@ ty("background-image", "none", "important");
 
     <script>
         (() => {
+            const removeEquipmentDetails = () => {
+                const card = [...document.querySelectorAll('[data-framer-name="Item Three"]')].find((element) =>
+                    [...element.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        ["Best Eye", "World-Class Equipment"].includes((heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim())
+                    )
+                );
+                if (!card) return;
+
+                card.style.setProperty("min-height", "315px", "important");
+                const heading = [...card.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                    ["Best Eye", "World-Class Equipment"].includes((element.innerText || element.textContent || "").replace(/\s+/g, " ").trim())
+                );
+                if (heading) {
+                    heading.style.setProperty("translate", "0 -2px", "important");
+                    if (!heading.querySelector("em")) {
+                        const italicWord = document.createElement("em");
+                        italicWord.className = "best-eye-script";
+                        italicWord.textContent = "Eye";
+                        heading.replaceChildren(document.createTextNode("Best "), italicWord);
+                    }
+                }
+                card.querySelectorAll("p").forEach((description) => description.style.setProperty("display", "none", "important"));
+
+                const video = card.querySelector(".framer-1nbeqxt");
+                if (video) video.style.setProperty("height", "315px", "important");
+                if (video && !video.querySelector(".best-eye-awards-row")) {
+                    video.replaceChildren();
+                    video.style.setProperty("display", "flex", "important");
+                    video.style.setProperty("align-items", "center", "important");
+                    video.style.setProperty("justify-content", "space-evenly", "important");
+                    video.style.setProperty("gap", "4px", "important");
+                    video.style.setProperty("padding", "12px", "important");
+                    video.style.setProperty("box-sizing", "border-box", "important");
+
+                    const row = document.createElement("div");
+                    row.className = "best-eye-awards-row";
+                    row.style.cssText = "display:flex;align-items:center;justify-content:space-evenly;gap:1px;width:100%;height:100%;";
+                    ["Best_LifeStyle_Dev_2025.webp", "Calin.webp", "OverallBestWeb.webp"].forEach((filename) => {
+                        const icon = document.createElement("img");
+                        icon.src = `/cinearts_assets/Section%20-%208/${filename}`;
+                        icon.alt = filename.replace(/\.webp$/i, "").replace(/_/g, " ");
+                        icon.style.cssText = "display:block;width:100%;height:108%;min-width:0;object-fit:contain;transform:translateY(55px) scaleY(1.4);transform-origin:center;";
+                        row.appendChild(icon);
+                    });
+                    video.appendChild(row);
+                }
+            };
+
+            removeEquipmentDetails();
+            new MutationObserver(removeEquipmentDetails).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", removeEquipmentDetails);
+            window.addEventListener("popstate", removeEquipmentDetails);
+        })();
+    </script>
+
+    <script>
+        (() => {
             const applyProductionImage = () => {
                 const stepSection = document.querySelector('[data-framer-name="Step Section"]');
                 if (!stepSection) return;
@@ -7442,6 +7514,166 @@ ty("background-image", "none", "important");
             });
             document.addEventListener("framer:pageview", applyCineartsWordmark);
             window.addEventListener("popstate", applyCineartsWordmark);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const applyShotOnRedLogo = () => {
+                const card = [...document.querySelectorAll('[data-framer-name="Item Four"]')].find((element) => {
+                    const text = (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim();
+                    return text.includes("Smart") && text.includes("Crew");
+                });
+                const content = card && card.querySelector('[data-framer-name="Content"]');
+                if (!content || content.querySelector(":scope > img.shot-on-red-logo")) return;
+
+                const logo = document.createElement("img");
+                logo.className = "shot-on-red-logo";
+                logo.src = "/cinearts_assets/Section%20-%208/shot-on-red-logo-white.png";
+                logo.alt = "Shot on Red";
+                logo.style.cssText = "display:block;width:auto;height:45px;max-width:80%;object-fit:contain;transform:translateY(-125px)";
+                content.replaceChildren(logo);
+            };
+
+            applyShotOnRedLogo();
+            new MutationObserver(applyShotOnRedLogo).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applyShotOnRedLogo);
+            window.addEventListener("popstate", applyShotOnRedLogo);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const removeProductionDetails = () => {
+                const content = [...document.querySelectorAll('[data-framer-name="Content"]')].find((element) =>
+                    [...element.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        (heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim() === "Productions in Sri Lanka"
+                    )
+                );
+                if (!content) return;
+
+                content.querySelectorAll("p").forEach((paragraph) => paragraph.style.setProperty("display", "none", "important"));
+                const list = content.querySelector('[data-framer-name="List"]');
+                if (list) list.style.setProperty("display", "none", "important");
+                const button = content.querySelector(".framer-13f56j0-container");
+                if (button) button.style.setProperty("display", "none", "important");
+
+                if (!content.querySelector("img.productions-section-photo")) {
+                    const heading = [...content.querySelectorAll("h1, h2, h3, h4")].find((element) =>
+                        (element.innerText || element.textContent || "").replace(/\s+/g, " ").trim() === "Productions in Sri Lanka"
+                    );
+                    if (heading) {
+                        const photo = document.createElement("img");
+                        photo.className = "productions-section-photo";
+                        photo.src = "/cinearts_assets/Section%20-%208/Prabath-1.jpg";
+                        photo.alt = "Prabath";
+                        photo.style.cssText = "display:block;width:100%;height:280px;object-fit:cover;object-position:center;border-radius:12px;position:relative;z-index:2;";
+                        heading.insertAdjacentElement("afterend", photo);
+                    }
+                }
+            };
+
+            removeProductionDetails();
+            new MutationObserver(removeProductionDetails).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", removeProductionDetails);
+            window.addEventListener("popstate", removeProductionDetails);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const hideGreetingProfileIcon = () => {
+                const item = document.querySelector('[data-framer-name="Item Five"]');
+                const avatar = item && item.querySelector('[data-framer-name="Message Items List"] [data-framer-name="Message Wrap"] [data-framer-name="Avatar"]');
+                if (avatar) avatar.style.setProperty("display", "none", "important");
+            };
+
+            hideGreetingProfileIcon();
+            new MutationObserver(hideGreetingProfileIcon).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", hideGreetingProfileIcon);
+            window.addEventListener("popstate", hideGreetingProfileIcon);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const centerSpandanaImage = () => {
+                const item = document.querySelector('[data-framer-name="Item Five"]');
+                const image = item && item.querySelector('[data-framer-name="BG Image"]');
+                if (!image) return;
+
+                image.style.setProperty("left", "0", "important");
+                image.style.setProperty("top", "0", "important");
+                image.style.setProperty("right", "0", "important");
+                image.style.setProperty("bottom", "0", "important");
+                image.style.setProperty("width", "100%", "important");
+                image.style.setProperty("height", "100%", "important");
+                image.style.setProperty("transform", "none", "important");
+            };
+
+            centerSpandanaImage();
+            new MutationObserver(centerSpandanaImage).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", centerSpandanaImage);
+            window.addEventListener("popstate", centerSpandanaImage);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const applySpandanaLogo = () => {
+                const item = document.querySelector('[data-framer-name="Item Five"]');
+                const image = item && item.querySelector('[data-framer-name="BG Image"]');
+                if (!item || !image) return;
+
+                let logo = item.querySelector(":scope > img.spandana-image-logo");
+                if (!logo) {
+                    logo = document.createElement("img");
+                    logo.className = "spandana-image-logo";
+                    logo.src = "/cinearts_assets/Section%20-%208/Spandana-Logo.PNG";
+                    logo.alt = "Spandana";
+                    logo.style.cssText = "position:absolute;z-index:5;transform:translate(-50%,-50%);object-fit:contain;pointer-events:none";
+                    item.appendChild(logo);
+                }
+
+                const positionLogo = () => {
+                    const itemRect = item.getBoundingClientRect();
+                    const imageRect = image.getBoundingClientRect();
+                    if (!itemRect.width || !imageRect.width || !imageRect.height) return;
+                    logo.style.left = `${imageRect.left - itemRect.left + imageRect.width / 2}px`;
+                    logo.style.top = `${imageRect.top - itemRect.top + imageRect.height * 0.7}px`;
+                    logo.style.width = `${imageRect.width * 0.75}px`;
+                };
+
+                positionLogo();
+                if (window.ResizeObserver && !logo.dataset.positionObserver) {
+                    const observer = new ResizeObserver(positionLogo);
+                    observer.observe(item);
+                    observer.observe(image);
+                    logo.dataset.positionObserver = "attached";
+                    logo._positionObserver = observer;
+                }
+            };
+
+            applySpandanaLogo();
+            new MutationObserver(applySpandanaLogo).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", applySpandanaLogo);
+            window.addEventListener("popstate", applySpandanaLogo);
+            window.addEventListener("resize", applySpandanaLogo);
         })();
     </script>
 
