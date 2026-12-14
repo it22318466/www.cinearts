@@ -6846,7 +6846,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "Metrics"
+                                                        children: "Stories"
                                                     })
                                                 })
                                             }
@@ -6866,7 +6866,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                     },
-                                                    children: "Metrics"
+                                                    children: "Stories"
                                                 })
                                             }),
                                             className: "framer-1xdet69",
@@ -6938,7 +6938,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                             },
-                                                            children: "Prove"
+                                                            children: "Move"
                                                         })
                                                     })
                                                 }
@@ -6957,7 +6957,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "Prove"
+                                                        children: "Move"
                                                     })
                                                 }),
                                                 className: "framer-15gk63o",
@@ -6983,7 +6983,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "value"
+                                                        children: "hearts"
                                                     })
                                                 })
                                             }
@@ -7003,7 +7003,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                     },
-                                                    children: "value"
+                                                    children: "hearts"
                                                 })
                                             }),
                                             className: "framer-9illks",
@@ -7121,15 +7121,15 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 children: /*#__PURE__*/ _jsx(CounterListItem, {
                                                     height: "100%",
                                                     id: "CMzGgrvdQ",
-                                                    kVkR2EeyB: "k+",
+                                                    kVkR2EeyB: "+",
                                                     layoutId: "CMzGgrvdQ",
-                                                    Ld5DpM4Ku: "4",
+                                                    Ld5DpM4Ku: "12",
                                                     style: {
                                                         width: "100%"
                                                     },
                                                     variant: matchVariant("yHuRrQ36C"),
                                                     width: "100%",
-                                                    WKzsZ1NHV: "Proven experience across commercials, films, and branded content."
+                                                    WKzsZ1NHV: "Years of cinematic mastery in Sri Lankan film and television."
                                                 })
                                             })
                                         })
@@ -7172,15 +7172,15 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 children: /*#__PURE__*/ _jsx(CounterListItem, {
                                                     height: "100%",
                                                     id: "s3mzKsRCp",
-                                                    kVkR2EeyB: "%",
+                                                    kVkR2EeyB: "st",
                                                     layoutId: "s3mzKsRCp",
-                                                    Ld5DpM4Ku: "100",
+                                                    Ld5DpM4Ku: "1",
                                                     style: {
                                                         width: "100%"
                                                     },
                                                     variant: matchVariant("yHuRrQ36C"),
                                                     width: "100%",
-                                                    WKzsZ1NHV: "Trusted by leading local and international companies."
+                                                    WKzsZ1NHV: "Sri Lankan film (Riverstone) to win  Asian New Talent Best  Cinematography."
                                                 })
                                             })
                                         })
@@ -7223,15 +7223,15 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 children: /*#__PURE__*/ _jsx(CounterListItem, {
                                                     height: "100%",
                                                     id: "FPtH_Nhx1",
-                                                    kVkR2EeyB: "+",
+                                                    kVkR2EeyB: "th",
                                                     layoutId: "FPtH_Nhx1",
-                                                    Ld5DpM4Ku: "1000",
+                                                    Ld5DpM4Ku: "99",
                                                     style: {
                                                         width: "100%"
                                                     },
                                                     variant: matchVariant("yHuRrQ36C"),
                                                     width: "100%",
-                                                    WKzsZ1NHV: "From iconic sites to hidden, exclusive filming spots."
+                                                    WKzsZ1NHV: "Oscars official Sri Lankan submission produced by Cinearts Films."
                                                 })
                                             })
                                         })
@@ -7276,13 +7276,13 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     id: "pkWjPW1Vy",
                                                     kVkR2EeyB: "+",
                                                     layoutId: "pkWjPW1Vy",
-                                                    Ld5DpM4Ku: "50",
+                                                    Ld5DpM4Ku: "20",
                                                     style: {
                                                         width: "100%"
                                                     },
                                                     variant: matchVariant("yHuRrQ36C"),
                                                     width: "100%",
-                                                    WKzsZ1NHV: "Global names who chose Origin Films for their shoots."
+                                                    WKzsZ1NHV: "Acclaimed teledramas, feature films, and branded productions delivered."
                                                 })
                                             })
                                         })
