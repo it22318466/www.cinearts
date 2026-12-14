@@ -7555,6 +7555,17 @@ ty("background-image", "none", "important");
                 );
                 if (!content) return;
 
+                const itemCard = content.closest('[data-framer-name="Item Right"]');
+                if (itemCard) {
+                    const photo = document.createElement("img");
+                    photo.className = "productions-section-photo-card";
+                    photo.src = "/cinearts_assets/Section%20-%208/Prabath-1.jpg";
+                    photo.alt = "Prabath";
+                    photo.style.cssText = "display:block;width:100%;height:100%;min-height:300px;object-fit:cover;object-position:center;border-radius:16px;";
+                    itemCard.replaceWith(photo);
+                    return;
+                }
+
                 content.querySelectorAll("p").forEach((paragraph) => paragraph.style.setProperty("display", "none", "important"));
                 const list = content.querySelector('[data-framer-name="List"]');
                 if (list) list.style.setProperty("display", "none", "important");
@@ -7583,6 +7594,53 @@ ty("background-image", "none", "important");
             });
             document.addEventListener("framer:pageview", removeProductionDetails);
             window.addEventListener("popstate", removeProductionDetails);
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const reduceSelectedCardHeights = () => {
+                const productionCard = [...document.querySelectorAll('[data-framer-name="Item One"]')].find((card) =>
+                    [...card.querySelectorAll("h1, h2, h3, h4")].some((heading) =>
+                        (heading.innerText || heading.textContent || "").replace(/\s+/g, " ").trim() === "Production & Direction"
+                    )
+                );
+                const trustedCard = [...document.querySelectorAll('[data-framer-name="Item Two"]')].find((card) =>
+                    (card.innerText || card.textContent || "").replace(/\s+/g, " ").includes("Trusted by leading directors & producers in Sri Lanka.")
+                );
+
+                [productionCard, trustedCard].filter(Boolean).forEach((card) => {
+                    card.style.setProperty("scale", "1 0.99", "important");
+                    card.style.setProperty("transform-origin", "top center", "important");
+                });
+
+                const blackCard = productionCard && productionCard.querySelector('[data-framer-name="Card Item"]');
+                if (blackCard) {
+                    blackCard.style.setProperty("box-sizing", "border-box", "important");
+                    blackCard.style.setProperty("height", "220px", "important");
+                    blackCard.style.setProperty("min-height", "220px", "important");
+                    blackCard.style.setProperty("max-height", "220px", "important");
+                    blackCard.style.setProperty("gap", "88px", "important");
+                }
+
+                const lowerCards = document.querySelector('[data-framer-name="Bento List Two"]');
+                if (lowerCards) {
+                    lowerCards.style.setProperty("margin-top", "0", "important");
+                    lowerCards.style.setProperty("translate", "0 -0px", "important");
+                    ["Item Three", "Item Four", "Item Five"].forEach((name) => {
+                        const smallCard = lowerCards.querySelector(`[data-framer-name="${name}"]`);
+                        if (smallCard) smallCard.style.setProperty("filter", "brightness(1.65)", "important");
+                    });
+                }
+            };
+
+            reduceSelectedCardHeights();
+            new MutationObserver(reduceSelectedCardHeights).observe(document.documentElement, {
+                childList: true,
+                subtree: true
+            });
+            document.addEventListener("framer:pageview", reduceSelectedCardHeights);
+            window.addEventListener("popstate", reduceSelectedCardHeights);
         })();
     </script>
 
