@@ -7299,6 +7299,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                         __framer__loopTransition: transition24,
                         __perspectiveFX: false,
                         __targetOpacity: .15,
+                        style: {
+                            filter: "brightness(2.90)"
+                        },
                         background: {
                             alt: "Vector",
                             fit: "fit",
@@ -7307,8 +7310,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                             positionX: "center",
                             positionY: "center",
                             sizes: "420px",
-                            src: "https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?width=1000&height=1000",
-                            srcSet: "https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?scale-down-to=512&width=1000&height=1000 512w,https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?width=1000&height=1000 1000w"
+                            src: "/cinearts_assets/Section%20-%209/logo_Gray_only.png",
+                            srcSet: "/cinearts_assets/Section%20-%209/logo_Gray_only.png 1000w"
                         },
                         className: "framer-1ti2mph hidden-lqjokl",
                         "data-framer-name": "Vector"
