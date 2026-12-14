@@ -9092,7 +9092,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                         },
-                                                        children: "Line Production"
+                                                        children: "Prabath Roshan"
                                                     })
                                                 })
                                             }
@@ -9112,7 +9112,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                     },
-                                                    children: "Line Production"
+                                                    children: "Prabath Roshan"
                                                 })
                                             }),
                                             className: "framer-8r8ta1",
@@ -9184,7 +9184,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                         },
-                                                        children: "Fixer Services"
+                                                        children: "Cinematography"
                                                     })
                                                 })
                                             }
@@ -9204,7 +9204,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                                     },
-                                                    children: "Fixer Services"
+                                                    children: "Cinematography"
                                                 })
                                             }),
                                             className: "framer-pc6jnd",
@@ -9225,7 +9225,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 "--framer-letter-spacing": "-0.02em",
                                                 "--framer-text-color": "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                             },
-                                            children: "From Permits to Post — We Handle It All."
+                                            children: "Best Cinematography — Shanghai International Film Festival."
                                         })
                                     }),
                                     className: "framer-o6zc80 hidden-lqjokl",
@@ -9258,7 +9258,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                             height: "100%",
                                             id: "hpNGCR28j",
                                             layoutId: "hpNGCR28j",
-                                            MhSoOa3kX: "For International Clients",
+                                            MhSoOa3kX: "Award-Winning Filmmaker",
                                             width: "100%",
                                             YWGTGzcol: "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                         })
@@ -9305,7 +9305,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             lineHeight: "1.1em",
                                                             textAlign: "left"
                                                         },
-                                                        text: "Sri Lanka offers breathtaking landscapes and hidden locations perfect for international productions. Origin Films handles everything — permits, logistics, crew, equipment, and on-ground management — so overseas clients can focus purely on creativity."
+                                                        text: "Recognized on the global stage with the Asian New Talent Award for Best Cinematography for Cinearts Films’ acclaimed drama Riverstone —Sri Lanka’s official entry for the 99th Academy Awards Prabath Roshan brings visionary visual storytelling to every frame."
                                                     }
                                                 },
                                                 children: /*#__PURE__*/ _jsx(ScrollTextReveal, {
@@ -9328,7 +9328,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     style: {
                                                         width: "100%"
                                                     },
-                                                    text: "                       Sri Lanka offers breathtaking landscapes and hidden locations perfect for international productions. Origin Films handles everything — permits, logistics, crew, equipment, and on-ground management — so overseas clients can focus purely on creativity.",
+                                                    text: "                       Recognized on the global stage with the Asian New Talent Award for Best Cinematography for Cinearts Films’ acclaimed drama Riverstone —Sri Lanka’s official entry for the 99th Academy Awards Prabath Roshan brings visionary visual storytelling to every frame.",
                                                     transitionEndPercentage: 80,
                                                     transitionStartPercentage: 0,
                                                     width: "100%"
@@ -9379,7 +9379,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             id: "cOVpbJuba",
                                                             KMwO7SGPy: resolvedLinks1[0],
                                                             layoutId: "cOVpbJuba",
-                                                            R5dc8ejpZ: "See How We Help Overseas Clients]",
+                                                    R5dc8ejpZ: "Explore [Biography & Portfolio]",
                                                             variant: matchVariant("Zn6gYE_LT"),
                                                             width: "100%"
                                                         })
@@ -9446,14 +9446,14 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                         }), /*#__PURE__*/ _jsx(Image, {
                             background: {
                                 alt: "BG Image",
-                                fit: "fill",
-                                pixelHeight: 1500,
-                                pixelWidth: 1500,
+                                fit: "fit",
+                                pixelHeight: 1632,
+                                pixelWidth: 2624,
                                 positionX: "center",
                                 positionY: "bottom",
                                 sizes: `calc(${componentViewport?.width||"100vw"} * 1.02)`,
-                                src: "https://framerusercontent.com/images/uKnWHxhmTWe2IKoU83VMPtFlXw.webp?width=1500&height=1500",
-                                srcSet: "https://framerusercontent.com/images/uKnWHxhmTWe2IKoU83VMPtFlXw.webp?scale-down-to=512&width=1500&height=1500 512w,https://framerusercontent.com/images/uKnWHxhmTWe2IKoU83VMPtFlXw.webp?scale-down-to=1024&width=1500&height=1500 1024w,https://framerusercontent.com/images/uKnWHxhmTWe2IKoU83VMPtFlXw.webp?width=1500&height=1500 1500w"
+                                src: "/cinearts_assets/Section%20-11/Background.jpg",
+                                srcSet: "/cinearts_assets/Section%20-11/Background.jpg 2624w"
                             },
                             className: "framer-1wn1irs",
                             "data-framer-name": "Image"
@@ -9758,7 +9758,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     id: "scjd797fg",
                                     initialColor: "rgb(102, 102, 102)",
                                     layoutId: "scjd797fg",
-                                    text: '"At Origin Films, my vision has always been to create stories that go beyond advertising—stories that inspire, connect, and stay with people. What began as a passion in 2016 has grown into a trusted production house for Sri Lanka’s leading brands, built on creativity, cultural insight, and an unwavering commitment to quality."',
+                                    text: '"At Cinearts Films, my vision has always been to craft visual stories that go beyond the screen stories that move, inspire, and stay in people's hearts. What began as a deep passion for cinematography has grown into an internationally acclaimed production house, honored at the Shanghai International Film Festival and recognized at the 99th Oscars, built on artistic mastery, cultural depth, and an unwavering commitment to cinematic excellence."',
                                     transitionEndPercentage: 90,
                                     transitionStartPercentage: 0,
                                     width: "100%"
@@ -9841,7 +9841,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                             height: "100%",
                                             id: "Ko8OKOCW0",
                                             layoutId: "Ko8OKOCW0",
-                                            MhSoOa3kX: "Have questions?",
+                                            MhSoOa3kX: "",
                                             width: "100%",
                                             YWGTGzcol: "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                         })
@@ -9876,7 +9876,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "Find"
+                                                        children:""
                                                     })
                                                 })
                                             }
@@ -9896,7 +9896,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                     },
-                                                    children: "Find"
+                                                    children:""
                                                 })
                                             }),
                                             className: "framer-1u81app",
@@ -9923,7 +9923,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "left",
                                                                 "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                             },
-                                                            children: "The"
+                                                            children:""
                                                         })
                                                     })
                                                 }
@@ -9942,7 +9942,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "The"
+                                                        children:""
                                                     })
                                                 }),
                                                 className: "framer-1k0sucj",
@@ -9968,7 +9968,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "left",
                                                             "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                         },
-                                                        children: "answers"
+                                                        children:""
                                                     })
                                                 })
                                             }
@@ -9988,7 +9988,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "left",
                                                         "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
                                                     },
-                                                    children: "answers"
+                                                    children:""
                                                 })
                                             }),
                                             className: "framer-18fy7wy",

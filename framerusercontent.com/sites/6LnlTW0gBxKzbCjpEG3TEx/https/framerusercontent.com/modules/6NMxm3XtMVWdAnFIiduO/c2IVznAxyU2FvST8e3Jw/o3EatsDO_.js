@@ -25,8 +25,6 @@ import * as React from "react";
 import {
     useRef
 } from "react";
-import HelperFAQItem from "https://framerusercontent.com/modules/87J5hC5RPzUTe71U4CFr/D4hMRUDC5AfH8sMX3F9S/PfBs8kAsc.js";
-const HelperFAQItemFonts = getFonts(HelperFAQItem);
 const cycleOrder = ["yDkqw05oS", "qYGmbbEMV"];
 const serializationHash = "framer-vO9Le";
 const variantClassNames = {
@@ -141,188 +139,15 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                         "data-framer-name": "Sub Container",
                         layoutDependency: layoutDependency,
                         layoutId: "Mt6vua9Lv",
-                        children: [ /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 0,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-8xcjud-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "ZRgx4l_Hb-container",
-                                nodeId: "ZRgx4l_Hb",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "ZRgx4l_Hb",
-                                    layoutId: "ZRgx4l_Hb",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "Origin Films specializes in commercials, branded content, corporate videos, and creative storytelling for leading Sri Lankan brands across industries such as food & beverage, finance, telecom, retail, and lifestyle.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "What kind of projects does Origin Films work on?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 157,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-1lzr6bz-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "eWf0Qt46K-container",
-                                nodeId: "eWf0Qt46K",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "eWf0Qt46K",
-                                    layoutId: "eWf0Qt46K",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "Our primary base is in Colombo, Sri Lanka, but our projects take us across the island. Some roles may also allow for remote or hybrid work, depending on the position.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "Where is Origin Films located?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 314,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-osi3ps-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "vnnFczljf-container",
-                                nodeId: "vnnFczljf",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "vnnFczljf",
-                                    layoutId: "vnnFczljf",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "Depending on complexity, a standard TV commercial or branded video usually takes 2–4 weeks from pre-production to final delivery. Larger campaigns with multiple shoot days or advanced post-production may take longer.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "What is your typical production timeline for a commercial?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 471,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-e4fjp2-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "wgbi8QZzb-container",
-                                nodeId: "wgbi8QZzb",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "wgbi8QZzb",
-                                    layoutId: "wgbi8QZzb",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "Costs vary based on project scale, duration, and creative requirements. We provide tailored quotations after discussing the brand’s goals, script, and expected deliverables. Whether it’s a short social media ad or a full-scale TV commercial, we align budgets with impact.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "How much does a video production cost?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 628,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-1z3ucw-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "xbtkw5jUS-container",
-                                nodeId: "xbtkw5jUS",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "xbtkw5jUS",
-                                    layoutId: "xbtkw5jUS",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "Absolutely. We regularly produce content in Sinhala, Tamil, and English, ensuring campaigns reach diverse Sri Lankan audiences with cultural accuracy.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "Can you handle multiple language productions?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                            height: 147,
-                            width: componentViewport ? .width || "100vw",
-                            y: (componentViewport ? .y || 0) + 0 + 0 + 0 + 785,
-                            children: /*#__PURE__*/ _jsx(SmartComponentScopedContainer, {
-                                className: "framer-7m8thm-container",
-                                layoutDependency: layoutDependency,
-                                layoutId: "BwOddlU37-container",
-                                nodeId: "BwOddlU37",
-                                rendersWithMotion: true,
-                                scopeId: "o3EatsDO_",
-                                children: /*#__PURE__*/ _jsx(HelperFAQItem, {
-                                    height: "100%",
-                                    id: "BwOddlU37",
-                                    layoutId: "BwOddlU37",
-                                    style: {
-                                        width: "100%"
-                                    },
-                                    T8rQFvSBR: "We are trusted by Sri Lanka’s leading brands because of our 24/7 availability, proven track record, creative storytelling, and reliable delivery. Our work is known for blending cinematic visuals with strong brand messaging that connects with audiences.",
-                                    variant: "HRk5_KoUz",
-                                    W88zB8mIG: "Why should a brand choose Origin Films?",
-                                    width: "100%",
-                                    ...addPropertyOverrides({
-                                        qYGmbbEMV: {
-                                            variant: "wUICDr9rH"
-                                        }
-                                    }, baseVariant, gestureVariant)
-                                })
-                            })
-                        })]
+                        children: [/*#__PURE__*/ _jsx("img", { src: "/cinearts_assets/Section%20-14/Nimanthi_Porage.png", alt: "Nimanthi Porage", style: { width: "auto", maxWidth: "100%", maxHeight: "100%", height: "auto", objectFit: "contain", display: "block", margin: "0 auto" } })],
+                        style: { alignItems: "center", backgroundColor: "#D9D9D9", boxSizing: "border-box", display: "flex", flexDirection: "column", flex: "none", gap: "16px", height: "300px", justifyContent: "center", left: "50%", marginLeft: "-50vw", maxWidth: "none", overflow: "auto", padding: "20px", position: "relative", width: "100vw" }
                     })
                 })
             })
         })
     });
 });
-const css = ["@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }", ".framer-vO9Le.framer-9rlkoo, .framer-vO9Le .framer-9rlkoo { display: block; }", ".framer-vO9Le.framer-1h02aac { align-content: flex-start; align-items: flex-start; display: flex; flex-direction: column; flex-wrap: wrap; gap: 24px; height: min-content; justify-content: flex-start; overflow: visible; padding: 0px; position: relative; width: 1000px; }", ".framer-vO9Le .framer-1bzyswt { align-content: center; align-items: center; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 10px; height: min-content; justify-content: center; overflow: visible; padding: 0px; position: relative; width: 100%; }", ".framer-vO9Le .framer-8xcjud-container, .framer-vO9Le .framer-1lzr6bz-container, .framer-vO9Le .framer-osi3ps-container, .framer-vO9Le .framer-e4fjp2-container, .framer-vO9Le .framer-1z3ucw-container, .framer-vO9Le .framer-7m8thm-container { flex: none; height: auto; position: relative; width: 100%; }", ".framer-vO9Le.framer-v-1pjp550.framer-1h02aac { gap: 20px; width: 358px; }"];
+const css = ["@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }", ".framer-vO9Le.framer-9rlkoo, .framer-vO9Le .framer-9rlkoo { display: block; }", ".framer-vO9Le.framer-1h02aac { align-content: center; align-items: center; display: flex; flex-direction: column; flex-wrap: nowrap; gap: 24px; height: 300px; justify-content: center; overflow: visible; padding: 0px; position: relative; width: 100%; }", ".framer-vO9Le .framer-1bzyswt { align-content: center; align-items: center; display: flex; flex: none; flex-direction: column; flex-wrap: nowrap; gap: 16px; height: 300px; justify-content: center; overflow: auto; padding: 20px; position: relative; width: 100vw; left: 50%; margin-left: -50vw; max-width: none; box-sizing: border-box; background: #D9D9D9; }", ".framer-vO9Le .framer-8xcjud-container, .framer-vO9Le .framer-1lzr6bz-container, .framer-vO9Le .framer-osi3ps-container, .framer-vO9Le .framer-e4fjp2-container, .framer-vO9Le .framer-1z3ucw-container, .framer-vO9Le .framer-7m8thm-container { flex: none; height: auto; position: relative; width: 100%; }", ".framer-vO9Le.framer-v-1pjp550.framer-1h02aac { gap: 20px; width: 100%; }"];
 /**
  * This is a generated Framer component.
  * @framerIntrinsicHeight 482
@@ -338,7 +163,7 @@ const Framero3EatsDO_ = withCSS(Component, css, "framer-vO9Le");
 export default Framero3EatsDO_;
 Framero3EatsDO_.displayName = "Helper/FAQ Container";
 Framero3EatsDO_.defaultProps = {
-    height: 482,
+    height: 300,
     width: 1e3
 };
 addPropertyControls(Framero3EatsDO_, {
@@ -349,12 +174,7 @@ addPropertyControls(Framero3EatsDO_, {
         type: ControlType.Enum
     }
 });
-addFonts(Framero3EatsDO_, [{
-    explicitInter: true,
-    fonts: []
-}, ...HelperFAQItemFonts], {
-    supportsExplicitInterCodegen: true
-});
+addFonts(Framero3EatsDO_, [{ explicitInter: true, fonts: [] }], { supportsExplicitInterCodegen: true });
 export const __FramerMetadata__ = {
     "exports": {
         "default": {
