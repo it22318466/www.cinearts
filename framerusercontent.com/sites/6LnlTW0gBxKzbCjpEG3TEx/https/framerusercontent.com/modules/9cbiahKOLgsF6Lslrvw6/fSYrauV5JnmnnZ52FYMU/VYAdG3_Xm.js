@@ -7605,10 +7605,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "xDzQxbIye",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 643,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/jKy2cKgYp4yovTRHLS55uOzIvYY.jpg?width=1280&height=643",
-                                                        srcSet: "https://framerusercontent.com/images/jKy2cKgYp4yovTRHLS55uOzIvYY.jpg?scale-down-to=512&width=1280&height=643 512w,https://framerusercontent.com/images/jKy2cKgYp4yovTRHLS55uOzIvYY.jpg?scale-down-to=1024&width=1280&height=643 1024w,https://framerusercontent.com/images/jKy2cKgYp4yovTRHLS55uOzIvYY.jpg?width=1280&height=643 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S1.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S1.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(255, 255, 255)",
@@ -7677,10 +7677,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "Tk1ge7h8O",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 629,
+                                                        pixelHeight: 726,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/I2fSp6q4MtEXxVOgif8lBB0U4jY.jpg?width=1280&height=629",
-                                                        srcSet: "https://framerusercontent.com/images/I2fSp6q4MtEXxVOgif8lBB0U4jY.jpg?scale-down-to=512&width=1280&height=629 512w,https://framerusercontent.com/images/I2fSp6q4MtEXxVOgif8lBB0U4jY.jpg?scale-down-to=1024&width=1280&height=629 1024w,https://framerusercontent.com/images/I2fSp6q4MtEXxVOgif8lBB0U4jY.jpg?width=1280&height=629 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S2.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S2.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(157, 242, 235)",
@@ -7748,10 +7748,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "a7onmi5SY",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 549,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/WVCAwKnj34EvJnv0gyzXPC02yc.jpg?width=1280&height=549",
-                                                        srcSet: "https://framerusercontent.com/images/WVCAwKnj34EvJnv0gyzXPC02yc.jpg?scale-down-to=512&width=1280&height=549 512w,https://framerusercontent.com/images/WVCAwKnj34EvJnv0gyzXPC02yc.jpg?scale-down-to=1024&width=1280&height=549 1024w,https://framerusercontent.com/images/WVCAwKnj34EvJnv0gyzXPC02yc.jpg?width=1280&height=549 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S3.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S3.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(157, 202, 242)",
@@ -7819,10 +7819,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "HxI3B9SxH",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 636,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/HoIv4wORVNXE3UWXkrI4YiJ9V0.jpg?width=1280&height=636",
-                                                        srcSet: "https://framerusercontent.com/images/HoIv4wORVNXE3UWXkrI4YiJ9V0.jpg?scale-down-to=512&width=1280&height=636 512w,https://framerusercontent.com/images/HoIv4wORVNXE3UWXkrI4YiJ9V0.jpg?scale-down-to=1024&width=1280&height=636 1024w,https://framerusercontent.com/images/HoIv4wORVNXE3UWXkrI4YiJ9V0.jpg?width=1280&height=636 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S4.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S4.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(187, 185, 240)",
@@ -7890,10 +7890,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "US5YpiVNo",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 583,
+                                                        pixelHeight: 581,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/vUFp4A1DIhJB6uuWe9saBO6DHDs.jpg?width=1280&height=583",
-                                                        srcSet: "https://framerusercontent.com/images/vUFp4A1DIhJB6uuWe9saBO6DHDs.jpg?scale-down-to=512&width=1280&height=583 512w,https://framerusercontent.com/images/vUFp4A1DIhJB6uuWe9saBO6DHDs.jpg?scale-down-to=1024&width=1280&height=583 1024w,https://framerusercontent.com/images/vUFp4A1DIhJB6uuWe9saBO6DHDs.jpg?width=1280&height=583 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S5.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S5.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(226, 185, 240)",
@@ -7961,9 +7961,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "Z1WjqVTsw",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 242,
-                                                        pixelWidth: 480,
-                                                        src: "https://framerusercontent.com/images/g7Qu2p2lIvTzkczD0ttKN9m8eE.jpg?width=480&height=242"
+                                                        pixelHeight: 611,
+                                                        pixelWidth: 1280,
+                                                        src: "/cinearts_assets/Section%20-10/S6.jpg"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(173, 255, 213)",
@@ -8031,10 +8031,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "pnq1FUrdV",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 639,
+                                                        pixelHeight: 645,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/FXx5PuGwvbGQ8fbkNQNNwIJcykE.jpg?width=1280&height=639",
-                                                        srcSet: "https://framerusercontent.com/images/FXx5PuGwvbGQ8fbkNQNNwIJcykE.jpg?scale-down-to=512&width=1280&height=639 512w,https://framerusercontent.com/images/FXx5PuGwvbGQ8fbkNQNNwIJcykE.jpg?scale-down-to=1024&width=1280&height=639 1024w,https://framerusercontent.com/images/FXx5PuGwvbGQ8fbkNQNNwIJcykE.jpg?width=1280&height=639 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S7.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S7.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(241, 194, 255)",
@@ -8102,10 +8102,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "tvyjef31r",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 635,
-                                                        pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/JlycRiiPdbeANXlQ4OmbNpd6EcM.jpg?width=1280&height=635",
-                                                        srcSet: "https://framerusercontent.com/images/JlycRiiPdbeANXlQ4OmbNpd6EcM.jpg?scale-down-to=512&width=1280&height=635 512w,https://framerusercontent.com/images/JlycRiiPdbeANXlQ4OmbNpd6EcM.jpg?scale-down-to=1024&width=1280&height=635 1024w,https://framerusercontent.com/images/JlycRiiPdbeANXlQ4OmbNpd6EcM.jpg?width=1280&height=635 1280w"
+                                                        pixelHeight: 720,
+                                                        pixelWidth: 884,
+                                                        src: "/cinearts_assets/Section%20-10/S8.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S8.jpg 884w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(255, 171, 217)",
@@ -8173,10 +8173,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "hsviaCThW",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 604,
+                                                        pixelHeight: 582,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/PBDGl6g91ClEKY8GdhBoFW1D54g.jpg?width=1280&height=604",
-                                                        srcSet: "https://framerusercontent.com/images/PBDGl6g91ClEKY8GdhBoFW1D54g.jpg?scale-down-to=512&width=1280&height=604 512w,https://framerusercontent.com/images/PBDGl6g91ClEKY8GdhBoFW1D54g.jpg?scale-down-to=1024&width=1280&height=604 1024w,https://framerusercontent.com/images/PBDGl6g91ClEKY8GdhBoFW1D54g.jpg?width=1280&height=604 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S9.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S9.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(214, 255, 191)",
@@ -8244,10 +8244,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "He7fWcQjO",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 640,
+                                                        pixelHeight: 480,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/ovDXMbKjZO3HbfyNLshWWPG1u6Y.jpg?width=1280&height=640",
-                                                        srcSet: "https://framerusercontent.com/images/ovDXMbKjZO3HbfyNLshWWPG1u6Y.jpg?scale-down-to=512&width=1280&height=640 512w,https://framerusercontent.com/images/ovDXMbKjZO3HbfyNLshWWPG1u6Y.jpg?scale-down-to=1024&width=1280&height=640 1024w,https://framerusercontent.com/images/ovDXMbKjZO3HbfyNLshWWPG1u6Y.jpg?width=1280&height=640 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S10.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S10.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(240, 210, 185)",
@@ -8311,10 +8311,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "DEqksN5xD",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 640,
+                                                        pixelHeight: 474,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/Dwz982d8iXGz3qr2WNpLy7k3lOg.jpg?width=1280&height=640",
-                                                        srcSet: "https://framerusercontent.com/images/Dwz982d8iXGz3qr2WNpLy7k3lOg.jpg?scale-down-to=512&width=1280&height=640 512w,https://framerusercontent.com/images/Dwz982d8iXGz3qr2WNpLy7k3lOg.jpg?scale-down-to=1024&width=1280&height=640 1024w,https://framerusercontent.com/images/Dwz982d8iXGz3qr2WNpLy7k3lOg.jpg?width=1280&height=640 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S11.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S11.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(240, 225, 185)",
@@ -8382,10 +8382,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "vXYMaNmea",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 642,
-                                                        pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/1VqyhyGIokgjuC78BVdwslMyNw.jpg?width=1280&height=642",
-                                                        srcSet: "https://framerusercontent.com/images/1VqyhyGIokgjuC78BVdwslMyNw.jpg?scale-down-to=512&width=1280&height=642 512w,https://framerusercontent.com/images/1VqyhyGIokgjuC78BVdwslMyNw.jpg?scale-down-to=1024&width=1280&height=642 1024w,https://framerusercontent.com/images/1VqyhyGIokgjuC78BVdwslMyNw.jpg?width=1280&height=642 1280w"
+                                                        pixelHeight: 168,
+                                                        pixelWidth: 300,
+                                                        src: "/cinearts_assets/Section%20-10/S12.png",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S12.png 300w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(193, 185, 240)",
@@ -8453,10 +8453,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "kkk4A6hUs",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 633,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/WYGdSKLNgMXEXAmi02eFRvHDWbI.jpg?width=1280&height=633",
-                                                        srcSet: "https://framerusercontent.com/images/WYGdSKLNgMXEXAmi02eFRvHDWbI.jpg?scale-down-to=512&width=1280&height=633 512w,https://framerusercontent.com/images/WYGdSKLNgMXEXAmi02eFRvHDWbI.jpg?scale-down-to=1024&width=1280&height=633 1024w,https://framerusercontent.com/images/WYGdSKLNgMXEXAmi02eFRvHDWbI.jpg?width=1280&height=633 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S1.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S1.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(226, 185, 240)",
@@ -8524,10 +8524,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "XSJR300oU",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 642,
+                                                        pixelHeight: 726,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/l7YTPt0AeJyYJkBHfYhBjf1o9NI.jpg?width=1280&height=642",
-                                                        srcSet: "https://framerusercontent.com/images/l7YTPt0AeJyYJkBHfYhBjf1o9NI.jpg?scale-down-to=512&width=1280&height=642 512w,https://framerusercontent.com/images/l7YTPt0AeJyYJkBHfYhBjf1o9NI.jpg?scale-down-to=1024&width=1280&height=642 1024w,https://framerusercontent.com/images/l7YTPt0AeJyYJkBHfYhBjf1o9NI.jpg?width=1280&height=642 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S2.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S2.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(185, 231, 240)",
@@ -8595,10 +8595,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "SZ2W56RS8",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 638,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/eMqHyrpqTkUSBFl7vRAqcGa8Jg.jpg?width=1280&height=638",
-                                                        srcSet: "https://framerusercontent.com/images/eMqHyrpqTkUSBFl7vRAqcGa8Jg.jpg?scale-down-to=512&width=1280&height=638 512w,https://framerusercontent.com/images/eMqHyrpqTkUSBFl7vRAqcGa8Jg.jpg?scale-down-to=1024&width=1280&height=638 1024w,https://framerusercontent.com/images/eMqHyrpqTkUSBFl7vRAqcGa8Jg.jpg?width=1280&height=638 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S3.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S3.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(240, 185, 185)",
@@ -8666,10 +8666,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "mJFrtM0Ml",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 583,
+                                                        pixelHeight: 720,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/S3BausWlM7DMdkomQuL3br2llYE.jpg?width=1280&height=583",
-                                                        srcSet: "https://framerusercontent.com/images/S3BausWlM7DMdkomQuL3br2llYE.jpg?scale-down-to=512&width=1280&height=583 512w,https://framerusercontent.com/images/S3BausWlM7DMdkomQuL3br2llYE.jpg?scale-down-to=1024&width=1280&height=583 1024w,https://framerusercontent.com/images/S3BausWlM7DMdkomQuL3br2llYE.jpg?width=1280&height=583 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S4.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S4.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(185, 240, 198)",
@@ -8737,10 +8737,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "EjcnUIdOC",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 604,
+                                                        pixelHeight: 581,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/81MoJJwuc5ZfhOuJtZgTdFHg9kM.jpg?width=1280&height=604",
-                                                        srcSet: "https://framerusercontent.com/images/81MoJJwuc5ZfhOuJtZgTdFHg9kM.jpg?scale-down-to=512&width=1280&height=604 512w,https://framerusercontent.com/images/81MoJJwuc5ZfhOuJtZgTdFHg9kM.jpg?scale-down-to=1024&width=1280&height=604 1024w,https://framerusercontent.com/images/81MoJJwuc5ZfhOuJtZgTdFHg9kM.jpg?width=1280&height=604 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S5.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S5.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(185, 227, 240)",
@@ -8808,10 +8808,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "SOXOo33ki",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 516,
-                                                        pixelWidth: 1126,
-                                                        src: "https://framerusercontent.com/images/IQRrlSJ1CO2ZUwTN2dpCCRHcss.jpg?width=1126&height=516",
-                                                        srcSet: "https://framerusercontent.com/images/IQRrlSJ1CO2ZUwTN2dpCCRHcss.jpg?scale-down-to=512&width=1126&height=516 512w,https://framerusercontent.com/images/IQRrlSJ1CO2ZUwTN2dpCCRHcss.jpg?scale-down-to=1024&width=1126&height=516 1024w,https://framerusercontent.com/images/IQRrlSJ1CO2ZUwTN2dpCCRHcss.jpg?width=1126&height=516 1126w"
+                                                        pixelHeight: 611,
+                                                        pixelWidth: 1280,
+                                                        src: "/cinearts_assets/Section%20-10/S6.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S6.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(231, 240, 185)",
@@ -8879,10 +8879,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "snFBVHk6S",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 552,
+                                                        pixelHeight: 645,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/BTOk3d43JGjlQWDR7caJNxrg55s.jpg?width=1280&height=552",
-                                                        srcSet: "https://framerusercontent.com/images/BTOk3d43JGjlQWDR7caJNxrg55s.jpg?scale-down-to=512&width=1280&height=552 512w,https://framerusercontent.com/images/BTOk3d43JGjlQWDR7caJNxrg55s.jpg?scale-down-to=1024&width=1280&height=552 1024w,https://framerusercontent.com/images/BTOk3d43JGjlQWDR7caJNxrg55s.jpg?width=1280&height=552 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S7.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S7.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(185, 191, 240)",
@@ -8950,10 +8950,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "GedHQ9vOW",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 638,
-                                                        pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/ptNyBHQRG9a1hDUOaRS05RCFE.jpg?width=1280&height=638",
-                                                        srcSet: "https://framerusercontent.com/images/ptNyBHQRG9a1hDUOaRS05RCFE.jpg?scale-down-to=512&width=1280&height=638 512w,https://framerusercontent.com/images/ptNyBHQRG9a1hDUOaRS05RCFE.jpg?scale-down-to=1024&width=1280&height=638 1024w,https://framerusercontent.com/images/ptNyBHQRG9a1hDUOaRS05RCFE.jpg?width=1280&height=638 1280w"
+                                                        pixelHeight: 720,
+                                                        pixelWidth: 884,
+                                                        src: "/cinearts_assets/Section%20-10/S8.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S8.jpg 884w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(185, 212, 240)",
@@ -9023,10 +9023,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     height: "100%",
                                                     id: "sNHr4dI9B",
                                                     iUAZWXgb3: addImageAlt({
-                                                        pixelHeight: 644,
+                                                        pixelHeight: 582,
                                                         pixelWidth: 1280,
-                                                        src: "https://framerusercontent.com/images/hboilkmWB9X2J3hZgfu7qVFvs8.jpg?width=1280&height=644",
-                                                        srcSet: "https://framerusercontent.com/images/hboilkmWB9X2J3hZgfu7qVFvs8.jpg?scale-down-to=512&width=1280&height=644 512w,https://framerusercontent.com/images/hboilkmWB9X2J3hZgfu7qVFvs8.jpg?scale-down-to=1024&width=1280&height=644 1024w,https://framerusercontent.com/images/hboilkmWB9X2J3hZgfu7qVFvs8.jpg?width=1280&height=644 1280w"
+                                                        src: "/cinearts_assets/Section%20-10/S9.jpg",
+                                                        srcSet: "/cinearts_assets/Section%20-10/S9.jpg 1280w"
                                                     }, ""),
                                                     K4Zqff9GZ: {
                                                         borderColor: "rgb(226, 185, 240)",
