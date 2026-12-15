@@ -7159,8 +7159,12 @@ ty("background-image", "none", "important");
                         const titleBottom = title.getBoundingClientRect().bottom;
                         return !image.closest('[data-framer-name="Grid Client"]') &&
                             !image.closest('[data-framer-name="Why Choose Section"]') &&
+                            !image.closest('[data-framer-name="FAQ"]') &&
+                            !image.closest('[data-framer-name="Step Count"]') &&
                             !image.closest('.framer-p8dh87-container') &&
                             !image.closest('.framer-1ti2mph') &&
+                            !image.closest('.framer-1dlp1ow-container') &&
+                            !image.closest('.framer-vb2yi6') &&
                             (imageTop === 0 || titleBottom === 0 || imageTop >= titleBottom - 8);
                     });
                     if (images.length && !nearestImageSet.length) nearestImageSet = images;

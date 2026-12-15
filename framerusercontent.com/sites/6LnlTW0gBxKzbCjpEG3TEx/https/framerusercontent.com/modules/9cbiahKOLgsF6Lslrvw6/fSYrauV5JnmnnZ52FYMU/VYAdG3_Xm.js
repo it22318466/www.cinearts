@@ -9912,7 +9912,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Reels",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
@@ -9941,7 +9941,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Corporate Films",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
@@ -9970,7 +9970,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Documentaries",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
@@ -9999,7 +9999,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Films",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
@@ -10028,7 +10028,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Music Videos",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1944,
                                             pixelWidth: 2592,
@@ -10056,7 +10056,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Product Videos",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1944,
                                             pixelWidth: 2592,
@@ -10084,7 +10084,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Animation",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1080,
                                             pixelWidth: 1920,
@@ -10113,7 +10113,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Pre-Production ",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
@@ -10142,7 +10142,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         style: {
                                             height: "100%"
                                         },
-                                        tk2y4tls5: "Post-Production",
+                                        tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
                                             pixelHeight: 1e3,
                                             pixelWidth: 1500,
