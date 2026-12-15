@@ -740,7 +740,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         children: /*#__PURE__*/ _jsx(motion.a, {
                                                             className: "framer-styles-preset-18oiu5j",
                                                             "data-styles-preset": "JYrCDQVMp",
-                                                            children: "𝟮𝟱/𝟭𝟴 , 𝗪𝗶𝗺𝗮𝗹𝗮 𝗩𝗶𝗵𝗮𝗿𝗮 𝗥𝗼𝗮𝗱 ,𝗡𝗮𝘄𝗮𝗹𝗮 Nawala, Sri Lanka"
+                                                            children: "No. 15, Vimukthi Mawatha, Palawaththa, Sri Lanka"
                                                         })
                                                     })
                                                 })

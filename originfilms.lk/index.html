@@ -7157,7 +7157,11 @@ ty("background-image", "none", "important");
                     images = [...section.querySelectorAll("img")].filter((image) => {
                         const imageTop = image.getBoundingClientRect().top;
                         const titleBottom = title.getBoundingClientRect().bottom;
-                        return imageTop === 0 || titleBottom === 0 || imageTop >= titleBottom - 8;
+                        return !image.closest('[data-framer-name="Grid Client"]') &&
+                            !image.closest('[data-framer-name="Why Choose Section"]') &&
+                            !image.closest('.framer-p8dh87-container') &&
+                            !image.closest('.framer-1ti2mph') &&
+                            (imageTop === 0 || titleBottom === 0 || imageTop >= titleBottom - 8);
                     });
                     if (images.length && !nearestImageSet.length) nearestImageSet = images;
                     if (images.length >= 12) break;

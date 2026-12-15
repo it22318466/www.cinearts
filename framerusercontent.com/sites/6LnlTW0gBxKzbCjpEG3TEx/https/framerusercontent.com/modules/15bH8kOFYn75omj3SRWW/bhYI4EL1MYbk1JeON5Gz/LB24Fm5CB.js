@@ -920,7 +920,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     CrQYTeP8n: CrQYTeP8n1915h6w,
                                     height: "100%",
                                     id: "EyecqM8ul",
-                                    keyVTqD8u: "Blog",
+                                    keyVTqD8u: "Showcase",
                                     layoutId: "EyecqM8ul",
                                     style: {
                                         width: "100%"

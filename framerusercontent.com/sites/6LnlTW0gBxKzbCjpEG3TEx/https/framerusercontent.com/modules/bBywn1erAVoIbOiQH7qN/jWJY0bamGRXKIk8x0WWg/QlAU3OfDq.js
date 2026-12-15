@@ -305,7 +305,7 @@ e(F, {
         type: l.Date
     },
     izw9I6woR: {
-        defaultValue: "Origin Films",
+        defaultValue: "Cinearts Films",
         placeholder: "",
         title: "Channel Name",
         type: l.String

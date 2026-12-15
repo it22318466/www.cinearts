@@ -88,17 +88,17 @@ const getProps = ({
 }) => {
     return { ...props,
         n45erD5iy: clientFrontImage ? ? props.n45erD5iy ? ? {
-            pixelHeight: 133,
-            pixelWidth: 155,
-            src: "https://framerusercontent.com/images/EJtyEs1e5Wm5Rf73TiQcCWZ6304.svg?width=155&height=133"
+            pixelHeight: 1080,
+            pixelWidth: 1920,
+            src: "/cinearts_assets/Section%20-%206/IMG_0001.PNG"
         },
         QGC7WAq3r: intervalDuration ? ? props.QGC7WAq3r ? ? 1.5,
         variant: humanReadableVariantMap[props.variant] ? ? props.variant ? ? "HFnYkMjCg",
         WhF8UjvwO: fill ? ? props.WhF8UjvwO ? ? "rgba(255, 255, 255, 0.03)",
         wIFeJiTwK: clientBackImage ? ? props.wIFeJiTwK ? ? {
-            pixelHeight: 66,
-            pixelWidth: 264,
-            src: "https://framerusercontent.com/images/7Ql8WmdXhyyNdaQ2zZgTTdO46g.svg?width=264&height=66"
+            pixelHeight: 2160,
+            pixelWidth: 3840,
+            src: "/cinearts_assets/Section%20-%206/IMG_0002.PNG"
         }
     };
 };

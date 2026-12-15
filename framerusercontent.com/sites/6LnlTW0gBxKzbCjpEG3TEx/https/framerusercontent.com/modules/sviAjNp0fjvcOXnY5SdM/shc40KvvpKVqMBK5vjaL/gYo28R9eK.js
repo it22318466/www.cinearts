@@ -752,7 +752,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "Blog"
+                                                                    children: "Showcase"
                                                                 })
                                                             })
                                                         })
@@ -792,7 +792,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "Line Production"
+                                                                    children: "Contact"
                                                                 })
                                                             })
                                                         })
@@ -877,7 +877,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-letter-spacing": "-0.02em",
                                                                 "--framer-text-color": "var(--extracted-r6o4lv, var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173)))"
                                                             },
-                                                            children: "+94 77 600 00 02"
+                                                            children: "+94 77 717 7543"
                                                         })
                                                     }),
                                                     className: "framer-1rzbltx",
@@ -901,8 +901,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-font-weight": "500",
                                                                 "--framer-text-color": "var(--extracted-tcooor, var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173)))"
                                                             },
-                                                            children: ["hello@", /*#__PURE__*/ _jsx(Link, {
-                                                                href: "mailto:example@gmail.com",
+                                                            children: ["info@", /*#__PURE__*/ _jsx(Link, {
+                                                                href: "mailto:info@cineartsfilm.lk",
                                                                 motionChild: true,
                                                                 nodeId: "FGX6QfTh0",
                                                                 openInNewTab: false,
@@ -912,7 +912,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "originfilms.lk"
+                                                                    children: "cineartsfilm.lk"
                                                                 })
                                                             })]
                                                         })
@@ -990,7 +990,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-letter-spacing": "-0.02em",
                                                                 "--framer-text-color": "var(--extracted-r6o4lv, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                             },
-                                                            children: "Origin Films"
+                                                            children: "Cinearts Films"
                                                         })
                                                     }),
                                                     className: "framer-d0hvaw",
@@ -1025,7 +1025,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "𝟮𝟱/𝟭𝟴 , 𝗪𝗶𝗺𝗮𝗹𝗮 𝗩𝗶𝗵𝗮𝗿𝗮 𝗥𝗼𝗮𝗱 ,𝗡𝗮𝘄𝗮𝗹𝗮 Nawala, Sri Lanka"
+                                                                    children: "No. 15, Vimukthi Mawatha, Palawaththa, Sri Lanka"
                                                                 })
                                                             })
                                                         })
@@ -1209,7 +1209,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                             rendersWithMotion: true,
                                             scopeId: "gYo28R9eK",
                                             children: /*#__PURE__*/ _jsx(FooterSocial, {
-                                                cD5dWz67Z: "LinkedinLogo",
+                                                cD5dWz67Z: "TiktokLogo",
                                                 height: "100%",
                                                 id: "WoGVD_7KG",
                                                 layoutId: "WoGVD_7KG",
@@ -1218,47 +1218,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     width: "100%"
                                                 },
                                                 variant: matchVariant("PWbTrIek8"),
-                                                vHVnvaCRf: "LinkedIn",
-                                                width: "100%"
-                                            })
-                                        })
-                                    }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                                        height: 64,
-                                        width: `max((max(min(max(${componentViewport?.width||"100vw"}, 1px), 1460px) - 60px, 1px) - 100px) / 3, 1px)`,
-                                        ...addPropertyOverrides({
-                                            z6OtYRQgI: {
-                                                width: `max(min(max(${componentViewport?.width||"100vw"}, 1px), 1460px) - 40px, 1px)`
-                                            }
-                                        }, baseVariant, gestureVariant),
-                                        children: /*#__PURE__*/ _jsx(SmartComponentScopedContainerWithFX, {
-                                            __framer__animate: {
-                                                transition: transition9
-                                            },
-                                            __framer__animateOnce: true,
-                                            __framer__enter: animation,
-                                            __framer__exit: animation8,
-                                            __framer__styleAppearEffectEnabled: true,
-                                            __framer__threshold: 0,
-                                            __perspectiveFX: false,
-                                            __smartComponentFX: true,
-                                            __targetOpacity: 1,
-                                            className: "framer-1kpj2qa-container",
-                                            layoutDependency: layoutDependency,
-                                            layoutId: "RM8q4qFD8-container",
-                                            nodeId: "RM8q4qFD8",
-                                            rendersWithMotion: true,
-                                            scopeId: "gYo28R9eK",
-                                            children: /*#__PURE__*/ _jsx(FooterSocial, {
-                                                cD5dWz67Z: "XLogo",
-                                                height: "100%",
-                                                id: "RM8q4qFD8",
-                                                layoutId: "RM8q4qFD8",
-                                                mnouDyJjd: "https://x.com/origin_films",
-                                                style: {
-                                                    width: "100%"
-                                                },
-                                                variant: matchVariant("PWbTrIek8"),
-                                                vHVnvaCRf: "Twitter/X",
+                                                vHVnvaCRf: "TikTok",
                                                 width: "100%"
                                             })
                                         })
@@ -1357,7 +1317,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 "--framer-letter-spacing": "-0.02em",
                                                 "--framer-text-color": "var(--extracted-r6o4lv, var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173)))"
                                             },
-                                            children: "Developed by SYSTO, Powered by Origin Films"
+                                            children: "© 2026 Cinearts (Pvt) Ltd. All Rights Reserved"
                                         })
                                     }),
                                     className: "framer-1fskeqn",
@@ -1387,7 +1347,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     "--framer-text-alignment": "right",
                                                     "--framer-text-color": "var(--extracted-r6o4lv, var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173)))"
                                                 },
-                                                children: "\xa9 2026 Origin Films. All rights reserved"
+                                                children: "Powerd by brightlondoner high technologies"
                                             })
                                         }),
                                         className: "framer-6qs6we",

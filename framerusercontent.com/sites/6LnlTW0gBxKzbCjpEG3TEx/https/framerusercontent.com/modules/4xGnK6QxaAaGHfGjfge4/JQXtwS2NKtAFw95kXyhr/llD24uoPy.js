@@ -882,7 +882,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         id: "MO9Opuadv",
                                         KMwO7SGPy: resolvedLinks[0],
                                         layoutId: "MO9Opuadv",
-                                        R5dc8ejpZ: "Explore Origin Films",
+                                        R5dc8ejpZ: "Explore Cinearts Films",
                                         variant: "Zn6gYE_LT",
                                         width: "100%"
                                     })

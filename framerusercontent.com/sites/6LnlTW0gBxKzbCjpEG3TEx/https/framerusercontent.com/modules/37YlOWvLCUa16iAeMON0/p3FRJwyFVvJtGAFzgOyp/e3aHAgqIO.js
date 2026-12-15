@@ -314,7 +314,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         height: "100%",
                                         id: "etHmqZ8kx",
                                         layoutId: "etHmqZ8kx",
-                                        MhSoOa3kX: "Free Consultation",
+                                        MhSoOa3kX: "Production Inquiry",
                                         width: "100%",
                                         YWGTGzcol: "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))"
                                     })
@@ -354,7 +354,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     "--framer-text-alignment": "center",
                                                     "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                 },
-                                                children: "Your Vision"
+                                                children: "Great Stories"
                                             })
                                         }),
                                         className: "framer-1c5k659",
@@ -383,7 +383,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "center",
                                                             "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                         },
-                                                        children: "Your Vision"
+                                                        children: "Great Stories"
                                                     })
                                                 })
                                             },
@@ -401,7 +401,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "center",
                                                             "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                         },
-                                                        children: "Your Vision"
+                                                        children: "Great Stories"
                                                     })
                                                 })
                                             }
@@ -426,7 +426,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     "--framer-text-alignment": "center",
                                                     "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                 },
-                                                children: "Our"
+                                                children: "Brought to"
                                             })
                                         }),
                                         className: "framer-ah1rf7",
@@ -455,7 +455,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "center",
                                                             "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                         },
-                                                        children: "Our"
+                                                        children: "Brought to"
                                                     })
                                                 })
                                             },
@@ -473,7 +473,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             "--framer-text-alignment": "center",
                                                             "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                         },
-                                                        children: "Our"
+                                                        children: "Brought to"
                                                     })
                                                 })
                                             }
@@ -496,7 +496,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-text-alignment": "center",
                                                         "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                     },
-                                                    children: "Craft"
+                                                    children: "Life"
                                                 })
                                             }),
                                             className: "framer-1m7wdjp",
@@ -523,7 +523,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "center",
                                                                 "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                             },
-                                                            children: "Craft"
+                                                            children: "Life"
                                                         })
                                                     })
                                                 },
@@ -539,7 +539,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-alignment": "center",
                                                                 "--framer-text-color": "var(--extracted-1of0zx5, var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255)))"
                                                             },
-                                                            children: "Craft"
+                                                            children: "Life"
                                                         })
                                                     })
                                                 }
@@ -617,7 +617,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         "--framer-letter-spacing": "-0.04em",
                                                         "--framer-text-color": "var(--extracted-a0htzi, var(--token-b8896b7a-5685-4e33-abc9-187783f9a22f, rgb(5, 8, 12)))"
                                                     },
-                                                    children: "Let’s work together"
+                                                    children: "Let’s Create Together"
                                                 })
                                             }),
                                             className: "framer-4mcga1",
@@ -888,14 +888,14 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 id: "z2aDBmoEI",
                                                 layoutId: "z2aDBmoEI",
                                                 pxiUQGFl6: "var(--token-b8896b7a-5685-4e33-abc9-187783f9a22f, rgb(5, 8, 12))",
-                                                qIDNNRI0q: "hello@origin.lk",
+                                                qIDNNRI0q: "info@cineartfilms.com",
                                                 rIGEnoYqD: "Copied",
                                                 style: {
                                                     width: "100%"
                                                 },
                                                 variant: "hU81BOxKI",
                                                 width: "100%",
-                                                zhU3xY_Ux: "hello@origin.lk"
+                                                zhU3xY_Ux: "info@cineartfilms.com"
                                             })
                                         })
                                     })]
@@ -933,7 +933,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                     "--framer-letter-spacing": "-0.02em",
                                                     "--framer-text-color": "var(--extracted-r6o4lv, var(--token-447470aa-79cd-4d04-82d8-bad199f82f66, rgb(245, 245, 245)))"
                                                 },
-                                                children: "How do we connect?"
+                                                children: "How We Collaborate?"
                                             })
                                         }),
                                         className: "framer-tszwwj",
@@ -969,7 +969,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 rendersWithMotion: true,
                                                 scopeId: "e3aHAgqIO",
                                                 children: /*#__PURE__*/ _jsx(ListItem, {
-                                                    Abjw9NBjP: "We reply within few hours",
+                                                    Abjw9NBjP: "Fast response from our production desk.",
                                                     cNKeVepcd: "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))",
                                                     height: "100%",
                                                     id: "Q2jND9j4P",
@@ -998,7 +998,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 rendersWithMotion: true,
                                                 scopeId: "e3aHAgqIO",
                                                 children: /*#__PURE__*/ _jsx(ListItem, {
-                                                    Abjw9NBjP: "Direct access to our team — no bots.",
+                                                    Abjw9NBjP: "Direct access to our producers.",
                                                     cNKeVepcd: "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))",
                                                     height: "100%",
                                                     id: "z0ReQLHqL",
@@ -1027,7 +1027,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 rendersWithMotion: true,
                                                 scopeId: "e3aHAgqIO",
                                                 children: /*#__PURE__*/ _jsx(ListItem, {
-                                                    Abjw9NBjP: "We ask smart questions fast.",
+                                                    Abjw9NBjP: "Tailored script, budget & filming guidance.",
                                                     cNKeVepcd: "var(--token-2116835f-eb87-454b-b6b2-e9e1351f2533, rgb(255, 255, 255))",
                                                     height: "100%",
                                                     id: "MbbJH8IMa",

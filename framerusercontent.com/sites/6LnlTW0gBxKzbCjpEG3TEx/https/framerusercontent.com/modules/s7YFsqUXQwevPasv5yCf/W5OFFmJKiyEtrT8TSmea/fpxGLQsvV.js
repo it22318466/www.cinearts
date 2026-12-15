@@ -115,7 +115,7 @@ const getProps = ({
             src: "https://framerusercontent.com/images/8kRkMVSYmaO5DYYQo6QObAD6HG4.png?scale-down-to=512&width=1000&height=1000",
             srcSet: "https://framerusercontent.com/images/8kRkMVSYmaO5DYYQo6QObAD6HG4.png?scale-down-to=512&width=1000&height=1000 512w,https://framerusercontent.com/images/8kRkMVSYmaO5DYYQo6QObAD6HG4.png?width=1000&height=1000 1000w"
         },
-        IfGJW5iIH: channelName ? ? props.IfGJW5iIH ? ? "Origin Films",
+        IfGJW5iIH: channelName ? ? props.IfGJW5iIH ? ? "Cinearts Films",
         lG35U4xo1: date ? ? props.lG35U4xo1 ? ? "Date",
         t_SCBNBSQ: thumbnail ? ? props.t_SCBNBSQ,
         t8uOjAkO3: link ? ? props.t8uOjAkO3,
@@ -561,7 +561,7 @@ addPropertyControls(FramerfpxGLQsvV, {
         type: ControlType.String
     },
     IfGJW5iIH: {
-        defaultValue: "Origin Films",
+        defaultValue: "Cinearts Films",
         description: "",
         displayTextArea: false,
         placeholder: "",
