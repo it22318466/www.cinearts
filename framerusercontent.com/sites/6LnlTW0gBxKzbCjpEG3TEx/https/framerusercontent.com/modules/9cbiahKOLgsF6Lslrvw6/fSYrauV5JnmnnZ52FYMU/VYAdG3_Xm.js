@@ -93,7 +93,6 @@ const YouTubeFonts = getFonts(YouTube);
 const HelperTagFonts = getFonts(HelperTag);
 const SupercutShimmerFonts = getFonts(SupercutShimmer);
 const SmoothScrollFonts = getFonts(SmoothScroll);
-const HelperFAQContainerFonts = getFonts(HelperFAQContainer);
 const TextTickerFonts = getFonts(TextTicker);
 const breakpoints = {
     kxOBW6C48: "(min-width: 810px) and (max-width: 1199.98px)",
@@ -9802,251 +9801,87 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                     children: /*#__PURE__*/ _jsxs("div", {
                         className: "framer-pzr6hv",
                         "data-framer-name": "Main Container",
-                        children: [ /*#__PURE__*/ _jsx(MotionDivWithFX, {
-                            __framer__animate: {
-                                transition: transition26
-                            },
-                            __framer__animateOnce: true,
-                            __framer__enter: animation35,
-                            __framer__exit: animation36,
-                            __framer__styleAppearEffectEnabled: true,
-                            __framer__threshold: .5,
-                            __perspectiveFX: false,
-                            __targetOpacity: 1,
-                            className: "framer-14ygrfk",
-                            "data-framer-name": "Sub Container",
+                        children: [/*#__PURE__*/ _jsx(HelperFAQContainer, {
                             children: /*#__PURE__*/ _jsxs("div", {
-                                className: "framer-1djhbba",
-                                "data-framer-name": "Section Title",
-                                children: [ /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                                    height: 20,
-                                    children: /*#__PURE__*/ _jsx(ContainerWithFX, {
-                                        __framer__animate: {
-                                            transition: transition14
-                                        },
-                                        __framer__animateOnce: true,
-                                        __framer__enter: animation3,
-                                        __framer__exit: animation14,
-                                        __framer__styleAppearEffectEnabled: true,
-                                        __framer__threshold: 0,
-                                        __perspectiveFX: false,
-                                        __targetOpacity: 1,
-                                        className: "framer-1qiyqcl-container",
-                                        isModuleExternal: true,
-                                        nodeId: "Ko8OKOCW0",
-                                        rendersWithMotion: true,
-                                        scopeId: "VYAdG3_Xm",
-                                        children: /*#__PURE__*/ _jsx(PreTitle, {
-                                            g15DPhOfV: '<svg id="Layer_1" height="512" viewBox="0 0 64 64" width="512" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1"><path d="m1 32 25 6 6 25 6-25 25-6-25-6-6-25-6 25z"/></svg>',
-                                            height: "100%",
-                                            id: "Ko8OKOCW0",
-                                            layoutId: "Ko8OKOCW0",
-                                            MhSoOa3kX: "",
-                                            width: "100%",
-                                            YWGTGzcol: "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                        })
-                                    })
-                                }), /*#__PURE__*/ _jsxs(MotionDivWithFX, {
-                                    __framer__animate: {
-                                        transition: transition15
+                                style: {
+                                    alignItems: "center",
+                                    display: "flex",
+                                    flexDirection: "row",
+                                    gap: "40px",
+                                    justifyContent: "center",
+                                    maxWidth: "100%",
+                                    height: "100%",
+                                    position: "relative",
+                                    width: "100%"
+                                },
+                                children: [/*#__PURE__*/ _jsx("div", {
+                                    style: {
+                                        position: "absolute",
+                                        top: "50%",
+                                        right: "calc(50% + 80px)",
+                                        transform: "translateY(-50%)",
+                                        width: "470px",
+                                        fontFamily: '"Geist", "Geist Placeholder", sans-serif',
+                                        fontSize: "24px",
+                                        fontStyle: "normal",
+                                        fontWeight: 500,
+                                        letterSpacing: "-0.04em",
+                                        lineHeight: "1.1em",
+                                        textAlign: "left",
+                                        color: "#000000",
+                                        whiteSpace: "pre-line"
                                     },
-                                    __framer__animateOnce: true,
-                                    __framer__enter: animation3,
-                                    __framer__exit: animation15,
-                                    __framer__styleAppearEffectEnabled: true,
-                                    __framer__threshold: 0,
-                                    __perspectiveFX: false,
-                                    __targetOpacity: 1,
-                                    className: "framer-uvuq8",
-                                    "data-framer-name": "Title",
-                                    children: [ /*#__PURE__*/ _jsx(PropertyOverrides, {
-                                        breakpoint: baseVariant,
-                                        overrides: {
-                                            sw05h8mEQ: {
-                                                children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                    children: /*#__PURE__*/ _jsx("h2", {
-                                                        style: {
-                                                            "--font-selector": "R0Y7R2Vpc3QtNTAw",
-                                                            "--framer-font-family": '"Geist", "Geist Placeholder", sans-serif',
-                                                            "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                            "--framer-font-size": "54px",
-                                                            "--framer-font-weight": "500",
-                                                            "--framer-letter-spacing": "-0.04em",
-                                                            "--framer-line-height": "1.1em",
-                                                            "--framer-text-alignment": "left",
-                                                            "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                        },
-                                                        children:""
-                                                    })
-                                                })
-                                            }
+                                    children: "\"Behind every memorable story is a shared\ndream brought to life with precision. At\nCinearts Films, I am dedicated to backing\nvisionary filmmakers and delivering\nworld-class Sri Lankan productions.\""
+                                }), /*#__PURE__*/ _jsx("img", {
+                                    src: "/cinearts_assets/Section%20-14/Nimanthi_Porage.png",
+                                    alt: "Nimanthi Porage",
+                                    style: {
+                                        width: "auto",
+                                        maxWidth: "100%",
+                                        maxHeight: "100%",
+                                        height: 700,
+                                        objectFit: "contain",
+                                        display: "block",
+                                        position: "absolute",
+                                        left: "50%",
+                                        top: "50%",
+                                        transform: "translate(calc(-50% + 100px), -50%)"
+                                    }
+                                }), /*#__PURE__*/ _jsxs("div", {
+                                    style: {
+                                        display: "flex",
+                                        flexDirection: "column",
+                                        alignItems: "flex-start",
+                                        justifyContent: "center",
+                                        gap: "12px",
+                                        position: "absolute",
+                                        left: "50%",
+                                        top: "50%",
+                                        transform: "translate(200px, -210px)"
+                                    },
+                                    children: [/*#__PURE__*/ _jsx("div", {
+                                        style: {
+                                            fontFamily: '"Geist", "Geist Placeholder", sans-serif',
+                                            fontSize: "60px",
+                                            fontWeight: 500,
+                                            letterSpacing: "-0.04em",
+                                            lineHeight: "1.1em",
+                                            textAlign: "left",
+                                            color: "#000000"
                                         },
-                                        children: /*#__PURE__*/ _jsx(RichText, {
-                                            __fromCanvasComponent: true,
-                                            children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                children: /*#__PURE__*/ _jsx("h2", {
-                                                    style: {
-                                                        "--font-selector": "R0Y7R2Vpc3QtNTAw",
-                                                        "--framer-font-family": '"Geist", "Geist Placeholder", sans-serif',
-                                                        "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                        "--framer-font-size": "84px",
-                                                        "--framer-font-weight": "500",
-                                                        "--framer-letter-spacing": "-0.04em",
-                                                        "--framer-line-height": "1.1em",
-                                                        "--framer-text-alignment": "left",
-                                                        "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                    },
-                                                    children:""
-                                                })
-                                            }),
-                                            className: "framer-1u81app",
-                                            fonts: ["GF;Geist-500"],
-                                            verticalAlignment: "top",
-                                            withExternalLayout: true
-                                        })
+                                        children: "CO-Founder"
                                     }), /*#__PURE__*/ _jsx("div", {
-                                        className: "framer-1cy3zg3",
-                                        "data-framer-name": "Title",
-                                        children: /*#__PURE__*/ _jsx(PropertyOverrides, {
-                                            breakpoint: baseVariant,
-                                            overrides: {
-                                                sw05h8mEQ: {
-                                                    children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                        children: /*#__PURE__*/ _jsx("h2", {
-                                                            style: {
-                                                                "--font-selector": "R0Y7R3JlYXQgVmliZXMtcmVndWxhcg==",
-                                                                "--framer-font-family": '"Great Vibes", sans-serif',
-                                                                "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                                "--framer-font-size": "54px",
-                                                                "--framer-letter-spacing": "-0.04em",
-                                                                "--framer-line-height": "0.8em",
-                                                                "--framer-text-alignment": "left",
-                                                                "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                            },
-                                                            children:""
-                                                        })
-                                                    })
-                                                }
-                                            },
-                                            children: /*#__PURE__*/ _jsx(RichText, {
-                                                __fromCanvasComponent: true,
-                                                children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                    children: /*#__PURE__*/ _jsx("h2", {
-                                                        style: {
-                                                            "--font-selector": "R0Y7R3JlYXQgVmliZXMtcmVndWxhcg==",
-                                                            "--framer-font-family": '"Great Vibes", sans-serif',
-                                                            "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                            "--framer-font-size": "84px",
-                                                            "--framer-letter-spacing": "-0.04em",
-                                                            "--framer-line-height": "0.8em",
-                                                            "--framer-text-alignment": "left",
-                                                            "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                        },
-                                                        children:""
-                                                    })
-                                                }),
-                                                className: "framer-1k0sucj",
-                                                fonts: ["GF;Great Vibes-regular"],
-                                                verticalAlignment: "top",
-                                                withExternalLayout: true
-                                            })
-                                        })
-                                    }), /*#__PURE__*/ _jsx(PropertyOverrides, {
-                                        breakpoint: baseVariant,
-                                        overrides: {
-                                            sw05h8mEQ: {
-                                                children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                    children: /*#__PURE__*/ _jsx("h2", {
-                                                        style: {
-                                                            "--font-selector": "R0Y7R2Vpc3QtNTAw",
-                                                            "--framer-font-family": '"Geist", "Geist Placeholder", sans-serif',
-                                                            "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                            "--framer-font-size": "54px",
-                                                            "--framer-font-weight": "500",
-                                                            "--framer-letter-spacing": "-0.04em",
-                                                            "--framer-line-height": "1.1em",
-                                                            "--framer-text-alignment": "left",
-                                                            "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                        },
-                                                        children:""
-                                                    })
-                                                })
-                                            }
+                                        style: {
+                                            fontFamily: '"Great Vibes", sans-serif',
+                                            fontSize: "60px",
+                                            letterSpacing: "-0.04em",
+                                            lineHeight: "0.8em",
+                                            textAlign: "left",
+                                            color: "#000000"
                                         },
-                                        children: /*#__PURE__*/ _jsx(RichText, {
-                                            __fromCanvasComponent: true,
-                                            children: /*#__PURE__*/ _jsx(React.Fragment, {
-                                                children: /*#__PURE__*/ _jsx("h2", {
-                                                    style: {
-                                                        "--font-selector": "R0Y7R2Vpc3QtNTAw",
-                                                        "--framer-font-family": '"Geist", "Geist Placeholder", sans-serif',
-                                                        "--framer-font-open-type-features": "'blwf' on, 'cv09' on, 'cv03' on, 'cv04' on, 'cv11' on",
-                                                        "--framer-font-size": "84px",
-                                                        "--framer-font-weight": "500",
-                                                        "--framer-letter-spacing": "-0.04em",
-                                                        "--framer-line-height": "1.1em",
-                                                        "--framer-text-alignment": "left",
-                                                        "--framer-text-color": "var(--token-c40dec17-ad9b-478b-a7f0-e25384b15814, rgb(255, 255, 255))"
-                                                    },
-                                                    children:""
-                                                })
-                                            }),
-                                            className: "framer-18fy7wy",
-                                            fonts: ["GF;Geist-500"],
-                                            verticalAlignment: "top",
-                                            withExternalLayout: true
-                                        })
+                                        children: "Nimanthi Porage"
                                     })]
                                 })]
-                            })
-                        }), /*#__PURE__*/ _jsx("div", {
-                            className: "framer-splfs8",
-                            "data-framer-name": "Sub Container",
-                            children: /*#__PURE__*/ _jsx(PropertyOverrides, {
-                                breakpoint: baseVariant,
-                                overrides: {
-                                    sw05h8mEQ: {
-                                        width: `min(${componentViewport?.width||"100vw"}, 1300px)`
-                                    }
-                                },
-                                children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
-                                    height: 482,
-                                    width: `max(min(${componentViewport?.width||"100vw"}, 1300px) * 0.65 - 30px, 1px)`,
-                                    children: /*#__PURE__*/ _jsx(ContainerWithFX, {
-                                        __framer__animate: {
-                                            transition: transition26
-                                        },
-                                        __framer__animateOnce: true,
-                                        __framer__enter: animation35,
-                                        __framer__exit: animation36,
-                                        __framer__styleAppearEffectEnabled: true,
-                                        __framer__threshold: .5,
-                                        __perspectiveFX: false,
-                                        __targetOpacity: 1,
-                                        className: "framer-p8047b-container",
-                                        nodeId: "EuvnuJ1Rt",
-                                        rendersWithMotion: true,
-                                        scopeId: "VYAdG3_Xm",
-                                        children: /*#__PURE__*/ _jsx(PropertyOverrides, {
-                                            breakpoint: baseVariant,
-                                            overrides: {
-                                                sw05h8mEQ: {
-                                                    variant: matchVariant("qYGmbbEMV")
-                                                }
-                                            },
-                                            children: /*#__PURE__*/ _jsx(HelperFAQContainer, {
-                                                height: "100%",
-                                                id: "EuvnuJ1Rt",
-                                                layoutId: "EuvnuJ1Rt",
-                                                style: {
-                                                    width: "100%"
-                                                },
-                                                variant: matchVariant("yDkqw05oS"),
-                                                width: "100%"
-                                            })
-                                        })
-                                    })
-                                })
                             })
                         })]
                     })
@@ -10563,7 +10398,7 @@ addFonts(FramerVYAdG3_Xm, [{
         url: "https://framerusercontent.com/assets/0SEEmmWc3vovhaai4RlRQSWRrz0.woff2",
         weight: "600"
     }]
-}, ...HeroVideoFonts, ...WordsBadFonts, ...ClientItemFonts, ...TickerFonts, ...PreTitleFonts, ...AboutTextRevealFonts, ...FeaturedVideoCardFonts, ...ScrollTextRevealFonts, ...AnimatedCounterFonts, ...LottieFonts, ...VideoFonts, ...ListItemFonts, ...ButtonFonts, ...CounterListItemFonts, ...CardFonts, ...YouTubeFonts, ...HelperTagFonts, ...SupercutShimmerFonts, ...SmoothScrollFonts, ...HelperFAQContainerFonts, ...TextTickerFonts, ...getFontsFromSharedStyle(sharedStyle.fonts), ...getFontsFromSharedStyle(sharedStyle1.fonts)], {
+}, ...HeroVideoFonts, ...WordsBadFonts, ...ClientItemFonts, ...TickerFonts, ...PreTitleFonts, ...AboutTextRevealFonts, ...FeaturedVideoCardFonts, ...ScrollTextRevealFonts, ...AnimatedCounterFonts, ...LottieFonts, ...VideoFonts, ...ListItemFonts, ...ButtonFonts, ...CounterListItemFonts, ...CardFonts, ...YouTubeFonts, ...HelperTagFonts, ...SupercutShimmerFonts, ...SmoothScrollFonts, ...TextTickerFonts, ...getFontsFromSharedStyle(sharedStyle.fonts), ...getFontsFromSharedStyle(sharedStyle1.fonts)], {
     supportsExplicitInterCodegen: true
 });
 export const __FramerMetadata__ = {
