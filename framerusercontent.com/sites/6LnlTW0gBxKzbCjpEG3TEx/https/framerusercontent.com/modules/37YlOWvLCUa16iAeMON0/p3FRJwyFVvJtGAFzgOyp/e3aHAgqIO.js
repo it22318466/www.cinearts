@@ -1126,9 +1126,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     objectFit: "cover",
                                     playing: true,
                                     posterEnabled: true,
-                                    srcFile: "https://framerusercontent.com/assets/RuGfVg8EkA0OXFi32jXF5ijEC9o.mp4",
+                                    srcFile: "/cinearts_assets/Videos/Aloko_Udapadi.mp4",
                                     srcType: "Upload",
-                                    srcUrl: "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+                                    srcUrl: "/cinearts_assets/Videos/Aloko_Udapadi.mp4",
                                     startTime: 0,
                                     style: {
                                         height: "100%",

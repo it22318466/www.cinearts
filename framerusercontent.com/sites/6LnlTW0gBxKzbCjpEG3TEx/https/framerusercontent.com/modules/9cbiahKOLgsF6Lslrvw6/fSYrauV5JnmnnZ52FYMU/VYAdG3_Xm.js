@@ -9591,9 +9591,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                             scopeId: "VYAdG3_Xm",
                                             children: /*#__PURE__*/ _jsx(Video, {
                                                 backgroundColor: "rgba(0, 0, 0, 0)",
-                                                borderRadius: 0,
-                                                bottomLeftRadius: 0,
-                                                bottomRightRadius: 0,
+                                                borderRadius: 12,
+                                                bottomLeftRadius: 12,
+                                                bottomRightRadius: 12,
                                                 controls: false,
                                                 height: "100%",
                                                 id: "RU_yk_htq",
@@ -9601,19 +9601,19 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 layoutId: "RU_yk_htq",
                                                 loop: true,
                                                 muted: true,
-                                                objectFit: "cover",
+                                                objectFit: "fill",
                                                 playing: true,
                                                 posterEnabled: true,
-                                                srcFile: "https://framerusercontent.com/assets/MQTaMGJGkJtf6BYevz7WO9RlguE.mp4",
+                                                srcFile: "/cinearts_assets/Videos/Spandana.mp4",
                                                 srcType: "Upload",
-                                                srcUrl: "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+                                                srcUrl: "/cinearts_assets/Videos/Spandana.mp4",
                                                 startTime: 0,
                                                 style: {
                                                     height: "100%",
                                                     width: "100%"
                                                 },
-                                                topLeftRadius: 0,
-                                                topRightRadius: 0,
+                                                topLeftRadius: 12,
+                                                topRightRadius: 12,
                                                 volume: 25,
                                                 width: "100%"
                                             })
