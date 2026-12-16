@@ -256,7 +256,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         posterEnabled: true,
                                         srcFile: "https://framerusercontent.com/assets/dcSLrS8AUwv7Qo90OEHDS9yq2Ck.mp4",
                                         srcType: "URL",
-                                        srcUrl: "https://cdn.shopify.com/videos/c/o/v/d18c43113d444a649d6d3b6e91b4556c.mp4",
+                                        srcUrl: "/cinearts_assets/Videos/Hiripoda_Wessa_Theme_for_Youtube.mp4",
                                         startTime: 0,
                                         style: {
                                             height: "100%",

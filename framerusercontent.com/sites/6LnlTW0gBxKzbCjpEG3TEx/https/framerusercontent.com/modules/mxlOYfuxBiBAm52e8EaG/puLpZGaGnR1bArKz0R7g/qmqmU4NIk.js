@@ -416,7 +416,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                 }), children, /*#__PURE__*/ _jsx("div", {
                     className: "framer-1fdkgpl"
                 }), /*#__PURE__*/ _jsx(Link, {
-                    href: "https://wa.me/94776000002",
+                    href: "https://wa.me/94777177543",
                     motionChild: true,
                     nodeId: "tKyWESoof",
                     openInNewTab: true,
