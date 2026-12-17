@@ -7086,7 +7086,10 @@ ty("background-image", "none", "important");
                     wessaStage.className = "cinearts-hiripoda-wessa-stage";
                     marquee.insertAdjacentElement("afterend", wessaStage);
                 }
-
+                const screeningTickerCopy = document.querySelector('[data-cinearts-screening-ticker-copy="true"]');
+                if (screeningTickerCopy && marquee.nextElementSibling !== screeningTickerCopy) {
+                    marquee.insertAdjacentElement("afterend", screeningTickerCopy);
+                }
                 let wessaImage = wessaStage.querySelector(":scope > .cinearts-hiripoda-wessa-image");
                 if (!wessaImage && existingWessaImage) {
                     wessaImage = existingWessaImage;

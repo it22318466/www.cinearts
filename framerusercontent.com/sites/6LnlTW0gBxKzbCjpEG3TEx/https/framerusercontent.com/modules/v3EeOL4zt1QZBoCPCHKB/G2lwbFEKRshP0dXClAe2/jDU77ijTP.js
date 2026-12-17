@@ -114,6 +114,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
         variant,
         tk2y4tls5,
         U2e7Gf6zT,
+        hideImage,
         ...restProps
     } = getProps(props);
     const {
@@ -176,7 +177,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                             onMouseLeave: onMouseLeave112iw92
                         }
                     }, baseVariant, gestureVariant),
-                    children: [ /*#__PURE__*/ _jsx(Image, {
+                    children: [hideImage ? null : /*#__PURE__*/ _jsx(Image, {
                         background: {
                             alt: "",
                             fit: "fill",

@@ -9916,6 +9916,68 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                 }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
                     children: /*#__PURE__*/ _jsx(Container, {
                         className: "framer-sfdz5a-container",
+                        "data-cinearts-screening-ticker-copy": "true",
+                        isAuthoredByUser: true,
+                        isModuleExternal: true,
+                        layout: motionLayout,
+                        nodeId: "cineartsScreeningTickerCopy",
+                        style: { top: -170, marginBottom: -150 },
+                        scopeId: "VYAdG3_Xm",
+                        children: /*#__PURE__*/ _jsx(Ticker, {
+                            alignment: "center",
+                            direction: "left",
+                            fadeOptions: {
+                                fadeAlpha: 0,
+                                fadeContent: true,
+                                fadeInset: 0,
+                                fadeWidth: 25,
+                                overflow: false
+                            },
+                            gap: 10,
+                            height: "100%",
+                            hoverFactor: 1,
+                            id: "cineartsScreeningTickerCopy",
+                            layoutId: "cineartsScreeningTickerCopy",
+                            padding: 10,
+                            paddingBottom: 10,
+                            paddingLeft: 10,
+                            paddingPerSide: false,
+                            paddingRight: 10,
+                            paddingTop: 10,
+                            sizingOptions: {
+                                heightType: true,
+                                widthType: true
+                            },
+                            slots: [/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-l4rav2-container",
+                                    "data-framer-name": "Service 2",
+                                    inComponentSlot: true,
+                                    name: "Service 2",
+                                    nodeId: "cineartsScreeningTickerItem",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "cineartsScreeningTickerItem",
+                                        layoutId: "cineartsScreeningTickerItem",
+                                        name: "Service 2",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Riverstone",
+                                        hideImage: true,
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            })]
+                        })
+                    })
+                }), /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                    children: /*#__PURE__*/ _jsx(Container, {
+                        className: "framer-sfdz5a-container",
                         isAuthoredByUser: true,
                         isModuleExternal: true,
                         layout: motionLayout,
