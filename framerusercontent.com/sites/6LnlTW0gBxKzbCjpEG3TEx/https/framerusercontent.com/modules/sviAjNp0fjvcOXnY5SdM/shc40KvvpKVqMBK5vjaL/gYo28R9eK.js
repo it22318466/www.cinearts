@@ -1257,7 +1257,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 positionX: "center",
                                                 positionY: "center",
                                                 sizes: `max((max(min(max(${componentViewport?.width||"100vw"}, 1px), 1460px) - 60px, 1px) - 100px) / 1.5, 1px)`,
-                                                src: "https://framerusercontent.com/images/uw7W5vEMYcNkG7aQsxDTnjOuS7I.svg?width=401&height=99"
+                                                src: "/cinearts_assets/Footer/CINEARTS.png"
                                             },
                                             className: "framer-1y8u3v3 framer-1o9a21y",
                                             "data-framer-name": "Footer Brand",
@@ -1273,7 +1273,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                         positionX: "center",
                                                         positionY: "center",
                                                         sizes: "142.0082px",
-                                                        src: "https://framerusercontent.com/images/uw7W5vEMYcNkG7aQsxDTnjOuS7I.svg?width=401&height=99"
+                                                        src: "/cinearts_assets/Footer/CINEARTS.png"
                                                     }
                                                 }
                                             }, baseVariant, gestureVariant)
