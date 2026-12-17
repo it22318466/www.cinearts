@@ -7171,14 +7171,14 @@ ty("background-image", "none", "important");
                             (imageTop === 0 || titleBottom === 0 || imageTop >= titleBottom - 8);
                     });
                     if (images.length && !nearestImageSet.length) nearestImageSet = images;
-                    if (images.length >= 12) break;
+                    if (images.length >= 14) break;
                     section = section.parentElement;
                 }
-                if (images.length < 12) images = nearestImageSet;
+                if (images.length < 14) images = nearestImageSet;
                 if (!images.length) return;
 
                 images.forEach((image, index) => {
-                    const storyNumber = (index % 12) + 1;
+                    const storyNumber = (index % 14) + 1;
                     const src = `/cinearts_assets/Section%20-%205/Stories-${storyNumber}.jpg`;
                     if (image.getAttribute("src") !== src) image.setAttribute("src", src);
                     image.removeAttribute("srcset");
