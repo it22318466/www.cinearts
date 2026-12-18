@@ -7560,14 +7560,29 @@ ty("background-image", "none", "important");
                     )
                 );
                 if (!awardSection) return;
+                const tickerViewport = awardSection.querySelector(".framer-1ewrns3-container");
+                if (tickerViewport instanceof HTMLElement) {
+                    tickerViewport.style.setProperty("height", "180px", "important");
+                    tickerViewport.style.setProperty("overflow", "hidden", "important");
+                    tickerViewport.style.setProperty("margin-top", "-60px", "important");
+                }
                 awardSection.querySelectorAll('[data-framer-name="Grid Client"]').forEach((grid) => {
                     const slots = [...grid.children].filter((slot) => slot.querySelector("img"));
                     slots.forEach((slot, slotIndex) => {
+                        slot.style.setProperty("height", "180px", "important");
+                        slot.style.setProperty("width", "200px", "important");
                         const icon = ICONS[slotIndex % ICONS.length];
                         slot.querySelectorAll("img").forEach((image) => {
                             if (image.getAttribute("src") !== icon) image.setAttribute("src", icon);
                             if (image.hasAttribute("srcset")) image.removeAttribute("srcset");
                             image.dataset.sectionOneIcon = icon;
+                            image.style.setProperty("width", "100%", "important");
+                            image.style.setProperty("height", "100%", "important");
+                            image.style.setProperty("max-width", "100%", "important");
+                            image.style.setProperty("max-height", "100%", "important");
+                            image.style.setProperty("object-fit", "contain", "important");
+                            image.style.setProperty("transform", "scale(2.30)", "important");
+                            image.style.setProperty("transform-origin", "center", "important");
                             image.alt = `Award logo ${String((slotIndex % ICONS.length) + 1).padStart(2, "0")}`;
                             const picture = image.parentElement?.tagName === "PICTURE" ? image.parentElement : null;
                             picture?.querySelectorAll("source").forEach((source) => {
