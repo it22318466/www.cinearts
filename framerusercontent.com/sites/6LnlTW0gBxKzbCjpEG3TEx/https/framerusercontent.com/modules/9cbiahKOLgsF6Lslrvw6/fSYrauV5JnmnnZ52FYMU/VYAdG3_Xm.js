@@ -2229,7 +2229,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 scale: 1,
                                                 skewX: 0,
                                                 skewY: 0,
-                                                x: -5380,
+                                                x: -8420,
                                                 y: 0
                                             }
                                         }],
@@ -2285,10 +2285,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?width=1280&height=853",
                                                                 srcSet: "https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?scale-down-to=512&width=1280&height=853 512w,https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?scale-down-to=1024&width=1280&height=853 1024w,https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?width=1280&height=853 1280w"
                                                             }, ""),
-                                                            TshoKf3A0: "Full-scripted, high-quality commercials for TV and digital broadcast (including concept, casting, filming, editing).",
+                                                            TshoKf3A0: "Action thriller, choreography, suspense boards, set design, and technical planning.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "TV Commercials"
+                                                            Zk6V4eTO2: "ICE"
                                                         })
                                                     })
                                                 })
@@ -2326,10 +2326,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?width=1500&height=1000",
                                                                 srcSet: "https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?width=1500&height=1000 1500w"
                                                             }, ""),
-                                                            TshoKf3A0: "Short-form videos and digital campaigns for social media, YouTube, Facebook, Instagram, and web platforms.",
+                                                            TshoKf3A0: "Heritage drama, historic locations, set design, costumes, and scripting.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Branded Content & Digital Ads"
+                                                            Zk6V4eTO2: "Millawa Walauwa"
                                                         })
                                                     })
                                                 })
@@ -2367,10 +2367,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?width=1500&height=1000",
                                                                 srcSet: "https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?width=1500&height=1000 1500w"
                                                             }, ""),
-                                                            TshoKf3A0: "Company profile videos, executive interviews, staff highlights, and workplace culture films for corporate clients.",
+                                                            TshoKf3A0: "Poetic romance, seasonal locations, mood boards, casting, and direction.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Corporate Films & Profiles"
+                                                            Zk6V4eTO2: "Wassanaye Premaya"
                                                         })
                                                     })
                                                 })
@@ -2408,10 +2408,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?width=1500&height=1000",
                                                                 srcSet: "https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?width=1500&height=1000 1500w"
                                                             }, ""),
-                                                            TshoKf3A0: "Short and long-form documentaries, NGO films, and awareness campaigns on social, cultural, or business topics.",
+                                                            TshoKf3A0: "Romantic drama, scene styling, casting, scheduling, and visual planning.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Documentaries & Awareness Films"
+                                                            Zk6V4eTO2: "Ayemath Adareen"
                                                         })
                                                     })
                                                 })
@@ -2449,10 +2449,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?width=1500&height=1000",
                                                                 srcSet: "https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?width=1500&height=1000 1500w"
                                                             }, ""),
-                                                            TshoKf3A0: "Production of music videos for artists, brands, or special occasions.",
+                                                            TshoKf3A0: "Mystery romance, tension pacing, casting, locations, and scheduling.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Music Videos"
+                                                            Zk6V4eTO2: "Kaurunda Nuba Mage"
                                                         })
                                                     })
                                                 })
@@ -2490,10 +2490,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/IG3ERjo3RNVqUnSaDkWUB1kqNE.jpg?width=1500&height=1000",
                                                                 srcSet: "https://framerusercontent.com/images/IG3ERjo3RNVqUnSaDkWUB1kqNE.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/IG3ERjo3RNVqUnSaDkWUB1kqNE.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/IG3ERjo3RNVqUnSaDkWUB1kqNE.jpg?width=1500&height=1000 1500w"
                                                             }, ""),
-                                                            TshoKf3A0: "Engaging product showcases, how-tos, and explainer videos for FMCG, tech, and consumer brands.",
+                                                            TshoKf3A0: "Fantasy drama, VFX planning, storyboarding, costumes, and location setup.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Product Videos"
+                                                            Zk6V4eTO2: "Dedunu Maya"
                                                         })
                                                     })
                                                 })
@@ -2531,10 +2531,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/2Yp3KyLjZ25oJalQ9c0oxei4Q.jpg?width=1920&height=1080",
                                                                 srcSet: "https://framerusercontent.com/images/2Yp3KyLjZ25oJalQ9c0oxei4Q.jpg?scale-down-to=512&width=1920&height=1080 512w,https://framerusercontent.com/images/2Yp3KyLjZ25oJalQ9c0oxei4Q.jpg?scale-down-to=1024&width=1920&height=1080 1024w,https://framerusercontent.com/images/2Yp3KyLjZ25oJalQ9c0oxei4Q.jpg?width=1920&height=1080 1920w"
                                                             }, ""),
-                                                            TshoKf3A0: "2D/3D animated segments, brand explainer videos, title animations, and info-graphics.",
+                                                            TshoKf3A0: "Historical epic, large sets, period costumes, casting, and full planning.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Animation & Motion Graphics"
+                                                            Zk6V4eTO2: "Sri Sidhartha Gauthama"
                                                         })
                                                     })
                                                 })
@@ -2572,10 +2572,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/oAAL0w9f4RVxz1XvG1qF5wsBXXs.webp?width=1000&height=666",
                                                                 srcSet: "https://framerusercontent.com/images/oAAL0w9f4RVxz1XvG1qF5wsBXXs.webp?scale-down-to=512&width=1000&height=666 512w,https://framerusercontent.com/images/oAAL0w9f4RVxz1XvG1qF5wsBXXs.webp?width=1000&height=666 1000w"
                                                             }, ""),
-                                                            TshoKf3A0: "Concept development, storyboarding, scripting, casting, location scouting, scheduling, and planning.",
+                                                            TshoKf3A0: "Youth adventure, ensemble casting, action boards, locations, and logistics.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Pre-Production Services"
+                                                            Zk6V4eTO2: "Hathe Kalliya"
                                                         })
                                                     })
                                                 })
@@ -2613,10 +2613,225 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 src: "https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?width=6720&height=4480",
                                                                 srcSet: "https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?scale-down-to=512&width=6720&height=4480 512w,https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?scale-down-to=1024&width=6720&height=4480 1024w,https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?scale-down-to=2048&width=6720&height=4480 2048w,https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?scale-down-to=4096&width=6720&height=4480 4096w,https://framerusercontent.com/images/Urw8G2Qz0ixkD8uA6fY088uPmig.jpg?width=6720&height=4480 6720w"
                                                             }, ""),
-                                                            TshoKf3A0: "Video editing, color grading, sound design, music selection, voiceover, subtitling, and delivery for all formats.",
+                                                            TshoKf3A0: "Classic tribute, period research, casting, art direction, and script planning.",
                                                             variant: matchVariant("rlJuI44UA"),
                                                             width: "100%",
-                                                            Zk6V4eTO2: "Post-Production Services"
+                                                            Zk6V4eTO2: "Handaya"
+                                                        })
+                                                    })
+                                                })
+                                            })
+                                        }),/*#__PURE__*/ _jsx(PropertyOverrides, {
+                                            breakpoint: baseVariant,
+                                            overrides: {
+                                                kxOBW6C48: {
+                                                    height: 400,
+                                                    width: "400px"
+                                                },
+                                                sw05h8mEQ: {
+                                                    width: `max(min(${componentViewport?.width||"100vw"}, 1460px) - 30px, 1px)`
+                                                }
+                                            },
+                                            children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                                height: 399,
+                                                children: /*#__PURE__*/ _jsx(Container, {
+                                                    className: "framer-1kef8ll-container",
+                                                    nodeId: "copyTV01A",
+                                                    scopeId: "VYAdG3_Xm",
+                                                    children: /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                                        breakpoint: baseVariant,
+                                                        overrides: {
+                                                            kxOBW6C48: {
+                                                                style: {
+                                                                    height: "100%",
+                                                                    width: "100%"
+                                                                }
+                                                            },
+                                                            sw05h8mEQ: {
+                                                                style: {
+                                                                    width: "100%"
+                                                                }
+                                                            }
+                                                        },
+                                                        children: /*#__PURE__*/ _jsx(FeaturedVideoCard, {
+                                                            height: "100%",
+                                                            id: "copyTV01A",
+                                                            layoutId: "copyTV01A",
+                                                            LNNrTadjw: "https://www.youtube.com/watch?v=VTxQImMp_wI",
+                                                            trRpgBiYv: addImageAlt({
+                                                                pixelHeight: 853,
+                                                                pixelWidth: 1280,
+                                                                src: "https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?width=1280&height=853",
+                                                                srcSet: "https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?scale-down-to=512&width=1280&height=853 512w,https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?scale-down-to=1024&width=1280&height=853 1024w,https://framerusercontent.com/images/QK4ahwQYjkZ25sFClBM2bQMrSRo.jpeg?width=1280&height=853 1280w"
+                                                            }, ""),
+                                                            TshoKf3A0: "Urban drama, modern sets, casting, scripting, and production coordination.",
+                                                            variant: matchVariant("rlJuI44UA"),
+                                                            width: "100%",
+                                                            Zk6V4eTO2: "Metro Hinaa"
+                                                        })
+                                                    })
+                                                })
+                                            })
+                                        }), /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                            breakpoint: baseVariant,
+                                            overrides: {
+                                                sw05h8mEQ: {
+                                                    width: `max(min(${componentViewport?.width||"100vw"}, 1460px) - 30px, 1px)`
+                                                }
+                                            },
+                                            children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                                height: 399,
+                                                children: /*#__PURE__*/ _jsx(Container, {
+                                                    className: "framer-1x65x7s-container",
+                                                    nodeId: "copyTV02B",
+                                                    scopeId: "VYAdG3_Xm",
+                                                    children: /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                                        breakpoint: baseVariant,
+                                                        overrides: {
+                                                            sw05h8mEQ: {
+                                                                style: {
+                                                                    width: "100%"
+                                                                }
+                                                            }
+                                                        },
+                                                        children: /*#__PURE__*/ _jsx(FeaturedVideoCard, {
+                                                            height: "100%",
+                                                            id: "copyTV02B",
+                                                            layoutId: "copyTV02B",
+                                                            LNNrTadjw: "https://www.youtube.com/watch?v=VTxQImMp_wI",
+                                                            trRpgBiYv: addImageAlt({
+                                                                pixelHeight: 1e3,
+                                                                pixelWidth: 1500,
+                                                                src: "https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?width=1500&height=1000",
+                                                                srcSet: "https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?width=1500&height=1000 1500w"
+                                                            }, ""),
+                                                            TshoKf3A0: "Romance drama, script refinement, casting, locations, and creative direction.",
+                                                            variant: matchVariant("rlJuI44UA"),
+                                                            width: "100%",
+                                                            Zk6V4eTO2: "Ahas Maliga"
+                                                        })
+                                                    })
+                                                })
+                                            })
+                                        }), /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                            breakpoint: baseVariant,
+                                            overrides: {
+                                                sw05h8mEQ: {
+                                                    width: `max(min(${componentViewport?.width||"100vw"}, 1460px) - 30px, 1px)`
+                                                }
+                                            },
+                                            children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                                height: 399,
+                                                children: /*#__PURE__*/ _jsx(Container, {
+                                                    className: "framer-vl029p-container",
+                                                    nodeId: "copyTV03C",
+                                                    scopeId: "VYAdG3_Xm",
+                                                    children: /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                                        breakpoint: baseVariant,
+                                                        overrides: {
+                                                            sw05h8mEQ: {
+                                                                style: {
+                                                                    width: "100%"
+                                                                }
+                                                            }
+                                                        },
+                                                        children: /*#__PURE__*/ _jsx(FeaturedVideoCard, {
+                                                            height: "100%",
+                                                            id: "copyTV03C",
+                                                            layoutId: "copyTV03C",
+                                                            LNNrTadjw: "https://www.youtube.com/watch?v=VTxQImMp_wI",
+                                                            trRpgBiYv: addImageAlt({
+                                                                pixelHeight: 1e3,
+                                                                pixelWidth: 1500,
+                                                                src: "https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?width=1500&height=1000",
+                                                                srcSet: "https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/M3pxmLnVgzEZyNsXDyP91ssXeI4.jpg?width=1500&height=1000 1500w"
+                                                            }, ""),
+                                                            TshoKf3A0: "Realistic drama, gritty locations, casting, script structure, and planning.",
+                                                            variant: matchVariant("rlJuI44UA"),
+                                                            width: "100%",
+                                                            Zk6V4eTO2: "Para"
+                                                        })
+                                                    })
+                                                })
+                                            })
+                                        }), /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                            breakpoint: baseVariant,
+                                            overrides: {
+                                                sw05h8mEQ: {
+                                                    width: `max(min(${componentViewport?.width||"100vw"}, 1460px) - 30px, 1px)`
+                                                }
+                                            },
+                                            children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                                height: 399,
+                                                children: /*#__PURE__*/ _jsx(Container, {
+                                                    className: "framer-1a9txh3-container",
+                                                    nodeId: "copyTV04D",
+                                                    scopeId: "VYAdG3_Xm",
+                                                    children: /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                                        breakpoint: baseVariant,
+                                                        overrides: {
+                                                            sw05h8mEQ: {
+                                                                style: {
+                                                                    width: "100%"
+                                                                }
+                                                            }
+                                                        },
+                                                        children: /*#__PURE__*/ _jsx(FeaturedVideoCard, {
+                                                            height: "100%",
+                                                            id: "copyTV04D",
+                                                            layoutId: "copyTV04D",
+                                                            LNNrTadjw: "https://www.youtube.com/watch?v=VTxQImMp_wI",
+                                                            trRpgBiYv: addImageAlt({
+                                                                pixelHeight: 1e3,
+                                                                pixelWidth: 1500,
+                                                                src: "https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?width=1500&height=1000",
+                                                                srcSet: "https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/pO7FyeetFv5VK0R6ygmcm1b7dm0.jpg?width=1500&height=1000 1500w"
+                                                            }, ""),
+                                                            TshoKf3A0: "Character drama, script work, casting, set styling, and production planning.",
+                                                            variant: matchVariant("rlJuI44UA"),
+                                                            width: "100%",
+                                                            Zk6V4eTO2: "Wissekari"
+                                                        })
+                                                    })
+                                                })
+                                            })
+                                        }), /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                            breakpoint: baseVariant,
+                                            overrides: {
+                                                sw05h8mEQ: {
+                                                    width: `max(min(${componentViewport?.width||"100vw"}, 1460px) - 30px, 1px)`
+                                                }
+                                            },
+                                            children: /*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                                height: 399,
+                                                children: /*#__PURE__*/ _jsx(Container, {
+                                                    className: "framer-1hlsi5g-container",
+                                                    nodeId: "copyTV05E",
+                                                    scopeId: "VYAdG3_Xm",
+                                                    children: /*#__PURE__*/ _jsx(PropertyOverrides, {
+                                                        breakpoint: baseVariant,
+                                                        overrides: {
+                                                            sw05h8mEQ: {
+                                                                style: {
+                                                                    width: "100%"
+                                                                }
+                                                            }
+                                                        },
+                                                        children: /*#__PURE__*/ _jsx(FeaturedVideoCard, {
+                                                            height: "100%",
+                                                            id: "copyTV05E",
+                                                            layoutId: "copyTV05E",
+                                                            LNNrTadjw: "https://www.youtube.com/watch?v=VTxQImMp_wI",
+                                                            trRpgBiYv: addImageAlt({
+                                                                pixelHeight: 1e3,
+                                                                pixelWidth: 1500,
+                                                                src: "https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?width=1500&height=1000",
+                                                                srcSet: "https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/ttWELVgWrfSjS5NhVg01j2AKlM.jpg?width=1500&height=1000 1500w"
+                                                            }, ""),
+                                                            TshoKf3A0: "Coming-of-age romance, youth casting, scenic locations, and creative direction.",
+                                                            variant: matchVariant("rlJuI44UA"),
+                                                            width: "100%",
+                                                            Zk6V4eTO2: "Hiripoda Wassa"
                                                         })
                                                     })
                                                 })
@@ -10028,10 +10243,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/yMCH3YDRqMk4qz7cFtYBSrTr8.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/yMCH3YDRqMk4qz7cFtYBSrTr8.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/yMCH3YDRqMk4qz7cFtYBSrTr8.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/yMCH3YDRqMk4qz7cFtYBSrTr8.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 720,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-1.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-1.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10057,10 +10272,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/ddDOoYyU3fPozefFWTQ9yaYJqyY.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/ddDOoYyU3fPozefFWTQ9yaYJqyY.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/ddDOoYyU3fPozefFWTQ9yaYJqyY.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/ddDOoYyU3fPozefFWTQ9yaYJqyY.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 726,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-2.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-2.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10086,10 +10301,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/3qx3ntA6J6fjPecE62LBmx6a1g.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/3qx3ntA6J6fjPecE62LBmx6a1g.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/3qx3ntA6J6fjPecE62LBmx6a1g.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/3qx3ntA6J6fjPecE62LBmx6a1g.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 720,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-3.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-3.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10115,10 +10330,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/9OY7TKnrKWi21NS6KMps4qH1Ug.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/9OY7TKnrKWi21NS6KMps4qH1Ug.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/9OY7TKnrKWi21NS6KMps4qH1Ug.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/9OY7TKnrKWi21NS6KMps4qH1Ug.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 720,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-4.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-4.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10144,9 +10359,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1944,
-                                            pixelWidth: 2592,
-                                            src: "https://framerusercontent.com/images/C0ur83FTmqvdunC1IT8aOj9Z2kU.jpg?scale-down-to=512&width=2592&height=1944"
+                                            pixelHeight: 581,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-5.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-5.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10172,9 +10388,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1944,
-                                            pixelWidth: 2592,
-                                            src: "https://framerusercontent.com/images/C0ur83FTmqvdunC1IT8aOj9Z2kU.jpg?scale-down-to=512&width=2592&height=1944"
+                                            pixelHeight: 611,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-6.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-6.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10200,10 +10417,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1080,
-                                            pixelWidth: 1920,
-                                            src: "https://framerusercontent.com/images/BXYa6pDO5XHLcELYIZCSK5pzI.webp?width=1920&height=1080",
-                                            srcSet: "https://framerusercontent.com/images/BXYa6pDO5XHLcELYIZCSK5pzI.webp?scale-down-to=512&width=1920&height=1080 512w,https://framerusercontent.com/images/BXYa6pDO5XHLcELYIZCSK5pzI.webp?scale-down-to=1024&width=1920&height=1080 1024w,https://framerusercontent.com/images/BXYa6pDO5XHLcELYIZCSK5pzI.webp?width=1920&height=1080 1920w"
+                                            pixelHeight: 645,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-7.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-7.jpg 1280w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10229,10 +10446,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/56c1tW9RYWJFX072MjkBTu0g.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/56c1tW9RYWJFX072MjkBTu0g.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/56c1tW9RYWJFX072MjkBTu0g.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/56c1tW9RYWJFX072MjkBTu0g.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 720,
+                                            pixelWidth: 884,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-8.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-8.jpg 884w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
@@ -10258,10 +10475,155 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         },
                                         tk2y4tls5: "Cinearts",
                                         U2e7Gf6zT: addImageAlt({
-                                            pixelHeight: 1e3,
-                                            pixelWidth: 1500,
-                                            src: "https://framerusercontent.com/images/9YdfTHMcovWN7yqAil4uVgrzpYg.jpg?width=1500&height=1000",
-                                            srcSet: "https://framerusercontent.com/images/9YdfTHMcovWN7yqAil4uVgrzpYg.jpg?scale-down-to=512&width=1500&height=1000 512w,https://framerusercontent.com/images/9YdfTHMcovWN7yqAil4uVgrzpYg.jpg?scale-down-to=1024&width=1500&height=1000 1024w,https://framerusercontent.com/images/9YdfTHMcovWN7yqAil4uVgrzpYg.jpg?width=1500&height=1000 1500w"
+                                            pixelHeight: 582,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-9.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-9.jpg 1280w"
+                                        }, ""),
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            }),/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-1pw9u4t-container",
+                                    "data-framer-name": "Service 10",
+                                    inComponentSlot: true,
+                                    name: "Service 10",
+                                    nodeId: "s5Ticker10",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "s5Ticker10",
+                                        layoutId: "s5Ticker10",
+                                        name: "Service 10",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Cinearts",
+                                        U2e7Gf6zT: addImageAlt({
+                                            pixelHeight: 480,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-10.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-10.jpg 1280w"
+                                        }, ""),
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            }),/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-1pw9u4t-container",
+                                    "data-framer-name": "Service 11",
+                                    inComponentSlot: true,
+                                    name: "Service 11",
+                                    nodeId: "s5Ticker11",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "s5Ticker11",
+                                        layoutId: "s5Ticker11",
+                                        name: "Service 11",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Cinearts",
+                                        U2e7Gf6zT: addImageAlt({
+                                            pixelHeight: 474,
+                                            pixelWidth: 1280,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-11.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-11.jpg 1280w"
+                                        }, ""),
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            }),/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-1pw9u4t-container",
+                                    "data-framer-name": "Service 12",
+                                    inComponentSlot: true,
+                                    name: "Service 12",
+                                    nodeId: "s5Ticker12",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "s5Ticker12",
+                                        layoutId: "s5Ticker12",
+                                        name: "Service 12",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Cinearts",
+                                        U2e7Gf6zT: addImageAlt({
+                                            pixelHeight: 168,
+                                            pixelWidth: 300,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-12.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-12.jpg 300w"
+                                        }, ""),
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            }),/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-1pw9u4t-container",
+                                    "data-framer-name": "Service 13",
+                                    inComponentSlot: true,
+                                    name: "Service 13",
+                                    nodeId: "s5Ticker13",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "s5Ticker13",
+                                        layoutId: "s5Ticker13",
+                                        name: "Service 13",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Cinearts",
+                                        U2e7Gf6zT: addImageAlt({
+                                            pixelHeight: 432,
+                                            pixelWidth: 768,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-13.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-13.jpg 768w"
+                                        }, ""),
+                                        variant: matchVariant("D9nIxnfvc"),
+                                        width: "100%"
+                                    })
+                                })
+                            }),/*#__PURE__*/ _jsx(ComponentViewportProvider, {
+                                height: 86,
+                                children: /*#__PURE__*/ _jsx(Container, {
+                                    className: "framer-1pw9u4t-container",
+                                    "data-framer-name": "Service 14",
+                                    inComponentSlot: true,
+                                    name: "Service 14",
+                                    nodeId: "s5Ticker14",
+                                    rendersWithMotion: true,
+                                    scopeId: "VYAdG3_Xm",
+                                    children: /*#__PURE__*/ _jsx(TextTicker, {
+                                        height: "100%",
+                                        id: "s5Ticker14",
+                                        layoutId: "s5Ticker14",
+                                        name: "Service 14",
+                                        style: {
+                                            height: "100%"
+                                        },
+                                        tk2y4tls5: "Cinearts",
+                                        U2e7Gf6zT: addImageAlt({
+                                            pixelHeight: 315,
+                                            pixelWidth: 720,
+                                            src: "/cinearts_assets/Section%20-%205/Stories-14.jpg",
+                                            srcSet: "/cinearts_assets/Section%20-%205/Stories-14.jpg 720w"
                                         }, ""),
                                         variant: matchVariant("D9nIxnfvc"),
                                         width: "100%"
