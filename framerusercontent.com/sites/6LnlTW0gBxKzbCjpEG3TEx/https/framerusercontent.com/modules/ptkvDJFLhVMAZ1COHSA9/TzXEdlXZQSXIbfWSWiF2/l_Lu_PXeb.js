@@ -151,9 +151,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                 playing: true,
                                 poster: "https://framerusercontent.com/images/hsnDvynBZJDdbnvAEcFAeH5smuE.jpg?width=1500&height=1000",
                                 posterEnabled: true,
-                                srcFile: "https://framerusercontent.com/assets/TBgjDJOgRo2SqKZzqtftamAick.mp4",
-                                srcType: "Upload",
-                                srcUrl: "https://xgjzloifyvgpbmyonaya.supabase.co/storage/v1/object/public/files/CVdVFY6GCT/original",
+                                srcFile: "/cinearts_assets/hero/Reveston_Trailer.mp4",
+                                srcType: "URL",
+                                srcUrl: "/cinearts_assets/hero/Reveston_Trailer.mp4",
                                 startTime: 0,
                                 style: {
                                     height: "100%",

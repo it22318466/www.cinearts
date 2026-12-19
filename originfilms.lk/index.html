@@ -5945,6 +5945,18 @@
 
     <!-- End of headEnd -->
 
+    <style>
+        [data-framer-name="MP4"] video { visibility: hidden !important; }
+        [data-framer-name="MP4"] video.cinearts-reveston-video-ready { visibility: visible !important; }
+    </style>
+    <style>
+        .cinearts-home-route .framer-pqH5Y .framer-6j5p0w-container {
+            width: 100% !important;
+            height: 100% !important;
+            aspect-ratio: auto !important;
+        }
+    </style>
+    <script>if (location.pathname.replace(/\/+$/, "") === "/home") document.documentElement.classList.add("cinearts-home-route");</script>
 </head>
 
 <body>
@@ -6235,7 +6247,7 @@ ty("background-image", "none", "important");
             const HERO_VIDEO_SRC = "/cinearts_assets/hero/Reveston_Trailer.mp4";
             const REVESTON_TEXT_SRC = "/cinearts_assets/hero/Logo_Reveston.png";
             const HERO_MARKERS = [
-                "TBgjDJOgRo2SqKZzqtftamAick.mp4",
+
                 "dcSLrS8AUwv7Qo90OEHDS9yq2Ck.mp4"
             ];
 
@@ -6517,6 +6529,21 @@ ty("background-image", "none", "important");
                     video.load();
                 }
 
+                const revealReplacementVideo = () => {
+                    const bounds = video.getBoundingClientRect();
+                    const fillsHero = bounds.width >= window.innerWidth * 0.9
+                        && bounds.height >= Math.min(300, window.innerHeight * 0.35);
+                    if (video.getAttribute("src") === VIDEO_SRC && video.readyState >= 2 && fillsHero) {
+                        video.classList.add("cinearts-reveston-video-ready");
+                    }
+                };
+                if (video.dataset.revestonReadyListener !== "true") {
+                    video.dataset.revestonReadyListener = "true";
+                    video.addEventListener("loadeddata", revealReplacementVideo);
+                    if (window.ResizeObserver) new ResizeObserver(revealReplacementVideo).observe(video);
+                    window.addEventListener("resize", revealReplacementVideo);
+                }
+                revealReplacementVideo();
                 video.autoplay = true;
                 video.muted = true;
                 video.playsInline = true;
@@ -7562,15 +7589,15 @@ ty("background-image", "none", "important");
                 if (!awardSection) return;
                 const tickerViewport = awardSection.querySelector(".framer-1ewrns3-container");
                 if (tickerViewport instanceof HTMLElement) {
-                    tickerViewport.style.setProperty("height", "180px", "important");
+                    tickerViewport.style.setProperty("height", "280px", "important");
                     tickerViewport.style.setProperty("overflow", "hidden", "important");
-                    tickerViewport.style.setProperty("margin-top", "-60px", "important");
+                    tickerViewport.style.setProperty("margin-top", "-100px", "important");
                 }
                 awardSection.querySelectorAll('[data-framer-name="Grid Client"]').forEach((grid) => {
                     const slots = [...grid.children].filter((slot) => slot.querySelector("img"));
                     slots.forEach((slot, slotIndex) => {
-                        slot.style.setProperty("height", "180px", "important");
-                        slot.style.setProperty("width", "200px", "important");
+                        slot.style.setProperty("height", "280px", "important");
+                        slot.style.setProperty("width", "180px", "important");
                         const icon = ICONS[slotIndex % ICONS.length];
                         slot.querySelectorAll("img").forEach((image) => {
                             if (image.getAttribute("src") !== icon) image.setAttribute("src", icon);
@@ -7581,7 +7608,7 @@ ty("background-image", "none", "important");
                             image.style.setProperty("max-width", "100%", "important");
                             image.style.setProperty("max-height", "100%", "important");
                             image.style.setProperty("object-fit", "contain", "important");
-                            image.style.setProperty("transform", "scale(2.30)", "important");
+                            image.style.setProperty("transform", "scale(2.40)", "important");
                             image.style.setProperty("transform-origin", "center", "important");
                             image.alt = `Award logo ${String((slotIndex % ICONS.length) + 1).padStart(2, "0")}`;
                             const picture = image.parentElement?.tagName === "PICTURE" ? image.parentElement : null;

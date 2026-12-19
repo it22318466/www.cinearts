@@ -80,7 +80,7 @@
 
   function media() {
     document.querySelectorAll("video").forEach(v => {
-      if (v.closest('[data-framer-name="MP4"]') || (v.currentSrc || v.src || "").includes("TBgjDJOgRo2SqKZzqtftamAick")) {
+      if (v.closest('[data-framer-name="MP4"]')) {
         v.src = "/cinearts_assets/hero/Reveston_Trailer.mp4";
         v.muted = true; v.loop = true; v.playsInline = true;
         v.load(); v.play().catch(() => {});
