@@ -183,7 +183,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
         })
     });
 });
-const css = ["@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }", ".framer-m9Loj.framer-kgdvdc, .framer-m9Loj .framer-kgdvdc { display: block; }", ".framer-m9Loj.framer-fdpalm { align-content: center; align-items: center; display: flex; flex-direction: row; flex-wrap: nowrap; gap: 12px; height: min-content; justify-content: center; overflow: hidden; padding: 14px 20px 14px 20px; position: relative; width: min-content; will-change: var(--framer-will-change-override, transform); }", ".framer-m9Loj .framer-vjkw9e { flex: none; height: var(--framer-aspect-ratio-supported, 24px); position: relative; width: 24px; }", ".framer-m9Loj .framer-16gbhgd-container { flex: none; height: auto; position: relative; width: 246px; }"];
+const css = ["@supports (aspect-ratio: 1) { body { --framer-aspect-ratio-supported: auto; } }", ".framer-m9Loj.framer-kgdvdc, .framer-m9Loj .framer-kgdvdc { display: block; }", ".framer-m9Loj.framer-fdpalm { align-content: center; align-items: center; display: none; flex-direction: row; flex-wrap: nowrap; gap: 12px; height: min-content; justify-content: center; overflow: hidden; padding: 14px 20px 14px 20px; position: relative; width: min-content; will-change: var(--framer-will-change-override, transform); }", ".framer-m9Loj .framer-vjkw9e { flex: none; height: var(--framer-aspect-ratio-supported, 24px); position: relative; width: 24px; }", ".framer-m9Loj .framer-16gbhgd-container { flex: none; height: auto; position: relative; width: 246px; }"];
 /**
  * This is a generated Framer component.
  * @framerIntrinsicHeight 52
