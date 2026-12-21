@@ -1482,15 +1482,15 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                 positionX: "center",
                                 positionY: "center",
                                 sizes: "760px",
-                                src: "https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?width=1000&height=1000",
-                                srcSet: "https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?scale-down-to=512&width=1000&height=1000 512w,https://framerusercontent.com/images/hdy3rwQxdPGYXwvx8JGkrX66iQU.svg?width=1000&height=1000 1000w"
+                                src: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=1000&height=1000",
+                                srcSet: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?scale-down-to=512&width=1000&height=1000 512w,/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=1000&height=1000 1000w"
                             },
                             className: "framer-1mz3k0a",
                             "data-framer-name": "Vector",
                             layoutDependency: layoutDependency,
                             layoutId: "RqKOXXSxC",
                             style: {
-                                opacity: .02
+                                opacity: .2
                             },
                             ...addPropertyOverrides({
                                 hToIuycRJ: {
@@ -1503,8 +1503,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         positionX: "center",
                                         positionY: "center",
                                         sizes: "600px",
-                                        src: "https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?width=750&height=1064",
-                                        srcSet: "https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?scale-down-to=1024&width=750&height=1064 721w,https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?width=750&height=1064 750w"
+                                        src: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=750&height=1064",
+                                        srcSet: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?scale-down-to=1024&width=750&height=1064 721w,/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=750&height=1064 750w"
                                     }
                                 },
                                 z6OtYRQgI: {
@@ -1517,8 +1517,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         positionX: "center",
                                         positionY: "center",
                                         sizes: "400px",
-                                        src: "https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?width=750&height=1064",
-                                        srcSet: "https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?scale-down-to=1024&width=750&height=1064 721w,https://framerusercontent.com/images/oT5iCekJTWft1yPozCYLHeeXMg.svg?width=750&height=1064 750w"
+                                        src: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=750&height=1064",
+                                        srcSet: "/cinearts_assets/Section%20-%209/logo_Gray_only.png?scale-down-to=1024&width=750&height=1064 721w,/cinearts_assets/Section%20-%209/logo_Gray_only.png?width=750&height=1064 750w"
                                     }
                                 }
                             }, baseVariant, gestureVariant)
