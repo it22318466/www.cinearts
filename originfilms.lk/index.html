@@ -6691,6 +6691,56 @@ ty("background-image", "none", "important");
             height: 100% !important;
             object-fit: contain !important;
         }
+        .cinearts-wessa-rain-layer {
+            position: absolute;
+            inset: 0;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        .cinearts-wessa-rain-layer.back-row {
+            z-index: 3;
+            opacity: 0.45;
+        }
+        .cinearts-wessa-rain-layer.front-row {
+            z-index: 3;
+            opacity: 0.75;
+        }
+        .cinearts-wessa-rain-layer .drop {
+            position: absolute;
+            top: -110px;
+            width: 12px;
+            height: 110px;
+            animation: cinearts-wessa-rain-drop linear infinite;
+        }
+        .cinearts-wessa-rain-layer .stem {
+            position: absolute;
+            top: 0;
+            left: 5px;
+            width: 1px;
+            height: 88%;
+            background: linear-gradient(to bottom, transparent, rgb(220 235 255 / 58%));
+        }
+        .cinearts-wessa-rain-layer .splat {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 12px;
+            height: 7px;
+            border-top: 1px dotted rgb(230 241 255 / 80%);
+            border-radius: 50%;
+            opacity: 0;
+            transform: scale(0);
+            animation: cinearts-wessa-rain-splat 0.6s linear infinite;
+        }
+        @keyframes cinearts-wessa-rain-drop {
+            from { top: -110px; }
+            to { top: calc(100% - 8px); }
+        }
+        @keyframes cinearts-wessa-rain-splat {
+            0%, 78% { opacity: 0; transform: scale(0); }
+            88% { opacity: 1; transform: scale(1); }
+            100% { opacity: 0; transform: scale(0.6); }
+        }
         .cinearts-hiripoda-wessa-cast {
             position: absolute !important;
             bottom: 0 !important;
@@ -6852,6 +6902,35 @@ ty("background-image", "none", "important");
                 if (wessaImage.getAttribute("src") !== wessaImageSrc) {
                     wessaImage.setAttribute("src", wessaImageSrc);
                 }
+
+                ["back-row", "front-row"].forEach((row, rowIndex) => {
+                    let rainLayer = wessaStage.querySelector(`:scope > .cinearts-wessa-rain-layer.${row}`);
+                    if (!rainLayer) {
+                        rainLayer = document.createElement("div");
+                        rainLayer.className = `cinearts-wessa-rain-layer ${row}`;
+                        rainLayer.setAttribute("aria-hidden", "true");
+                        let increment = 0;
+                        while (increment < 100) {
+                            const randomDelay = Math.floor(Math.random() * 98) + 1;
+                            const step = Math.floor(Math.random() * 4) + 2;
+                            increment += step;
+                            const drop = document.createElement("div");
+                            drop.className = "drop";
+                            drop.style[rowIndex === 0 ? "right" : "left"] = `${increment}%`;
+                            drop.style.animationDelay = `-${randomDelay / 100}s`;
+                            drop.style.animationDuration = `${0.7 + Math.random() * 0.7 + rowIndex * 0.2}s`;
+                            const stem = document.createElement("div");
+                            stem.className = "stem";
+                            const splat = document.createElement("div");
+                            splat.className = "splat";
+                            splat.style.animationDelay = drop.style.animationDelay;
+                            splat.style.animationDuration = drop.style.animationDuration;
+                            drop.append(stem, splat);
+                            rainLayer.appendChild(drop);
+                        }
+                        wessaStage.appendChild(rainLayer);
+                    }
+                });
 
                 ["1.png", "2.png"].forEach((filename, index) => {
                     const className = `cinearts-hiripoda-wessa-cast cinearts-hiripoda-wessa-cast-${index === 0 ? "one" : "two"}`;
