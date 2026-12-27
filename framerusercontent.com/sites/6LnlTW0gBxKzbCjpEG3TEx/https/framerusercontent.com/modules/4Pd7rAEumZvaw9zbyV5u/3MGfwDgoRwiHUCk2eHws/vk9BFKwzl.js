@@ -209,9 +209,9 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                         objectFit: "cover",
                                         playing: true,
                                         posterEnabled: true,
-                                        srcFile: "https://framerusercontent.com/assets/7cqfWraG9lldGqXKlmqPY8EWVM.mp4",
+                                        srcFile: "/cinearts_assets/Videos/Intro_Video_Cinearts.mp4",
                                         srcType: "Upload",
-                                        srcUrl: "https://framerusercontent.com/assets/MLWPbW1dUQawJLhhun3dBwpgJak.mp4",
+                                        srcUrl: "/cinearts_assets/Videos/Intro_Video_Cinearts.mp4",
                                         startTime: 0,
                                         style: {
                                             height: "100%",
