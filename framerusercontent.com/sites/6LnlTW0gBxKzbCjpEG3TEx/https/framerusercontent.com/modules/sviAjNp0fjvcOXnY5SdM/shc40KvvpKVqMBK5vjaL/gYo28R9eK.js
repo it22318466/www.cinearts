@@ -712,7 +712,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "Portfolio"
+                                                                    children: "Showcase"
                                                                 })
                                                             })
                                                         })
@@ -752,7 +752,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "Showcase"
+                                                                    children: "Portfolio"
                                                                 })
                                                             })
                                                         })
@@ -781,7 +781,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                             },
                                                             children: /*#__PURE__*/ _jsx(Link, {
                                                                 href: {
-                                                                    webPageId: "SubI5NfBy"
+                                                                    webPageId: "KDtxaRgl5"
                                                                 },
                                                                 motionChild: true,
                                                                 nodeId: "pAPnByNHR",
