@@ -608,7 +608,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     CrQYTeP8n: CrQYTeP8n1915h6w,
                                     height: "100%",
                                     id: "tqjVaPIGC",
-                                    keyVTqD8u: "Portfolio",
+                                    keyVTqD8u: "Showcase",
                                     layoutId: "tqjVaPIGC",
                                     style: {
                                         width: "100%"
@@ -767,7 +767,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     CrQYTeP8n: CrQYTeP8n1915h6w,
                                     height: "100%",
                                     id: "iIdr6OuBg",
-                                    keyVTqD8u: "Services",
+                                    keyVTqD8u: "Portfolio",
                                     layoutId: "iIdr6OuBg",
                                     style: {
                                         width: "100%"
