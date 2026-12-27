@@ -400,7 +400,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                 scopeId: "yaMblAViA",
                                 children: /*#__PURE__*/ _jsx(NavLink, {
                                     dhNnqyJJ9: "(07)",
-                                    FFWJozg6v: resolvedLinks3[0],
+                                    FFWJozg6v: "https://quick-gray-goose-88.hostingersite.com/",
                                     FwW0aG53C: false,
                                     height: "100%",
                                     id: "QiVcbixVP",
@@ -412,16 +412,16 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     width: "100%",
                                     ...addPropertyOverrides({
                                         DoXtz1uPy: {
-                                            FFWJozg6v: resolvedLinks3[2]
+                                            FFWJozg6v: "https://quick-gray-goose-88.hostingersite.com/"
                                         },
                                         KOkWGcTfm: {
-                                            FFWJozg6v: resolvedLinks3[4]
+                                            FFWJozg6v: "https://quick-gray-goose-88.hostingersite.com/"
                                         },
                                         QnQpiDC78: {
-                                            FFWJozg6v: resolvedLinks3[1]
+                                            FFWJozg6v: "https://quick-gray-goose-88.hostingersite.com/"
                                         },
                                         zCKR2IJWv: {
-                                            FFWJozg6v: resolvedLinks3[3]
+                                            FFWJozg6v: "https://quick-gray-goose-88.hostingersite.com/"
                                         }
                                     }, baseVariant, gestureVariant)
                                 })
