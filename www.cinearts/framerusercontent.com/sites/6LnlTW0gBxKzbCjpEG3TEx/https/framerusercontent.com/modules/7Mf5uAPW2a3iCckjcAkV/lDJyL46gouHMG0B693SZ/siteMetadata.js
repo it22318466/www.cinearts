@@ -4,7 +4,7 @@ export default function metadata(params, activeLocale) {
         description: "Cinearts Films is one of Sri Lanka’s most dynamic production houses—delivering visually engaging, culturally tuned commercials and branded content for the island’s most respected brands, with a reputation for quality, creativity, and reliability.",
         favicon: "https://framerusercontent.com/assets/mAIAWvKuVxvbbhdat0E0FB3vHBk.svg",
         robots: "max-image-preview:large",
-        title: "ORIGIN FILMS SRI LANKA"
+        title: "CINEARTS FILMS PRODUCTION"
     };
 }
 export const metadataVersion = 1;
