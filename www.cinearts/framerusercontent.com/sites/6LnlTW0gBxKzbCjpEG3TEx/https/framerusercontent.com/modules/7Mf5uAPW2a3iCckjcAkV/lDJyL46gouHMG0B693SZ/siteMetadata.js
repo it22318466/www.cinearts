@@ -2,7 +2,7 @@
 export default function metadata(params, activeLocale) {
     return {
         description: "Cinearts Film Productions is a premier Sri Lankan production house creating critically acclaimed feature films, teledramas, and visual productions. With decades of storytelling excellence, we turn creative visions into compelling screen experiences.",
-        favicon: "https://framerusercontent.com/assets/mAIAWvKuVxvbbhdat0E0FB3vHBk.svg",
+        favicon: "/cinearts_assets/Section%20-%208/Cinearts-Silver_Logo.png",
         robots: "max-image-preview:large",
         title: "CINEARTS FILMS PRODUCTION"
     };
