@@ -585,7 +585,6 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                     }
                                 },
                                 children: [ /*#__PURE__*/ _jsx(FormContainer, {
-                                    action: "https://submit-form.com/edqEsQbeH",
                                     className: "framer-1sd4xd2",
                                     layoutDependency: layoutDependency,
                                     layoutId: "sJB8EKD6i",
