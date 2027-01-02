@@ -910,7 +910,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 children: /*#__PURE__*/ _jsx(motion.a, {
                                                                     className: "framer-styles-preset-18oiu5j",
                                                                     "data-styles-preset": "JYrCDQVMp",
-                                                                    children: "cineartsfilm.lk"
+                                                                    children: "cineartsfilm.com"
                                                                 })
                                                             })]
                                                         })
