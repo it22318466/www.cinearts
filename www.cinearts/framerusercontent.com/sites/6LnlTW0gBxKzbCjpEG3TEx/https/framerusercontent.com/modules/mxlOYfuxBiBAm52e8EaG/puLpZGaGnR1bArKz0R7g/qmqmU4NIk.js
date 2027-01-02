@@ -423,6 +423,8 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                     scopeId: "qmqmU4NIk",
                     children: /*#__PURE__*/ _jsx(motion.a, {
                         className: "framer-1noe2z5 framer-1z0pg14",
+                        target: "_blank",
+                        rel: "noopener noreferrer",
                         "data-framer-name": "Whatsapp",
                         children: /*#__PURE__*/ _jsx(Image1, {
                             background: {
