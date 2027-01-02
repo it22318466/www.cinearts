@@ -888,14 +888,14 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 id: "z2aDBmoEI",
                                                 layoutId: "z2aDBmoEI",
                                                 pxiUQGFl6: "var(--token-b8896b7a-5685-4e33-abc9-187783f9a22f, rgb(5, 8, 12))",
-                                                qIDNNRI0q: "info@cineartfilms.com",
+                                                qIDNNRI0q: "info@cineartsfilm.com",
                                                 rIGEnoYqD: "Copied",
                                                 style: {
                                                     width: "100%"
                                                 },
                                                 variant: "hU81BOxKI",
                                                 width: "100%",
-                                                zhU3xY_Ux: "info@cineartfilms.com"
+                                                zhU3xY_Ux: "info@cineartsfilm.com"
                                             })
                                         })
                                     })]

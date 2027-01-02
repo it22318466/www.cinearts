@@ -900,7 +900,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                                 "--framer-text-color": "var(--extracted-tcooor, var(--token-91da7589-1e6a-4a70-8513-3949a661cbba, rgb(170, 169, 173)))"
                                                             },
                                                             children: ["info@", /*#__PURE__*/ _jsx(Link, {
-                                                                href: "mailto:info@cineartsfilm.lk",
+                                                                href: "mailto:info@cineartsfilm.com",
                                                                 motionChild: true,
                                                                 nodeId: "FGX6QfTh0",
                                                                 openInNewTab: false,
