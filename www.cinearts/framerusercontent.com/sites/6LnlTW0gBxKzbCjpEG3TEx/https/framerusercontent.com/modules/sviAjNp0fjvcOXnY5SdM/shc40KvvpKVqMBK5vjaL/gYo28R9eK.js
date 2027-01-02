@@ -1083,7 +1083,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 height: "100%",
                                                 id: "qhhp6RL3E",
                                                 layoutId: "qhhp6RL3E",
-                                                mnouDyJjd: "https://www.facebook.com/OriginLK",
+                                                mnouDyJjd: "https://www.facebook.com/share/1EH1f2rdPZ/?mibextid=wwXIfr",
                                                 style: {
                                                     width: "100%"
                                                 },
@@ -1123,7 +1123,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 height: "100%",
                                                 id: "xvs9Kj1Df",
                                                 layoutId: "xvs9Kj1Df",
-                                                mnouDyJjd: "https://www.youtube.com/@ORIGIN_FILMS",
+                                                mnouDyJjd: "https://youtube.com/@cinearts?si=RGs82_8nQo84BI2r",
                                                 style: {
                                                     width: "100%"
                                                 },
@@ -1163,7 +1163,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 height: "100%",
                                                 id: "mbUtg41ll",
                                                 layoutId: "mbUtg41ll",
-                                                mnouDyJjd: "http://instagram.com/origin_filmslk",
+                                                mnouDyJjd: "https://www.instagram.com/prabath_roshan_?lqvp=ZDdwcHd3ZTJjaWxh",
                                                 style: {
                                                     width: "100%"
                                                 },
@@ -1211,7 +1211,7 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                                                 height: "100%",
                                                 id: "WoGVD_7KG",
                                                 layoutId: "WoGVD_7KG",
-                                                mnouDyJjd: "https://www.linkedin.com/company/originfilmslk/",
+                                                mnouDyJjd: "https://www.tiktok.com/@cinearts?_r=1&_t=ZS-9Cf4onCrKXx",
                                                 style: {
                                                     width: "100%"
                                                 },
