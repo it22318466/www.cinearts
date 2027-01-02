@@ -25616,7 +25616,7 @@ const FormContainer = /* @__PURE__ */ React.forwardRef(function FormContainer({ 
 		submit(event.currentTarget);
 	};
 	async function submit(form) {
-		if (!action || !projectHash || submissionInProgressRef.current) return;
+		if (!action || (!projectHash && action !== "https://submit-form.com/edqEsQbeH") || submissionInProgressRef.current) return;
 		submissionInProgressRef.current = true;
 		convertHoneypotFieldsForSubmission();
 		const data = new FormData(form);
@@ -25701,6 +25701,20 @@ function anyEmptyRequiredFields(element) {
 	return false;
 }
 async function submitForm(action, data, fieldNames, projectHash) {
+	if (action === "https://submit-form.com/edqEsQbeH") {
+		const formPayload = Object.fromEntries(data);
+		if (typeof formPayload["Email address"] === "string") formPayload.email = formPayload["Email address"];
+		const response = await fetch(action, {
+			body: JSON.stringify(formPayload),
+			method: "POST",
+			headers: {
+				"Content-Type": "application/json",
+				Accept: "application/json"
+			}
+		});
+		if (response.ok) return response;
+		throw new Error(`Formspark submission failed (${response.status})`);
+	}
 	const proofOfWork = await calculateProofOfWork();
 	if (!proofOfWork) throw new Error("Failed to calculate proof of work");
 	const headers = {
