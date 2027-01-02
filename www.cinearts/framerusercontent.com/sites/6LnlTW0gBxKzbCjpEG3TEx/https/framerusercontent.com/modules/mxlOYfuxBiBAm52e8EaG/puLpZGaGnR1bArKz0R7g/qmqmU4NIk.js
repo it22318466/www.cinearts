@@ -425,6 +425,10 @@ const Component = /*#__PURE__*/ React.forwardRef(function(props, ref) {
                         className: "framer-1noe2z5 framer-1z0pg14",
                         target: "_blank",
                         rel: "noopener noreferrer",
+                        onClick: event => {
+                            event.preventDefault();
+                            window.open("https://wa.me/94777177543", "_blank", "noopener,noreferrer");
+                        },
                         "data-framer-name": "Whatsapp",
                         children: /*#__PURE__*/ _jsx(Image1, {
                             background: {
